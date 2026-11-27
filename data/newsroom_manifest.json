@@ -1,6 +1,6 @@
 {
-  "file_count": 316,
-  "unique_pdf_count": 315,
+  "file_count": 375,
+  "unique_pdf_count": 370,
   "multi_pdf_work_count": 2,
   "coverage_files": [
     {
@@ -75,6 +75,51 @@
     },
     {
       "track_id": "umea-slojd",
+      "year": 2026,
+      "files": 0
+    },
+    {
+      "track_id": "goteborg-bild-grundskola",
+      "year": 2024,
+      "files": 6
+    },
+    {
+      "track_id": "goteborg-bild-grundskola",
+      "year": 2025,
+      "files": 6
+    },
+    {
+      "track_id": "goteborg-bild-grundskola",
+      "year": 2026,
+      "files": 0
+    },
+    {
+      "track_id": "goteborg-bild-gymnasium",
+      "year": 2024,
+      "files": 8
+    },
+    {
+      "track_id": "goteborg-bild-gymnasium",
+      "year": 2025,
+      "files": 12
+    },
+    {
+      "track_id": "goteborg-bild-gymnasium",
+      "year": 2026,
+      "files": 0
+    },
+    {
+      "track_id": "goteborg-slojd-grundskola",
+      "year": 2024,
+      "files": 19
+    },
+    {
+      "track_id": "goteborg-slojd-grundskola",
+      "year": 2025,
+      "files": 8
+    },
+    {
+      "track_id": "goteborg-slojd-grundskola",
       "year": 2026,
       "files": 0
     },
@@ -191,6 +236,16 @@
       ]
     },
     {
+      "id": "013fd7d716a8c438afa432969e7799c37916612676c38fca1b404c417ff3518d",
+      "pdf_page_count": 60,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
       "id": "01af22b462b311eeb97a4f06fdf73e19a2d6e22fdcccdaf18d4627aa75876dd4",
       "pdf_page_count": 109,
       "track_ids": [
@@ -301,6 +356,16 @@
       ]
     },
     {
+      "id": "0caa85defc8a6661850aacbd8bf016d52780073fd2927b2798d2e7d7c7e41f86",
+      "pdf_page_count": 45,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
       "id": "0d44f179a487451b04c6b81a8bd56f5ce85e2ff5f2321436e8447a06876708ef",
       "pdf_page_count": 130,
       "track_ids": [
@@ -341,6 +406,16 @@
       ]
     },
     {
+      "id": "11ff5d3abfd99963d43614b5cb79d5dd3912caeae219ba8ab82214dcc6be1518",
+      "pdf_page_count": 61,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
       "id": "121c2c284d4de11881963dd74ba5a37beb8fd66d162dd27b7aa0ec220cc69420",
       "pdf_page_count": 82,
       "track_ids": [
@@ -371,6 +446,26 @@
       ]
     },
     {
+      "id": "16755a5a0107fa3759360361d10d05dc32ebedb1eac65ca98c76b8342ffe8e75",
+      "pdf_page_count": 38,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2025
+      ]
+    },
+    {
+      "id": "1716b7f29f21a0d11659450d9a956aa88abd173e898f62ee2ec75135a1ca4ff3",
+      "pdf_page_count": 36,
+      "track_ids": [
+        "goteborg-bild-grundskola"
+      ],
+      "folder_years": [
+        2025
+      ]
+    },
+    {
       "id": "1720f79f23435e42c4d29dfd1fa990dc3dd1120405b0e31713fb15383ebaf7e8",
       "pdf_page_count": 97,
       "track_ids": [
@@ -378,6 +473,16 @@
       ],
       "folder_years": [
         2024
+      ]
+    },
+    {
+      "id": "185ac046421042b2e840f51948c9ecceffb2517ae9c42140faef4c34f34a4bad",
+      "pdf_page_count": 73,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
+      ],
+      "folder_years": [
+        2025
       ]
     },
     {
@@ -568,6 +673,16 @@
       ],
       "folder_years": [
         2026
+      ]
+    },
+    {
+      "id": "2540efef35bc235d7a41ad66e63269e07a89db4c9dbb3e37618e6df2982465b2",
+      "pdf_page_count": 54,
+      "track_ids": [
+        "goteborg-bild-grundskola"
+      ],
+      "folder_years": [
+        2024
       ]
     },
     {
@@ -821,6 +936,26 @@
       ]
     },
     {
+      "id": "2fcc7eb7c7508d5e966ece6f2b8c2b1c508ad0f4d4db6eb7e6f555bc45f5df3f",
+      "pdf_page_count": 24,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
+      "id": "312531da4ac42f9fa5f1cc4c0ebbd0383ce214ec923f425570b0f80c40e82b4c",
+      "pdf_page_count": 52,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
       "id": "32e41365f0c8c9b2109bf8541cb528912f6cf664593ded44232f0c2b3e3ab79a",
       "pdf_page_count": 50,
       "track_ids": [
@@ -871,6 +1006,16 @@
       ]
     },
     {
+      "id": "38947324ded17dd0c39f8ebc58add8132b5496221e8fb8e5c9a2cc97a318e1ef",
+      "pdf_page_count": 62,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
+      ],
+      "folder_years": [
+        2025
+      ]
+    },
+    {
       "id": "3a3899abaa99a5ff42d18a16a1857de5db2a9a6adb43f0366b6681b10da789de",
       "pdf_page_count": 49,
       "track_ids": [
@@ -891,10 +1036,40 @@
       ]
     },
     {
+      "id": "3aed02e96aa5917415c0a37420c279f4b7e7290a7aea0422556da2c0b1c4b1a6",
+      "pdf_page_count": 55,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
+      ],
+      "folder_years": [
+        2025
+      ]
+    },
+    {
+      "id": "3b768ebbc260b3c7fc4473dbccb1911b9b9a609da61b2add4f995ebc9c948383",
+      "pdf_page_count": 45,
+      "track_ids": [
+        "goteborg-bild-grundskola"
+      ],
+      "folder_years": [
+        2025
+      ]
+    },
+    {
       "id": "3c5e1ece97fb0e01f97a0a6566881ec271febb8eb0ff0c8e04ef9eb11cb02c28",
       "pdf_page_count": 85,
       "track_ids": [
         "helsingfors-slojd"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
+      "id": "3c656fc427da269977fd0c24564bbfe88871def6653cc8662a85a84ebf05e253",
+      "pdf_page_count": 37,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
       ],
       "folder_years": [
         2024
@@ -981,6 +1156,16 @@
       ]
     },
     {
+      "id": "425896fa4dd5ef28f812e4fad13453f2fd6c8bfa6d1b4431d79dc5ec407918c9",
+      "pdf_page_count": 38,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
       "id": "4291983a0e018bc1113ca7322081a607c4b318879bc0b206da34c7da449d9589",
       "pdf_page_count": 29,
       "track_ids": [
@@ -988,6 +1173,16 @@
       ],
       "folder_years": [
         2024
+      ]
+    },
+    {
+      "id": "42b4aeed2c4d1551ab54811d9a7eb403e527d447bda30194aaea6b45792a301f",
+      "pdf_page_count": 57,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
+      ],
+      "folder_years": [
+        2025
       ]
     },
     {
@@ -1005,6 +1200,16 @@
       "pdf_page_count": 56,
       "track_ids": [
         "lappland-bild"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
+      "id": "43bba21066e2093254b4d7e062907298d6f46ff69165aed2b299ad5cb2733f6e",
+      "pdf_page_count": 59,
+      "track_ids": [
+        "goteborg-bild-grundskola"
       ],
       "folder_years": [
         2024
@@ -1031,6 +1236,26 @@
       ]
     },
     {
+      "id": "45b977eeb09692b8c25f508203ba215d8efef7ce8465bdee035fd60b7b0e3ceb",
+      "pdf_page_count": 43,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
+      ],
+      "folder_years": [
+        2025
+      ]
+    },
+    {
+      "id": "46041039bd99f0ba7d0dc592e663033ffd8f7d270fdd72c6c7925bcb270dd0f8",
+      "pdf_page_count": 63,
+      "track_ids": [
+        "goteborg-bild-grundskola"
+      ],
+      "folder_years": [
+        2025
+      ]
+    },
+    {
       "id": "4625224bc91fa9f81ad06439edcd074812529707617deebe1ab67018e8f68728",
       "pdf_page_count": 107,
       "track_ids": [
@@ -1045,6 +1270,16 @@
       "pdf_page_count": 43,
       "track_ids": [
         "konstfack-bild-gymnasium"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
+      "id": "46aaf7598fc3af1c41c9e7ee091d0176a9895db00f03d89e7671e7b8c90b4ae9",
+      "pdf_page_count": 46,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
       ],
       "folder_years": [
         2024
@@ -1071,6 +1306,16 @@
       ]
     },
     {
+      "id": "476c0be0c97dff2e86629e1a8916a1dce081ced04a7634fd2ebd15f55f81ec65",
+      "pdf_page_count": 50,
+      "track_ids": [
+        "goteborg-bild-grundskola"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
       "id": "48df482fd83a68ace38c0bae1077281c789146bd2c00b545b9041abd07619d2d",
       "pdf_page_count": 79,
       "track_ids": [
@@ -1091,6 +1336,16 @@
       ]
     },
     {
+      "id": "4c981d142aa2620d786543adedbc53e3df839a806ff410a506b3e5a226bbc11e",
+      "pdf_page_count": 37,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
       "id": "4ccae8c922cad0d523f3bfde4d971fbb20ea40002148945ea364b1dadf1ec059",
       "pdf_page_count": 65,
       "track_ids": [
@@ -1098,6 +1353,16 @@
       ],
       "folder_years": [
         2026
+      ]
+    },
+    {
+      "id": "4cea84690f4dca14d7d2c16bba7ebef227c8e19b84d522ed7bd171e2fd909451",
+      "pdf_page_count": 41,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2025
       ]
     },
     {
@@ -1168,6 +1433,16 @@
       ],
       "folder_years": [
         2024
+      ]
+    },
+    {
+      "id": "5258f64f8c71c6eee89feb394985b96d7def67973e0ee964fb5eb0cdf7eb2b63",
+      "pdf_page_count": 54,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
+      ],
+      "folder_years": [
+        2025
       ]
     },
     {
@@ -1251,6 +1526,16 @@
       ]
     },
     {
+      "id": "57a979c709c4a265811751a006ad3400cf72b2e4441e4f3dfcf172984cf47216",
+      "pdf_page_count": 47,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
       "id": "5936b878d4620e36f7e9c9452aad999902bef1acceea3cd549fa6fa1d0d5bc26",
       "pdf_page_count": 40,
       "track_ids": [
@@ -1275,6 +1560,16 @@
       "pdf_page_count": 83,
       "track_ids": [
         "lappland-bild"
+      ],
+      "folder_years": [
+        2025
+      ]
+    },
+    {
+      "id": "5a4fbba73e23c4c7577c13e93c240b7b6e8e18fbe91d44feed6beb53b8fbd425",
+      "pdf_page_count": 46,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
       ],
       "folder_years": [
         2025
@@ -1325,6 +1620,16 @@
       "pdf_page_count": 58,
       "track_ids": [
         "aalto-bild"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
+      "id": "5d4a5b05e57eeaa926f726e68992f3b1256423a0b1a2941bb27ca2d6834f0c40",
+      "pdf_page_count": 50,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
       ],
       "folder_years": [
         2024
@@ -1521,6 +1826,16 @@
       ]
     },
     {
+      "id": "6f428690f5ba9bd4d4b62afe6571df757c4f158e71a891f46c12a3504261a207",
+      "pdf_page_count": 56,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
+      ],
+      "folder_years": [
+        2025
+      ]
+    },
+    {
       "id": "6f69651d462c9d9fcebcd88a7ea11e4d908baa392c7b6fb6b06799e1f24dc2cf",
       "pdf_page_count": 102,
       "track_ids": [
@@ -1531,10 +1846,30 @@
       ]
     },
     {
+      "id": "6f741db9e83bb236b792190b6bdb1e854c6e020011339a671a5bf515690be669",
+      "pdf_page_count": 34,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
       "id": "6fa9936a349c01660171415aa33bee36987d7c8f4eef8d744fdb0415290228db",
       "pdf_page_count": 47,
       "track_ids": [
         "konstfack-bild-gymnasium"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
+      "id": "7145b0c1f33250d4d221d919890eba52f373a3203d9d1af6a1a43de2e4638b4b",
+      "pdf_page_count": 51,
+      "track_ids": [
+        "goteborg-bild-grundskola"
       ],
       "folder_years": [
         2024
@@ -1555,6 +1890,16 @@
       "pdf_page_count": 70,
       "track_ids": [
         "abo-akademi-slojd"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
+      "id": "75e31e1a13890e7e69fc4e565cb3f3097a48cf3e5b72debca774b7e0d809d27c",
+      "pdf_page_count": 41,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
       ],
       "folder_years": [
         2024
@@ -1598,6 +1943,16 @@
       ],
       "folder_years": [
         2025
+      ]
+    },
+    {
+      "id": "79209479894d28cc155af450000dcbd08154cd08cf282b23645faa612772aa8b",
+      "pdf_page_count": 39,
+      "track_ids": [
+        "goteborg-bild-grundskola"
+      ],
+      "folder_years": [
+        2024
       ]
     },
     {
@@ -1775,6 +2130,16 @@
       "pdf_page_count": 80,
       "track_ids": [
         "lappland-bild"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
+      "id": "86dbc5fb7a467d43e3405b084460eca5a9fb9978fe2e3bcd3ae6308abd17c8e9",
+      "pdf_page_count": 38,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
       ],
       "folder_years": [
         2024
@@ -1971,6 +2336,26 @@
       ]
     },
     {
+      "id": "95f38d0b0b780087bb0f7d27d44cc6ea081d521249f7de4b40f4eb7acaaba241",
+      "pdf_page_count": 47,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
+      "id": "96f7700bfecfe64ba436b71d2db649b7caa907000f3692a9ca4ac13451196e0b",
+      "pdf_page_count": 37,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2025
+      ]
+    },
+    {
       "id": "97a46052307c91f3adcbe08374cc9236bd029e8d18cca50dbace067412853315",
       "pdf_page_count": 54,
       "track_ids": [
@@ -1991,6 +2376,16 @@
       ]
     },
     {
+      "id": "99d68e8551f2df5da4006660dbd2969a966af0115ed04e748de15de5e0dc0553",
+      "pdf_page_count": 37,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
       "id": "9b8cf0aede971dab942c4eefaf8762842c34f75633cfdbb0f73ebd874d73238a",
       "pdf_page_count": 83,
       "track_ids": [
@@ -2005,6 +2400,16 @@
       "pdf_page_count": 126,
       "track_ids": [
         "abo-akademi-slojd"
+      ],
+      "folder_years": [
+        2025
+      ]
+    },
+    {
+      "id": "9c388c107105429fd7da37725bda99522d6d702b145196bf4d8efdefa42fa35d",
+      "pdf_page_count": 54,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
       ],
       "folder_years": [
         2025
@@ -2035,6 +2440,16 @@
       "pdf_page_count": 34,
       "track_ids": [
         "umea-slojd"
+      ],
+      "folder_years": [
+        2025
+      ]
+    },
+    {
+      "id": "9e7f19a3a2f90236dc498fdf8d420581c9005b2ecd0b347dfcb06f224e3044f5",
+      "pdf_page_count": 46,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
       ],
       "folder_years": [
         2025
@@ -2101,6 +2516,16 @@
       ]
     },
     {
+      "id": "a2405de88bc9bdd09b0fb95be0edad6d8afd09dc10767e46c8607ed5804c8107",
+      "pdf_page_count": 56,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
+      ],
+      "folder_years": [
+        2025
+      ]
+    },
+    {
       "id": "a3d6de99ffc53b9204df73e8f6c5cc8e699b53357c18e9d3829859bb6648c622",
       "pdf_page_count": 64,
       "track_ids": [
@@ -2151,6 +2576,16 @@
       ]
     },
     {
+      "id": "a74d8fb08abce15406f5d4bf94835e533efab59610fa2cc9739a727783a7a7d1",
+      "pdf_page_count": 41,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
       "id": "a75c813b04ef3e93416d6849443c0e6796bf9c8d4c948c08b0d4fd978a3de1da",
       "pdf_page_count": 81,
       "track_ids": [
@@ -2158,6 +2593,26 @@
       ],
       "folder_years": [
         2025
+      ]
+    },
+    {
+      "id": "a7a85cac23a44902a97a6962146c226bf35ca93c35620329249d9d8908afc5a5",
+      "pdf_page_count": 40,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
+      "id": "a7bf1f78fda943f447e6823f61e20aa490d8f66f4e7cc959446479dfd964af25",
+      "pdf_page_count": 62,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
+      ],
+      "folder_years": [
+        2024
       ]
     },
     {
@@ -2208,6 +2663,26 @@
       ],
       "folder_years": [
         2025
+      ]
+    },
+    {
+      "id": "ac9006fe98cab927f311173670727990ff2f792903632e3d021e92fc4a9c8461",
+      "pdf_page_count": 39,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
+      "id": "acd608a080f0be02a5c1f80e93c1f62cab5e548d86aa8b2a6f41df46b0d84be1",
+      "pdf_page_count": 61,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
+      ],
+      "folder_years": [
+        2024
       ]
     },
     {
@@ -2275,6 +2750,16 @@
       "pdf_page_count": 76,
       "track_ids": [
         "lappland-bild"
+      ],
+      "folder_years": [
+        2025
+      ]
+    },
+    {
+      "id": "b29e67238c46ee47e1ac088fdc30730565a44f12c6f33d107b0ee129258fad99",
+      "pdf_page_count": 42,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
       ],
       "folder_years": [
         2025
@@ -2405,6 +2890,16 @@
       "pdf_page_count": 69,
       "track_ids": [
         "lappland-bild"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
+      "id": "bb0b0ce9f19edf5996a0beea88681330c67b3dcf63dd078205394a02b8b7e79f",
+      "pdf_page_count": 43,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
       ],
       "folder_years": [
         2024
@@ -2601,6 +3096,16 @@
       ]
     },
     {
+      "id": "c5f618c9a71fe4752f490ff9485c5529674b2b0f1cac4a879555555c63dbd4e9",
+      "pdf_page_count": 52,
+      "track_ids": [
+        "goteborg-bild-grundskola"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
       "id": "c74b8cb080af1e4845a3e8c9cd28eb7a91b58c822eb6abd2cb5a50d07de19d58",
       "pdf_page_count": 53,
       "track_ids": [
@@ -2732,6 +3237,16 @@
       ]
     },
     {
+      "id": "ce7e60c7191e7b32a27c505f8be89fc237659e3d80e82ef5742ac308d5829e07",
+      "pdf_page_count": 42,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
       "id": "ce960816bb349c04bf7aab3d6e8b220c6a4772f8743c198321882c11ffc9d677",
       "pdf_page_count": 82,
       "track_ids": [
@@ -2792,6 +3307,16 @@
       ]
     },
     {
+      "id": "d3c6808e82089662215322b1e43175f0645488349b3f6051d18c2aec2bbb7a2c",
+      "pdf_page_count": 50,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
       "id": "d4c1a58deb50be60d61ad5c0f97668a7afc662e4d134c46c5b72f7b4af3d00b1",
       "pdf_page_count": 42,
       "track_ids": [
@@ -2842,6 +3367,26 @@
       ]
     },
     {
+      "id": "d943098978b0d3023cad44a807007d36e1d490b5d4ff4ffc6c73268488ad843b",
+      "pdf_page_count": 44,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
+      "id": "da60035ce0d3df9315a704c516ae865c4c446944931134904d02a33111dbb2de",
+      "pdf_page_count": 51,
+      "track_ids": [
+        "goteborg-bild-grundskola"
+      ],
+      "folder_years": [
+        2025
+      ]
+    },
+    {
       "id": "dad4c96283dcde109ed237cd37bd2c0cf4a0b4c23d0643abc1b199e135c0efcb",
       "pdf_page_count": 96,
       "track_ids": [
@@ -2879,6 +3424,16 @@
       ],
       "folder_years": [
         2026
+      ]
+    },
+    {
+      "id": "dc4e41e9410f0dbae3a3ece9c79cef0f86ba58cba5ccc069dec82c46c55e8195",
+      "pdf_page_count": 48,
+      "track_ids": [
+        "goteborg-bild-grundskola"
+      ],
+      "folder_years": [
+        2025
       ]
     },
     {
@@ -2956,6 +3511,16 @@
       "pdf_page_count": 63,
       "track_ids": [
         "lappland-bild"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
+      "id": "dfec3d8be665ebc3d3edc04c0172496e403d0fa4b3fe11a45b002ec967105f78",
+      "pdf_page_count": 58,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
       ],
       "folder_years": [
         2024
@@ -3069,6 +3634,16 @@
       ],
       "folder_years": [
         2024
+      ]
+    },
+    {
+      "id": "e942e8f0fd49a1a13281e76cb38644ed32fc0a4effb02d63be9a8484a4962f95",
+      "pdf_page_count": 52,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
+      ],
+      "folder_years": [
+        2025
       ]
     },
     {
@@ -3222,6 +3797,16 @@
       ]
     },
     {
+      "id": "f43c62e8e4b45b32685f7eb4118f48bb91180cf2b0d68211145112cd7417dc6d",
+      "pdf_page_count": 51,
+      "track_ids": [
+        "goteborg-bild-grundskola"
+      ],
+      "folder_years": [
+        2025
+      ]
+    },
+    {
       "id": "f47b1c64be36ed8bdf98cc394fe554a9082ca9ec07afeb9e792b608317bb6957",
       "pdf_page_count": 36,
       "track_ids": [
@@ -3276,6 +3861,16 @@
       "pdf_page_count": 38,
       "track_ids": [
         "konstfack-bild-gymnasium"
+      ],
+      "folder_years": [
+        2024
+      ]
+    },
+    {
+      "id": "fe06c8aef843d53c7b3bb718f70396d3ce396a3366c5c211dcd8143553bb46b0",
+      "pdf_page_count": 53,
+      "track_ids": [
+        "goteborg-bild-gymnasium"
       ],
       "folder_years": [
         2024

@@ -1,4 +1,4 @@
-import {selectWorks,aggregateWorks,sharedAndDifferent,groupsFor} from './newsroom-math.mjs?v=20261109-v2d';
+import {selectWorks,aggregateWorks,sharedAndDifferent,groupsFor} from './newsroom-math.mjs?v=20261127';
 
 export function insightScope(records,tracks,discipline='all',year='all',options={}){
  return selectWorks(records,tracks,{...options,discipline,year,groupBy:'university',groups:null});

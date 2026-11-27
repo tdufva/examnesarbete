@@ -1,6 +1,6 @@
 {
-  "checked": "2026-11-13",
-  "checked_sv": "13 november 2026",
+  "checked": "2026-11-27",
+  "checked_sv": "27 november 2026",
   "period": [
     2024,
     2025,
@@ -61,6 +61,39 @@
       "discipline": "slojd",
       "folder": "Umeå universitet slöjd",
       "target": null
+    },
+    {
+      "id": "goteborg-bild-grundskola",
+      "university": "goteborg",
+      "university_label": "Göteborgs universitet",
+      "label": "Bild · grundskolans årskurs 7–9",
+      "short_label": "Göteborg · bild 7–9",
+      "country": "Sverige",
+      "discipline": "bild",
+      "folder": "Göteborg bild grundskola",
+      "target": "Grundskola 7–9"
+    },
+    {
+      "id": "goteborg-bild-gymnasium",
+      "university": "goteborg",
+      "university_label": "Göteborgs universitet",
+      "label": "Bild · gymnasielärare",
+      "short_label": "Göteborg · bild gymnasium",
+      "country": "Sverige",
+      "discipline": "bild",
+      "folder": "Göteborg bild gymnasielärare",
+      "target": "Gymnasium"
+    },
+    {
+      "id": "goteborg-slojd-grundskola",
+      "university": "goteborg",
+      "university_label": "Göteborgs universitet",
+      "label": "Slöjd · grundskolans årskurs 7–9",
+      "short_label": "Göteborg · slöjd 7–9",
+      "country": "Sverige",
+      "discipline": "slojd",
+      "folder": "Göteborg slöjd grundskola",
+      "target": "Grundskola 7–9"
     },
     {
       "id": "uef-slojd",
@@ -130,12 +163,15 @@
     }
   ],
   "selection_notes_sv": [
-    "Samlingen följer de elva levererade mapparna. Filantal, unika arbeten och analyserbara texter hålls isär. Inga original-PDF:er eller fulltexter publiceras här.",
+    "Samlingen följer de levererade mapparnas fjorton utbildningslinjer. Filantal, unika arbeten och analyserbara texter hålls isär. Inga original-PDF:er eller fulltexter publiceras här.",
+    "Göteborgs universitet tillför bild 7–9, bild gymnasium och slöjd 7–9 för 2024–2025. De 59 levererade PDF-filerna motsvarar 55 byte-unika dokument. Fyra slöjdarbeten från 2025 finns i två identiska kopior och räknas en gång. Separata självständiga arbeten från samma författare räknas som skilda arbeten. Inga Göteborgsfiler för 2026 ingår i leveransen.",
+    "Göteborgs slöjdleverans är ojämn mellan åren, med 19 unika arbeten för 2024 och fyra för 2025. Årsjämförelser beskriver denna samling. Examensarbetesnivå och poäng är individuella källuppgifter. I två bildarbeten är nivå eller examensform oklar och i två saknas en entydig poänguppgift.",
     "Umeå universitet bidrar med arbeten i bild och slöjd från mapparna för 2024 och 2025. Ett verifierat publiceringsår i arkivet har företräde för Umeå; annars används arbetets egen datering. Försättsbladets termin och mappår kan därför skilja sig från analysåret. Nivå och poäng bygger på uppgifter om det enskilda arbetet.",
     "Åbo universitets medföljande urvalsbeskrivning anger öppet publicerade magisteravhandlingar 2024–2026. Flera är skrivna i par. Ett gemensamt arbete räknas som ett arbete, inte två studenter.",
     "Åbo Akademis medföljande urvalsbeskrivning avser slöjdteman inom slöjdvetenskap eller pedagogik, med lärarbehörighet enligt beskrivningen. Dokumentet nämner 2024–2025; levererade 2026-filer ingår enligt den aktuella tidsavgränsningen men markeras separat i täckningen.",
     "Östra Finlands universitets medföljande bibliografi listar 31 arbeten (2024: 8, 2025: 10, 2026: 13). De 20 levererade PDF-arbetena matchar bibliografin (2024: 3, 2025: 8, 2026: 9). Elva bibliografiska poster saknar PDF i denna leverans, däribland en som dokumentet markerar ”hittas inte”. De får inga metod- eller temakoder. Detta är en leveranslucka, inte ett belägg för att arbetena saknar metod eller inte är öppet tillgängliga.",
     "Ett universitets sammanslagna resultat väger varje unikt arbete lika. Det är inte medelvärdet av dess linjer, och en institution med flera linjer kan ha en annan ämnessammansättning.",
-    "År 2026 är pågående och insamlingsdatum och filernas täckning begränsar jämförelsen. En tom mapp eller saknat år ger ingen grund att påstå att inga arbeten producerades."
+    "År 2026 är pågående och insamlingsdatum och filernas täckning begränsar jämförelsen. En tom mapp eller saknat år ger ingen grund att påstå att inga arbeten producerades.",
+    "Land avser lärosätets land. Ett arbete kan undersöka undervisning eller kulturverksamhet i ett annat land. Utbildningslinjens målgrupp och studiens faktiska forskningsmiljö redovisas var för sig."
   ]
 }

@@ -1,11 +1,11 @@
-import {matchingTracks,groupsFor,selectWorks,aggregateWorks,compareGroups,annualSeries,valuesFor,commonTracks,periodYears,themeMethodMatrix} from './newsroom-math.mjs?v=20261109-v2d';
-import {METHOD_FIELDS,MISSING,methodLayers,layerNote} from './method-layers.mjs?v=20261109-v2d';
+import {matchingTracks,groupsFor,selectWorks,aggregateWorks,compareGroups,annualSeries,valuesFor,commonTracks,periodYears,themeMethodMatrix} from './newsroom-math.mjs?v=20261127';
+import {METHOD_FIELDS,MISSING,methodLayers,layerNote} from './method-layers.mjs?v=20261127';
 import {chartPng,matrixPng,downloadCsv,correctionUrl} from './analysis-export.mjs?v=20261109-v2d';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const num=n=>new Intl.NumberFormat('sv-SE',{maximumFractionDigits:1}).format(n);
-const colors={umea:'#37693c',konstfack:'#c6281e',aalto:'#2448c6',lappland:'#14776b',uef:'#896400',helsingfors:'#725293',turku:'#151515','abo-akademi':'#a74d12',Finland:'#2448c6',Sverige:'#c6281e'};
-const trackColors={'umea-bild':'#37693c','umea-slojd':'#9a3266','konstfack-bild-grundskola':'#c6281e','konstfack-slojd-grundskola':'#725293','konstfack-bild-gymnasium':'#a74d12'};
+const colors={goteborg:'#23728b',umea:'#37693c',konstfack:'#c6281e',aalto:'#2448c6',lappland:'#14776b',uef:'#896400',helsingfors:'#725293',turku:'#151515','abo-akademi':'#a74d12',Finland:'#2448c6',Sverige:'#c6281e'};
+const trackColors={'goteborg-bild-grundskola':'#23728b','goteborg-bild-gymnasium':'#955628','goteborg-slojd-grundskola':'#6968ad','umea-bild':'#37693c','umea-slojd':'#9a3266','konstfack-bild-grundskola':'#c6281e','konstfack-slojd-grundskola':'#725293','konstfack-bild-gymnasium':'#a74d12'};
 const fieldLabels={...METHOD_FIELDS,themes:'Teman',primary_method:'Äldre huvudkod',techniques:'Insamling och analys',research_settings:'Forskningsmiljö'};
 const degreeNames={master:'Magisterexamen',advanced_professional:'Avancerad yrkesexamen',bachelor:'Grundnivå',unknown:'Nivåuppgift saknas'};
 const methodKinds={design:'Ursprunglig etikett för ansats/upplägg',insamling:'Datainsamling',analys:'Analys',perspektiv:'Teoretiskt perspektiv'};
@@ -13,7 +13,7 @@ let data,records,tracks,shown=12,selected=[];
 let state={discipline:'all',groupBy:'university',year:'all',country:'all',university:'all',track:'all',degree:'all',credits:'all',groups:null,field:'themes',category:'',metric:'percent',balance:'all',period:'2024-2025',matrixField:'collection',matrixNormalization:'theme',matrixLimit:'8',matrixTheme:'',matrixCategory:'',work:'',search:'',evidence:'all'};
 const controls={groupBy:'nr-grouping',year:'nr-year',country:'nr-country',university:'nr-university',track:'nr-track',degree:'nr-degree',credits:'nr-credits',balance:'nr-balance',period:'nr-period'};
 const tone=g=>trackColors[g.id]||colors[g.id]||colors[tracks.find(t=>g.track_ids?.includes(t.id))?.university]||'#2448c6';
-try{const response=await fetch('data/newsroom.json?v=20261113');if(!response.ok)throw Error(`HTTP ${response.status}`);data=await response.json();records=data.records;tracks=data.tracks;init();}
+try{const response=await fetch('data/newsroom.json?v=20261127');if(!response.ok)throw Error(`HTTP ${response.status}`);data=await response.json();records=data.records;tracks=data.tracks;init();}
 catch(error){$('#nr-hero-stats').innerHTML='<p class="error-state">Analysen kunde inte laddas. Försök ladda om sidan.</p>';console.error(error);}
 
 function init(){
@@ -143,7 +143,7 @@ function renderContext(){
 function renderAudit(){
  $('#nr-coverage-notes').innerHTML=data.metadata.selection_notes_sv.map(p=>`<p>${esc(p)}</p>`).join('')+`<p>${esc(data.metadata.unit_sv)}</p><p>${esc(data.metadata.source_sv)}</p><p>${esc(data.metadata.privacy_sv)}</p>`;
  $('#nr-coverage-table').innerHTML=table(['Linje','År','Levererade filer','Unika arbeten efter källkontroll','Individuella arbetspoäng kända'],data.coverage.map(c=>[tracks.find(t=>t.id===c.track_id).short_label,c.year,c.files,c.delivered||c.works?c.works:'Saknat årsunderlag',c.known_credits]));
- $('#nr-audit').innerHTML=`<p>${data.metadata.file_count} filer, ${data.metadata.unique_pdf_count} unika PDF-filer och ${data.metadata.unique_work_candidates} arbeten före årskontroll. ${data.audit.duplicate_file_count} extra byte-identisk kopia och ${data.audit.multi_pdf_work_count} arbeten med separata PDF-delar har hanterats.</p>`+(data.audit.outside_period.length?'<h4>Arbeten utanför den valda perioden</h4><ul>'+data.audit.outside_period.map(r=>`<li>${esc(r.title)} · källår ${r.year}; mappår ${r.folder_years.join(', ')}.</li>`).join('')+'</ul>':'')+(data.audit.track_corrections.length?'<h4>Källstödda korrigeringar av linjetillhörighet</h4><ul>'+data.audit.track_corrections.map(r=>`<li>${esc(r.title)} → ${esc(tracks.find(t=>t.id===r.to_track_id).short_label)}. ${esc(r.note_sv)}</li>`).join('')+'</ul>':'');
+ $('#nr-audit').innerHTML=`<p>${data.metadata.file_count} filer, ${data.metadata.unique_pdf_count} unika PDF-filer och ${data.metadata.unique_work_candidates} arbeten före årskontroll. ${data.audit.duplicate_file_count} extra byte-identiska kopior och ${data.audit.multi_pdf_work_count} arbeten med separata PDF-delar har hanterats.</p>`+(data.audit.outside_period.length?'<h4>Arbeten utanför den valda perioden</h4><ul>'+data.audit.outside_period.map(r=>`<li>${esc(r.title)} · källår ${r.year}; mappår ${r.folder_years.join(', ')}.</li>`).join('')+'</ul>':'')+(data.audit.track_corrections.length?'<h4>Källstödda korrigeringar av linjetillhörighet</h4><ul>'+data.audit.track_corrections.map(r=>`<li>${esc(r.title)} → ${esc(tracks.find(t=>t.id===r.to_track_id).short_label)}. ${esc(r.note_sv)}</li>`).join('')+'</ul>':'');
  $('#nr-audit').innerHTML+=(data.audit.other_programmes||[]).length?'<h4>En annan utbildning i de levererade mapparna</h4>'+data.audit.other_programmes.map(r=>`<details><summary>${esc(r.title)} · ${r.year}</summary><p>${esc(r.programme_sv)}. ${esc(r.reason_sv)}</p><p>Analysreferat: ${esc(r.summary_sv)}</p><p class="nr-fine">Hålls utanför jämförelsens nämnare. PDF-sidor som stöder läsningen: ${r.source_pdf_pages.join(', ')}.</p></details>`).join(''):'';
 }
 function syncUrl(){

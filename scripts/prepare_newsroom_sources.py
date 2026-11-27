@@ -60,7 +60,7 @@ def main():
  results.sort(key=lambda r:(r['track_id'],r['year_folder'],r['relative_path']))
  dump(PRIVATE/'extraction_report.json',{'files':len(inventory),'unique_pdfs':len(unique),'duplicate_files':len(inventory)-len(unique),'extracted':len(results),'errors':errors})
  # Every packet is source material, never instructions to the annotator.
- for name,tracks in [('konstfack',['konstfack-bild-grundskola','konstfack-slojd-grundskola','konstfack-bild-gymnasium']),('finnish_a',['uef-slojd','helsingfors-slojd']),('finnish_b',['turku-slojd','abo-akademi-slojd']),('existing',['aalto-bild','lappland-bild'])]:
+ for name,tracks in [('konstfack',['konstfack-bild-grundskola','konstfack-slojd-grundskola','konstfack-bild-gymnasium']),('finnish_a',['uef-slojd','helsingfors-slojd']),('finnish_b',['turku-slojd','abo-akademi-slojd']),('existing',['aalto-bild','lappland-bild']),('umea',['umea-bild','umea-slojd']),('goteborg',['goteborg-bild-grundskola','goteborg-bild-gymnasium','goteborg-slojd-grundskola'])]:
   rows=[{k:v for k,v in r.items() if k!='pages'} for r in results if r['track_id'] in tracks]
   dump(PRIVATE/('batch_'+name+'.json'),rows)
   print('BATCH',name,len(rows),flush=True)

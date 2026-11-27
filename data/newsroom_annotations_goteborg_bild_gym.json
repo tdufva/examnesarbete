@@ -1,0 +1,1400 @@
+[
+  {
+    "id": "013fd7d716a8c438afa432969e7799c37916612676c38fca1b404c417ff3518d",
+    "original_title": "Gymnasieelevers upplevelser av konstnärliga kreativa processer: En fenomenologisk intervjustudie",
+    "title_sv": "Gymnasieelevers upplevelser av konstnärliga kreativa processer: En fenomenologisk intervjustudie",
+    "authors": "Amanda Löf",
+    "author_count": 1,
+    "year": 2024,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2024.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 1,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 1,
+    "summary_sv": "Sex gymnasieelever får beskriva sina kreativa processer och hur det känns när dessa bedöms. Semistrukturerade intervjuer kombineras med visuell elicitering, där teckningar hjälper eleverna att uttrycka erfarenheter som kan vara svåra att formulera. En tolkande fenomenologisk analys visar både strukturerade och öppna sätt att arbeta. Flera elever är osäkra på vad en kreativ process innebär och vad läraren bedömer, samtidigt som de känner tillit till lärarens kompetens. Studien ger elevperspektiv på en undervisningsfråga, med ett begränsat urval från två skolor.",
+    "topic_sv": "Elevers erfarenheter av skapandeprocess och bedömning",
+    "primary_method": "Fenomenologisk/hermeneutisk studie",
+    "methods": [
+      {
+        "label": "Fenomenologisk undersökning",
+        "kind": "design",
+        "pdf_page": 1,
+        "evidence_sv": "Undersökningen utgår från elevernas levda erfarenheter av konstnärliga kreativa processer."
+      },
+      {
+        "label": "Semistrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 21,
+        "evidence_sv": "Sex elever intervjuas individuellt med öppna frågor och möjlighet till följdfrågor."
+      },
+      {
+        "label": "Visuell elicitering med elevteckningar",
+        "kind": "insamling",
+        "pdf_page": 22,
+        "evidence_sv": "Elevernas ritande används för att stödja samtalet om egna kreativa processer."
+      },
+      {
+        "label": "Tolkande fenomenologisk analys (IPA)",
+        "kind": "analys",
+        "pdf_page": 24,
+        "evidence_sv": "Varje intervju analyseras först för sig genom upprepade läsningar och meningskoncentration, innan erfarenheterna jämförs."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen.",
+    "themes": [
+      "Undervisning och lärande",
+      "Konstnärlig praktik"
+    ],
+    "research_settings": [
+      "Gymnasium"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Gymnasieelever"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      21,
+      22,
+      24
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "46aaf7598fc3af1c41c9e7ee091d0176a9895db00f03d89e7671e7b8c90b4ae9",
+    "original_title": "Barn, sorg och skola: En a/r/tografisk studie om hur bildlärare och annan skolpersonal kan bemöta barn före, efter och under sorg",
+    "title_sv": "Barn, sorg och skola: En a/r/tografisk studie om hur bildlärare och annan skolpersonal kan bemöta barn före, efter och under sorg",
+    "authors": "Jenny Jansson",
+    "author_count": 1,
+    "year": 2024,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2024.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Föräldrars erfarenheter används för att undersöka hur skolan kan möta barn som sörjer. Intervjuer från en tidigare undersökning bearbetas genom lyssnande, skrivande och eget bildskapande i en a/r/tografisk process. Färg och rörelse blir delar av analysen, där de konstnärliga och pedagogiska rollerna samverkar. Resultatet framhåller att vuxna behöver ge tid, bekräfta känslor och våga samtala om sorg. Underlaget ger föräldrarnas perspektiv och författarens konstnärliga tolkning. Det prövar inga bestämda undervisningsinsatsers effekter på barn och bygger på ett begränsat intervjumaterial.",
+    "topic_sv": "Sorg, omsorg och skolans bemötande",
+    "primary_method": "Konstnärlig/konstbaserad forskning",
+    "methods": [
+      {
+        "label": "A/r/tografisk undersökning",
+        "kind": "design",
+        "pdf_page": 17,
+        "evidence_sv": "Författaren förenar forskar-, konstnärs- och lärarrollen genom bildskapande och skrivande."
+      },
+      {
+        "label": "Halvstrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 19,
+        "evidence_sv": "Ett tidigare insamlat material med föräldraintervjuer återanvänds med en skolrelaterad frågeställning."
+      },
+      {
+        "label": "Eget bildskapande som material",
+        "kind": "insamling",
+        "pdf_page": 20,
+        "evidence_sv": "Måleri och linjer ingår i den undersökande bearbetningen av intervjuerna."
+      },
+      {
+        "label": "Konstnärlig bearbetning och jämförande analys",
+        "kind": "analys",
+        "pdf_page": 20,
+        "evidence_sv": "Intervjusvarens likheter och skillnader utforskas genom återkommande lyssnande, konstskapande och text."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen. Empirin har samlats utanför skolan genom föräldraintervjuer. Skolans bemötande är den didaktiska frågan.",
+    "themes": [
+      "Välbefinnande och omsorg",
+      "Konstnärlig praktik",
+      "Undervisning och lärande"
+    ],
+    "research_settings": [
+      "Annat"
+    ],
+    "artistic_component": true,
+    "participant_groups_sv": [
+      "Föräldrar"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      3,
+      17,
+      19,
+      20
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "0caa85defc8a6661850aacbd8bf016d52780073fd2927b2798d2e7d7c7e41f86",
+    "original_title": "GRÖNT GRÄS, SPAGETTI OCH KÖTTFÄRSSÅS: En autoetnografisk studie om lust och olust i konstnärligt skapande",
+    "title_sv": "GRÖNT GRÄS, SPAGETTI OCH KÖTTFÄRSSÅS: En autoetnografisk studie om lust och olust i konstnärligt skapande",
+    "authors": "Mikaela Prodromou",
+    "author_count": 1,
+    "year": 2024,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2024.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Författaren undersöker lust och motstånd genom att själv genomföra en fotografisk uppgift tillsammans med gymnasieelever. Autoetnografiska erfarenheter och deltagande observationer relateras till forskning om motivation, kreativitet och flow. Arbetet visar hur lust och olust kan skifta under skapandet och hur yttre krav ibland hjälper en process att börja. Skriftliga gestaltningar används för att göra erfarenheterna begripliga. De didaktiska resonemangen gäller bland annat uppgiftens formulering, miljön och stöd över den första tröskeln. Resultatet bygger på en situerad självundersökning med observationer av undervisningen.",
+    "topic_sv": "Lust och motstånd i konstnärliga processer",
+    "primary_method": "Autoetnografi",
+    "methods": [
+      {
+        "label": "Autoetnografi och a/r/tografi",
+        "kind": "design",
+        "pdf_page": 6,
+        "evidence_sv": "Författaren undersöker egna erfarenheter i rollen som konstnär, forskare och blivande lärare."
+      },
+      {
+        "label": "Deltagande observation",
+        "kind": "insamling",
+        "pdf_page": 8,
+        "evidence_sv": "Författaren följer undervisningen och genomför samma fotouppgift som eleverna."
+      },
+      {
+        "label": "Eget fotografiskt skapande och självbiografiska reflektioner",
+        "kind": "insamling",
+        "pdf_page": 8,
+        "evidence_sv": "Det egna arbetet med fotouppgiften ger erfarenhetsmaterial om lust och olust."
+      },
+      {
+        "label": "Grundad teori i autoetnografisk analys",
+        "kind": "analys",
+        "pdf_page": 13,
+        "evidence_sv": "Självbiografiska erfarenheter och tidigare begrepp används för att utveckla förklaringar till det upplevda."
+      },
+      {
+        "label": "Skriftlig konstnärlig bearbetning",
+        "kind": "analys",
+        "pdf_page": 6,
+        "evidence_sv": "Berättande gestaltningar används inom det konstbaserade undersökandet."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen.",
+    "themes": [
+      "Konstnärlig praktik",
+      "Kropp, sinnen och materialitet",
+      "Undervisning och lärande"
+    ],
+    "research_settings": [
+      "Gymnasium"
+    ],
+    "artistic_component": true,
+    "participant_groups_sv": [
+      "Gymnasieelever",
+      "Bildlärare",
+      "Författaren"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      6,
+      8,
+      13
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "fe06c8aef843d53c7b3bb718f70396d3ce396a3366c5c211dcd8143553bb46b0",
+    "original_title": "Den ovissa rörelsens möjligheter: En A/r/tografisk undersökning i inspiration",
+    "title_sv": "Den ovissa rörelsens möjligheter: En A/r/tografisk undersökning i inspiration",
+    "authors": "Cornelia Hed",
+    "author_count": 1,
+    "year": 2024,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2024.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Inspiration undersöks genom författarens egna erfarenheter från en konstnärlig fördjupningskurs och från uppsatsarbetet. Dagboksanteckningar läses återkommande i en autoetnografisk och a/r/tografisk process. Tematisk analys kombineras med ett rhizomatiskt perspektiv för att följa rörelser mellan inspiration, motstånd och nya möjligheter. Resultatet betonar öppenhet för oväntade förbindelser, medan tidskrav och prestationspress kan bromsa arbetet. Resonemangen förs vidare till hur bildlärare kan skapa utrymme för undersökande. Underlaget är en personlig process, och förslagen för undervisningen har inte prövats i en elevgrupp.",
+    "topic_sv": "Inspiration och ovisshet i konstnärligt undersökande",
+    "primary_method": "Autoetnografi",
+    "methods": [
+      {
+        "label": "A/r/tografisk och autoetnografisk undersökning",
+        "kind": "design",
+        "pdf_page": 24,
+        "evidence_sv": "Arbetet följer hur inspiration framträder i en konstnärlig och forskande process."
+      },
+      {
+        "label": "Dagböcker",
+        "kind": "insamling",
+        "pdf_page": 26,
+        "evidence_sv": "Kontinuerliga anteckningar från den egna processen används som empiriskt underlag."
+      },
+      {
+        "label": "Tematisk analys",
+        "kind": "analys",
+        "pdf_page": 27,
+        "evidence_sv": "Meningsbärande utsagor koncentreras, kodas och samlas till kategorier."
+      },
+      {
+        "label": "Rhizomatiskt perspektiv",
+        "kind": "perspektiv",
+        "pdf_page": 28,
+        "evidence_sv": "Rörelse, förbindelser och mellanrum används för att förstå inspirationens förlopp."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen.",
+    "themes": [
+      "Konstnärlig praktik",
+      "Identitet och profession",
+      "Undervisning och lärande"
+    ],
+    "research_settings": [
+      "Högskola"
+    ],
+    "artistic_component": true,
+    "participant_groups_sv": [
+      "Författaren"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      24,
+      26,
+      27,
+      28
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "dfec3d8be665ebc3d3edc04c0172496e403d0fa4b3fe11a45b002ec967105f78",
+    "original_title": "Balansera, se och samtala: Lärares uppfattningar och strategier för att påverka elevers motivation i lärande i bildämnena",
+    "title_sv": "Balansera, se och samtala: Lärares uppfattningar och strategier för att påverka elevers motivation i lärande i bildämnena",
+    "authors": "Jenny Tengström",
+    "author_count": 1,
+    "year": 2024,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2024.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 1,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 1,
+    "summary_sv": "Fem lärare i ett gymnasialt arbetslag får beskriva sina strategier för elevers motivation i bildämnen. Semistrukturerade intervjuer analyseras med stöd av Illeris dimensioner innehåll, drivkraft och samspel. Analysen sorterar strategier och synliggör både återkommande drag och sådant som faller utanför modellen. Samtal med eleverna, tillit och bekräftelse får stor betydelse. Lärarna beskriver också en balans mellan struktur, valmöjligheter och olika motivationsformer. Studien visar ett arbetslags resonemang om den egna praktiken. Några effekter av strategierna på elevernas faktiska lärande mäts inte.",
+    "topic_sv": "Lärarstrategier för motivation i bildämnen",
+    "primary_method": "Intervjustudie",
+    "methods": [
+      {
+        "label": "Kvalitativ intervjustudie",
+        "kind": "design",
+        "pdf_page": 22,
+        "evidence_sv": "Lärarnas uppfattningar undersöks genom intervjuer i ett gemensamt arbetslag."
+      },
+      {
+        "label": "Semistrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 22,
+        "evidence_sv": "Fem lärare intervjuas om konkreta arbetssätt för elevers motivation."
+      },
+      {
+        "label": "Teoristyrd kategorisering och kvantifiering",
+        "kind": "analys",
+        "pdf_page": 24,
+        "evidence_sv": "Motivationsstrategier kodas och ordnas efter lärandemodellens dimensioner, med kompletterande kategorier och antalsöversikt."
+      },
+      {
+        "label": "Illeris lärandeteori",
+        "kind": "perspektiv",
+        "pdf_page": 25,
+        "evidence_sv": "Innehåll, drivkraft och samspel ger analytiska ingångar till lärarnas strategier."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen.",
+    "themes": [
+      "Undervisning och lärande",
+      "Samarbete och gemenskap"
+    ],
+    "research_settings": [
+      "Gymnasium"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Bildlärare"
+    ],
+    "source_pdf_pages": [
+      1,
+      3,
+      22,
+      24,
+      25
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "a7bf1f78fda943f447e6823f61e20aa490d8f66f4e7cc959446479dfd964af25",
+    "original_title": "”Det är väl mest bara för läraren?”: En fenomenologisk autoetnografi om processdokumentationens betydelse för individen i en bilddidaktisk kontext",
+    "title_sv": "”Det är väl mest bara för läraren?”: En fenomenologisk autoetnografi om processdokumentationens betydelse för individen i en bilddidaktisk kontext",
+    "authors": "Agnes Wahlberg",
+    "author_count": 1,
+    "year": 2024,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2024.",
+    "language": "sv",
+    "degree_level": "unknown",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå och 15 hp samt både ämneslärarprogrammet och master i bildpedagogik. Vilken examensväg det enskilda arbetet tillhör har inte fastställts; nivån är avancerad men examenstypen kodas som okänd.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Författaren undersöker vad processdokumentation kan betyda genom eget risotryck och samtal med gymnasieelever. En fenomenologisk autoetnografi förenar konstnärligt undersökande, en anteckningsbok och interaktiva gruppintervjuer. Den tematiska analysen visar att flera uttrycksformer kan fånga fler sidor av skapandet. Elevernas skriftliga redovisningar framstår ofta som separerade från själva arbetet och görs för lärarens skull. Studien skiljer mellan dokumentation som sker i processen och berättelser som formas i efterhand. Kombinationen av självundersökning och elevsamtal ger situerad kunskap om dokumentationens möjligheter och svårigheter.",
+    "topic_sv": "Multimodal dokumentation av skapandeprocessen",
+    "primary_method": "Autoetnografi",
+    "methods": [
+      {
+        "label": "Fenomenologisk autoetnografi och a/r/tografi",
+        "kind": "design",
+        "pdf_page": 21,
+        "evidence_sv": "Ett konstnärligt självundersökande förenas med elevers erfarenheter genom en fenomenologisk ingång."
+      },
+      {
+        "label": "Eget gestaltande arbete som material",
+        "kind": "insamling",
+        "pdf_page": 24,
+        "evidence_sv": "Författaren följer den egna skapandeprocessen under en kurs i risotryck."
+      },
+      {
+        "label": "Processdagbok och multimodal dokumentation",
+        "kind": "insamling",
+        "pdf_page": 25,
+        "evidence_sv": "En anteckningsbok och flera dokumentationsformer används under det egna skapandet."
+      },
+      {
+        "label": "Interaktiva gruppintervjuer",
+        "kind": "insamling",
+        "pdf_page": 28,
+        "evidence_sv": "Gymnasieelever samtalar i grupper om sina erfarenheter av processdokumentation."
+      },
+      {
+        "label": "Tematisk analys",
+        "kind": "analys",
+        "pdf_page": 29,
+        "evidence_sv": "Intervjusamtalen kodas och prövas i olika tematiska grupperingar."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen. Titelbladet nämner två utbildningsvägar, vilket begränsar tolkningen av examensbenämningen.",
+    "themes": [
+      "Undervisning och lärande",
+      "Konstnärlig praktik",
+      "Identitet och profession"
+    ],
+    "research_settings": [
+      "Gymnasium",
+      "Fritid och hobby"
+    ],
+    "artistic_component": true,
+    "participant_groups_sv": [
+      "Gymnasieelever",
+      "Författaren"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      21,
+      24,
+      25,
+      28,
+      29
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "acd608a080f0be02a5c1f80e93c1f62cab5e548d86aa8b2a6f41df46b0d84be1",
+    "original_title": "Learning in the non-material world: En fenomenologisk studie om svenska museers användning av videor som medium för museipedagogik",
+    "title_sv": "Lärande i den icke-materiella världen: En fenomenologisk studie om svenska museers användning av videor som medium för museipedagogik",
+    "authors": "Felix Lundh",
+    "author_count": 1,
+    "year": 2024,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2024.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 1,
+    "credits": null,
+    "credit_scope": "unknown",
+    "credits_pdf_page": null,
+    "summary_sv": "Museers pedagogiska videor undersöks genom en kartläggning av videomaterial och intervjuer med personer som arbetar med produktionen. Reflexiv tematisk analys används för videorna och tolkande fenomenologisk analys för intervjuerna. Deltagarna beskriver filmernas möjligheter att väcka intresse, förbereda besök och öka tillgängligheten. Samtidigt kräver produktionen tid, kunskap och resurser, och videon kan ge begränsat socialt samspel. Den upplevda platsbundna museierfarenheten är svår att återskapa. Arbetet belyser flera museers perspektiv på mediet. Elevers egna erfarenheter och läranderesultat ingår inte i intervjumaterialet.",
+    "topic_sv": "Museipedagogiska videors möjligheter och begränsningar",
+    "primary_method": "Fenomenologisk/hermeneutisk studie",
+    "methods": [
+      {
+        "label": "Fenomenologisk undersökning",
+        "kind": "design",
+        "pdf_page": 24,
+        "evidence_sv": "Studien prioriterar museipersonalens upplevelser och kombinerar två kvalitativa analysvägar."
+      },
+      {
+        "label": "Urval av pedagogiska videor",
+        "kind": "insamling",
+        "pdf_page": 25,
+        "evidence_sv": "Videor från de deltagande museernas verksamheter samlas och kategoriseras."
+      },
+      {
+        "label": "Kvalitativa intervjuer",
+        "kind": "insamling",
+        "pdf_page": 29,
+        "evidence_sv": "Fyra personer med erfarenhet av museernas videoproduktion intervjuas."
+      },
+      {
+        "label": "Reflexiv tematisk analys",
+        "kind": "analys",
+        "pdf_page": 24,
+        "evidence_sv": "Videomaterialet kodas för att skapa en översikt över pedagogiska videoformer."
+      },
+      {
+        "label": "Tolkande fenomenologisk analys (IPA)",
+        "kind": "analys",
+        "pdf_page": 30,
+        "evidence_sv": "Intervjuerna analyseras genom upprepade läsningar och tolkning av individuella och gemensamma erfarenhetsteman."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen. Titelbladet anger kursen LGBD6A och avancerad nivå men ingen individuell poängomfattning. Poäng har därför lämnats obekräftade.",
+    "themes": [
+      "Digital kultur och medier",
+      "Undervisning och lärande",
+      "Estetik och visuell kultur"
+    ],
+    "research_settings": [
+      "Yrkesliv",
+      "Arkiv, texter och föremål"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Museipersonal"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      24,
+      25,
+      29,
+      30
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "11ff5d3abfd99963d43614b5cb79d5dd3912caeae219ba8ab82214dcc6be1518",
+    "original_title": "”Språket bär handens kunskap”: En kvalitativ studie om den sociala interaktionen, visuell litteracitet och reflektionsförmågan inom gymnasieskolans bildämne",
+    "title_sv": "”Språket bär handens kunskap”: En kvalitativ studie om den sociala interaktionen, visuell litteracitet och reflektionsförmågan inom gymnasieskolans bildämne",
+    "authors": "Tilda Ottosson",
+    "author_count": 1,
+    "year": 2024,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2024.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 2,
+    "credits": 30,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Tre gymnasielärares samtal om bilder står i centrum för en studie av språk, visuell litteracitet och reflektion. Individuella semistrukturerade intervjuer analyseras tematiskt med ett sociokulturellt perspektiv. Resultatet framhåller hur gemensamma begrepp, handledning och samtal hjälper elever att formulera erfarenheter från skapandet. Språket blir ett redskap för att synliggöra sådant som kan vara svårt att visa enbart i en färdig bild. Studien beskriver lärarnas förståelse av undervisningen och dess möjligheter. Elevers faktiska utveckling av reflektionsförmåga följs inte över tid i detta material.",
+    "topic_sv": "Språk, bildsamtal och reflektion",
+    "primary_method": "Intervjustudie",
+    "methods": [
+      {
+        "label": "Kvalitativ intervjustudie",
+        "kind": "design",
+        "pdf_page": 26,
+        "evidence_sv": "Studien undersöker hur lärare talar om bildsamtal och elevers reflektion."
+      },
+      {
+        "label": "Semistrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 27,
+        "evidence_sv": "Personliga intervjuer genomförs med lärare utifrån förberedda teman och följdfrågor."
+      },
+      {
+        "label": "Deduktiv tematisk analys",
+        "kind": "analys",
+        "pdf_page": 29,
+        "evidence_sv": "Materialet kodas genom teman för social interaktion, visuell litteracitet och lärande."
+      },
+      {
+        "label": "Sociokulturellt perspektiv",
+        "kind": "perspektiv",
+        "pdf_page": 26,
+        "evidence_sv": "Språklig mediering och social praktik ger tolkningsram för lärarutsagorna."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen. Titelbladets uttryckliga uppgift är 30 hp för detta arbete, trots samma kurskod som andra levererade arbeten om 15 hp.",
+    "themes": [
+      "Undervisning och lärande",
+      "Estetik och visuell kultur",
+      "Kunskap och vetenskap"
+    ],
+    "research_settings": [
+      "Gymnasium"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Bildlärare"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      26,
+      27,
+      29
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "5a4fbba73e23c4c7577c13e93c240b7b6e8e18fbe91d44feed6beb53b8fbd425",
+    "original_title": "Hand i hand: En kvalitativ studie om relationen mellan bildlärares egna konstnärliga praktiker och deras undervisning",
+    "title_sv": "Hand i hand: En kvalitativ studie om relationen mellan bildlärares egna konstnärliga praktiker och deras undervisning",
+    "authors": "Jenny Jansson",
+    "author_count": 1,
+    "year": 2025,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2025.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Sju gymnasielärare med egen konstnärlig praktik intervjuas om sambandet mellan skapande och undervisning. Den fenomenologiskt orienterade studien använder semistrukturerade intervjuer och tematisk analys. Lärarna beskriver hur tekniker, teman och förhållningssätt från den egna praktiken kan föras in i undervisningen. Elevernas arbete kan också inspirera lärarnas konstnärliga utveckling. Gränsen mellan yrkesrollerna varierar mellan deltagarna. Urvalet omfattar lärare som redan har en aktiv konstnärlig praktik, vilket behöver följa läsningen av resultaten. Arbetet undersöker deras berättelser om skapandet och innefattar ingen egen konstbaserad forskningsprocess.",
+    "topic_sv": "Konstnärsrollen och lärarprofessionen",
+    "primary_method": "Fenomenologisk/hermeneutisk studie",
+    "methods": [
+      {
+        "label": "Fenomenologisk intervjustudie",
+        "kind": "design",
+        "pdf_page": 12,
+        "evidence_sv": "Lärares erfarenheter av dubbla yrkesroller undersöks med kvalitativa intervjuer."
+      },
+      {
+        "label": "Semistrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 12,
+        "evidence_sv": "Sju lärare med aktiv egen konstnärlig praktik rekryteras för att beskriva sambanden med undervisning."
+      },
+      {
+        "label": "Tematisk analys",
+        "kind": "analys",
+        "pdf_page": 16,
+        "evidence_sv": "Återkommande koder prövas och grupperas i teman som belyser kopplingarna mellan rollerna."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen. Konstnärlig praktik är studiens ämne. Det empiriska underlaget består av intervjuer.",
+    "themes": [
+      "Identitet och profession",
+      "Konstnärlig praktik",
+      "Undervisning och lärande"
+    ],
+    "research_settings": [
+      "Gymnasium",
+      "Yrkesliv"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Bildlärare"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      12,
+      16
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "5258f64f8c71c6eee89feb394985b96d7def67973e0ee964fb5eb0cdf7eb2b63",
+    "original_title": "HJÄRNAN ÄR LIKA TYST SOM HÖGLJUDD: En autoetnografisk studie om inspiration, glappet och kreativa processer",
+    "title_sv": "HJÄRNAN ÄR LIKA TYST SOM HÖGLJUDD: En autoetnografisk studie om inspiration, glappet och kreativa processer",
+    "authors": "Mikaela Prodromou",
+    "author_count": 1,
+    "year": 2025,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2025.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Inspirationens relation till skapande utforskas genom en egen måleriprocess och intervjuer med elever och bildlärare. Författaren filmar sitt arbete, använder visuell elicitering i samtalen och analyserar materialet inom en narrativ autoetnografi. Grundad teori ger stöd för kodning och utveckling av begrepp. Ett återkommande innehåll är mellanrummet mellan att känna sig inspirerad och faktiskt börja skapa, där känslor, intryck och reflektioner påverkar förloppet. Studien för resonemang om hur undervisningen kan ge plats åt detta. Resultatet bygger på ett begränsat material och full teoretisk mättnad uppges inte ha nåtts.",
+    "topic_sv": "Inspiration och tröskeln till konstnärlig handling",
+    "primary_method": "Autoetnografi",
+    "methods": [
+      {
+        "label": "Narrativ autoetnografi och a/r/tografi",
+        "kind": "design",
+        "pdf_page": 7,
+        "evidence_sv": "Egna erfarenheter vävs samman med deltagarnas berättelser och konstbaserat undersökande."
+      },
+      {
+        "label": "Semistrukturerade intervjuer med visuell elicitering",
+        "kind": "insamling",
+        "pdf_page": 11,
+        "evidence_sv": "Elever och lärare tar med inspirerande föremål eller uttryck som stöd för samtalen."
+      },
+      {
+        "label": "Videodokumentation av eget måleri",
+        "kind": "insamling",
+        "pdf_page": 13,
+        "evidence_sv": "En filmad skapandeprocess transkriberas med fokus på både tal och handling."
+      },
+      {
+        "label": "Grundad teori och narrativ analys",
+        "kind": "analys",
+        "pdf_page": 17,
+        "evidence_sv": "Öppen och teoretisk kodning kombineras med en sammanvävd personlig berättelse."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen. Grundad teori används för analys inom den autoetnografiska studien. Författaren anger att teoretisk mättnad sannolikt inte uppnåtts fullt ut.",
+    "themes": [
+      "Konstnärlig praktik",
+      "Kropp, sinnen och materialitet",
+      "Undervisning och lärande"
+    ],
+    "research_settings": [
+      "Gymnasium",
+      "Annat"
+    ],
+    "artistic_component": true,
+    "participant_groups_sv": [
+      "Gymnasieelever",
+      "Bildlärare",
+      "Författaren"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      7,
+      11,
+      13,
+      17,
+      18
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "6f428690f5ba9bd4d4b62afe6571df757c4f158e71a891f46c12a3504261a207",
+    "original_title": "Reflektion i bildämnet: En kvalitativ intervjustudie om bildlärares syn på språkliga krav i undervisning och bedömning inom det estetiska programmet",
+    "title_sv": "Reflektion i bildämnet: En kvalitativ intervjustudie om bildlärares syn på språkliga krav i undervisning och bedömning inom det estetiska programmet",
+    "authors": "Caisa Westh",
+    "author_count": 1,
+    "year": 2025,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2025.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Tre erfarna bildlärare intervjuas om språkliga krav, reflektion och bedömning på gymnasiets estetiska program. Semistrukturerade djupintervjuer bearbetas genom tematisk analys och tolkas med Illeris lärandeteori. Lärarna beskriver reflektion som betydelsefull för konstnärlig utveckling, samtidigt som omfattande skrivkrav och otydliga förväntningar kan minska motivationen. Återkoppling, individuell handledning och flera uttrycksformer framträder som stöd. Arbetet synliggör spänningen mellan praktiskt kunnande och det som elever behöver formulera i ord. Underlaget återger lärarnas erfarenheter från två skolor och följer inga elevgruppers lärande över tid.",
+    "topic_sv": "Språkliga krav och reflektion i praktiskt lärande",
+    "primary_method": "Intervjustudie",
+    "methods": [
+      {
+        "label": "Kvalitativ intervjustudie",
+        "kind": "design",
+        "pdf_page": 22,
+        "evidence_sv": "Undersökningen inriktas på lärarnas erfarenheter och tolkningar av språkliga krav."
+      },
+      {
+        "label": "Semistrukturerade djupintervjuer",
+        "kind": "insamling",
+        "pdf_page": 22,
+        "evidence_sv": "Tre lärare får tala relativt fritt med stöd av en intervjuguide."
+      },
+      {
+        "label": "Tematisk analys",
+        "kind": "analys",
+        "pdf_page": 24,
+        "evidence_sv": "Intervjutranskriptionerna färgmarkeras, kodas och jämförs för att utveckla teman."
+      },
+      {
+        "label": "Illeris lärandeteori",
+        "kind": "perspektiv",
+        "pdf_page": 24,
+        "evidence_sv": "Lärandets dimensioner används för att tolka sambanden mellan språk, reflektion och motivation."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen. Filnamnet anger LGBD1A medan titelbladet anger LGBD2A. Titelbladets nivå, termin och poäng används.",
+    "themes": [
+      "Undervisning och lärande",
+      "Kunskap och vetenskap",
+      "Makt, delaktighet och rättvisa"
+    ],
+    "research_settings": [
+      "Gymnasium"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Bildlärare"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      22,
+      24
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "9c388c107105429fd7da37725bda99522d6d702b145196bf4d8efdefa42fa35d",
+    "original_title": "Bildlärares förutsättningar att påverka materialtillgången i undervisningen: En kvalitativ studie",
+    "title_sv": "Bildlärares förutsättningar att påverka materialtillgången i undervisningen: En kvalitativ studie",
+    "authors": "Frida Johansson",
+    "author_count": 1,
+    "year": 2025,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2025.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Sex bildlärare på högstadiet och gymnasiet intervjuas om tillgången till undervisningsmaterial och sina möjligheter att påverka den. Induktiv tematisk analys kombineras med sociokulturella perspektiv och teori om praktikarkitekturer. Resultatet visar hur ekonomi, ledningens prioriteringar och organisation formar materialval och didaktiska beslut. Lärarna beskriver också egna initiativ, alternativa material och anpassningar när resurserna är begränsade. Studien knyter materiella villkor till professionellt handlingsutrymme och elevers möjligheter att arbeta. Den bygger på lärarutsagor och mäter inga direkta samband mellan resursnivå och elevernas prestationer.",
+    "topic_sv": "Materialresurser och professionellt handlingsutrymme",
+    "primary_method": "Intervjustudie",
+    "methods": [
+      {
+        "label": "Kvalitativ intervjustudie",
+        "kind": "design",
+        "pdf_page": 18,
+        "evidence_sv": "Lärares erfarenheter av materialresurser undersöks i två skolformer."
+      },
+      {
+        "label": "Semistrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 18,
+        "evidence_sv": "Sex lärare intervjuas, fördelade mellan högstadium och gymnasium."
+      },
+      {
+        "label": "Induktiv tematisk analys",
+        "kind": "analys",
+        "pdf_page": 20,
+        "evidence_sv": "Utsagor kodas och förs samman i kategorier och teman om material och organisatoriska villkor."
+      },
+      {
+        "label": "Sociokulturellt perspektiv och praktikarkitekturer",
+        "kind": "perspektiv",
+        "pdf_page": 18,
+        "evidence_sv": "Undervisningsresurser förstås i relation till sociala och organisatoriska strukturer."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen.",
+    "themes": [
+      "Material, teknik och tillverkning",
+      "Undervisning och lärande",
+      "Makt, delaktighet och rättvisa",
+      "Identitet och profession"
+    ],
+    "research_settings": [
+      "Grundskola",
+      "Gymnasium"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Bildlärare"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      18,
+      20
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "38947324ded17dd0c39f8ebc58add8132b5496221e8fb8e5c9a2cc97a318e1ef",
+    "original_title": "Beröm i bildundervisningen: En undersökning om hur gymnasieelever påverkas av beröm under skapandeprocessen",
+    "title_sv": "Beröm i bildundervisningen: En undersökning om hur gymnasieelever påverkas av beröm under skapandeprocessen",
+    "authors": "Katrine Lif",
+    "author_count": 1,
+    "year": 2025,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2025.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Gymnasieelevers erfarenheter av beröm undersöks genom en teckningsworkshop och efterföljande fokusgruppsintervjuer. Elever med olika mycket bildstudier får beskriva hur bekräftelse och kritik upplevs under skapandet. En innehållsanalys visar att beröm kan ge motivation och glädje, men också väcka irritation när det känns oäkta eller dåligt anpassat. Eleverna efterfrågar ofta konstruktiv respons och uppskattning vid tillfällen då de själva har ansträngt sig. Studien nyanserar antagandet att beröm alltid förstärker lärande. Resultaten gäller deltagarnas beskrivningar och är inga experimentella effektmått på prestation eller motivation.",
+    "topic_sv": "Elevers upplevelser av beröm och återkoppling",
+    "primary_method": "Annan kvalitativ studie",
+    "methods": [
+      {
+        "label": "Kvalitativ undersökning med workshop och intervjuer",
+        "kind": "design",
+        "pdf_page": 23,
+        "evidence_sv": "En gemensam teckningssituation följs av samtal om beröm och skapande."
+      },
+      {
+        "label": "Teckningsworkshop",
+        "kind": "insamling",
+        "pdf_page": 24,
+        "evidence_sv": "Eleverna tecknar och ger och får beröm inför gruppsamtalen."
+      },
+      {
+        "label": "Semistrukturerade fokusgruppsintervjuer",
+        "kind": "insamling",
+        "pdf_page": 23,
+        "evidence_sv": "Eleverna intervjuas i grupper om upplevelser och önskemål kring beröm."
+      },
+      {
+        "label": "Kvalitativ innehållsanalys",
+        "kind": "analys",
+        "pdf_page": 28,
+        "evidence_sv": "Materialet kodas efter forskningsfrågorna och ordnas för att beskriva hur deltagarna uppfattar beröm."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen. Workshopen används för att väcka erfarenheter inför intervjuerna. Arbetet har inte kodats som experiment eller aktionsforskning.",
+    "themes": [
+      "Undervisning och lärande",
+      "Välbefinnande och omsorg"
+    ],
+    "research_settings": [
+      "Gymnasium"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Gymnasieelever"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      23,
+      24,
+      28
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "3aed02e96aa5917415c0a37420c279f4b7e7290a7aea0422556da2c0b1c4b1a6",
+    "original_title": "Learning through the arts: A visual ethnography of educational practices at Arts Commons",
+    "title_sv": "Lärande genom konsten: En visuell etnografi av pedagogiska praktiker på Arts Commons",
+    "authors": "Martin Ljungqvist",
+    "author_count": 1,
+    "year": 2025,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2025. Det observerade fältarbetet genomfördes våren 2024.",
+    "language": "en",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "En visuell etnografi undersöker konstpedagogiska aktiviteter på en kulturinstitution i Kanada. Deltagande observation, fältanteckningar, fotografier och skisser används för att följa hur barn, pedagoger och konstnärer samspelar under undervisningen. Analysen ordnar observationerna narrativt, kategoriserar innehållet och tolkar det sociokulturellt. Studien beskriver kroppsliga, multimodala och gemenskapsorienterade arbetssätt som ger barn flera sätt att delta. Författaren diskuterar deras relevans för svensk bildundervisning. Underlaget är ett kort fältarbete på en institution, vilket begränsar överförbarheten. Vissa illustrationer har bearbetats med generativ AI och behöver läsas som bearbetade framställningar.",
+    "topic_sv": "Konstpedagogik och gemenskap på en kulturinstitution",
+    "primary_method": "Etnografi",
+    "methods": [
+      {
+        "label": "Visuell etnografi",
+        "kind": "design",
+        "pdf_page": 23,
+        "evidence_sv": "Fältarbetet kombinerar etnografiska, visuella och rumsliga ingångar till pedagogisk praktik."
+      },
+      {
+        "label": "Deltagande observation och fältanteckningar",
+        "kind": "insamling",
+        "pdf_page": 24,
+        "evidence_sv": "Aktiviteter, samspel och rumsliga förhållanden följs på plats och dokumenteras fortlöpande."
+      },
+      {
+        "label": "Fotografier och skisser",
+        "kind": "insamling",
+        "pdf_page": 26,
+        "evidence_sv": "Bilder och handritade skisser dokumenterar miljöer och pedagogiska situationer."
+      },
+      {
+        "label": "Innehållsanalys med narrativ strukturering",
+        "kind": "analys",
+        "pdf_page": 29,
+        "evidence_sv": "Observationerna ordnas i berättande förlopp och kodas i återkommande kategorier."
+      },
+      {
+        "label": "Sociokulturell tolkning",
+        "kind": "analys",
+        "pdf_page": 30,
+        "evidence_sv": "Kategorierna relateras till forskarposition, materialets form och den sociala kontexten."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen. Fältarbetet gjordes 2024 och titelbladet daterar uppsatsen till 2025. Vissa skisser och illustrationer har AI-bearbetats enligt metodredovisningen.",
+    "themes": [
+      "Undervisning och lärande",
+      "Samarbete och gemenskap",
+      "Makt, delaktighet och rättvisa",
+      "Kropp, sinnen och materialitet"
+    ],
+    "research_settings": [
+      "Grundskola",
+      "Annat"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Grundskoleelever",
+      "Konstpedagoger",
+      "Undervisande konstnärer"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      23,
+      24,
+      26,
+      29,
+      30
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "45b977eeb09692b8c25f508203ba215d8efef7ce8465bdee035fd60b7b0e3ceb",
+    "original_title": "Anpassningar i bildämnet: En studie om bildlärares erfarenheter av extra anpassningar i undervisningen",
+    "title_sv": "Anpassningar i bildämnet: En studie om bildlärares erfarenheter av extra anpassningar i undervisningen",
+    "authors": "Mathilda Eskilsson",
+    "author_count": 1,
+    "year": 2025,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2025.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Fem bildlärare får beskriva vilka extra anpassningar de använder och hur dessa genomförs i undervisningen. Semistrukturerade intervjuer bearbetas med kvalitativ innehållsanalys. Studien omfattar erfarenheter från grundskola och anpassad gymnasieskola. Resultatet betonar relationer, kommunikation och flexibilitet i arbetet med att möta elevers behov. Anpassningar som utvecklas tillsammans med eleverna beskrivs som värdefulla, samtidigt som tid och skilda kollegiala förhållningssätt kan försvåra arbetet. Resultaten ger exempel på lärares erfarenheter av stöd i bildämnet. Elevernas egna perspektiv och insatsernas effekter undersöks inte direkt i intervjustudien.",
+    "topic_sv": "Extra anpassningar och relationellt stöd i bildämnet",
+    "primary_method": "Intervjustudie",
+    "methods": [
+      {
+        "label": "Kvalitativ intervjustudie",
+        "kind": "design",
+        "pdf_page": 17,
+        "evidence_sv": "Lärares erfarenheter av extra anpassningar undersöks genom individuella samtal."
+      },
+      {
+        "label": "Semistrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 17,
+        "evidence_sv": "Förberedda frågor kombineras med följdfrågor och aktivt lyssnande."
+      },
+      {
+        "label": "Kvalitativ innehållsanalys",
+        "kind": "analys",
+        "pdf_page": 21,
+        "evidence_sv": "Relevanta meningsenheter kodas, jämförs och grupperas i kategorier om anpassningar."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen.",
+    "themes": [
+      "Undervisning och lärande",
+      "Makt, delaktighet och rättvisa",
+      "Välbefinnande och omsorg"
+    ],
+    "research_settings": [
+      "Grundskola",
+      "Gymnasium"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Bildlärare"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      17,
+      21
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "9e7f19a3a2f90236dc498fdf8d420581c9005b2ecd0b347dfcb06f224e3044f5",
+    "original_title": "Bildlärares upplevelser av att undervisa kreativa processer",
+    "title_sv": "Bildlärares upplevelser av att undervisa kreativa processer",
+    "authors": "Viktoria Robinsson",
+    "author_count": 1,
+    "year": 2025,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2025.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Tre lärare på högstadiet och gymnasiet intervjuas om hur de stödjer elevers kreativa processer. En fenomenologisk ansats och tematisk analys används för att förstå deras erfarenheter av undervisningens villkor. Resultatet tar upp läroplaner, scheman, relationer, elevintresse, arbetsbelastning och stöd från kollegor och ledning. Författaren relaterar frågan till tidigare eget konstnärligt undersökande, som utgör bakgrund till intervjustudien. Lärarnas berättelser visar flera villkor som samspelar när elever ska få möjlighet att arbeta undersökande. Det lilla intervjumaterialet kan inte visa hur enskilda faktorer påverkar kreativiteten hos eleverna.",
+    "topic_sv": "Villkor för undervisning om kreativa processer",
+    "primary_method": "Fenomenologisk/hermeneutisk studie",
+    "methods": [
+      {
+        "label": "Fenomenologisk intervjustudie",
+        "kind": "design",
+        "pdf_page": 16,
+        "evidence_sv": "Studien fokuserar lärarnas levda erfarenheter av att undervisa kreativa processer."
+      },
+      {
+        "label": "Semistrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 21,
+        "evidence_sv": "Tre lärare intervjuas om undervisning, didaktiska beslut och styrdokument."
+      },
+      {
+        "label": "Tematisk analys",
+        "kind": "analys",
+        "pdf_page": 22,
+        "evidence_sv": "Meningsbärande utsagor koncentreras och tolkas för att utveckla teman."
+      },
+      {
+        "label": "Livsvärlds- och intentionalitetsteori",
+        "kind": "perspektiv",
+        "pdf_page": 22,
+        "evidence_sv": "Erfarenheternas mening förstås i relation till lärarnas livsvärld och riktning mot undervisningsuppgiften."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen. Ett tidigare a/r/tografiskt arbete ger bakgrund och förförståelse. Den aktuella undersökningens empiriska material är lärarintervjuer.",
+    "themes": [
+      "Undervisning och lärande",
+      "Identitet och profession",
+      "Konstnärlig praktik"
+    ],
+    "research_settings": [
+      "Grundskola",
+      "Gymnasium"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Bildlärare"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      16,
+      21,
+      22
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "e942e8f0fd49a1a13281e76cb38644ed32fc0a4effb02d63be9a8484a4962f95",
+    "original_title": "Läroplanens förändring i praktiken: Bildlärares upplevelser av hur skifte av läroplan har påverkat deras undervisning i klassrummet",
+    "title_sv": "Läroplanens förändring i praktiken: Bildlärares upplevelser av hur skifte av läroplan har påverkat deras undervisning i klassrummet",
+    "authors": "Alicia Johansson",
+    "author_count": 1,
+    "year": 2025,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2025.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Fyra bildlärare intervjuas om tidigare läroplansskiften och förberedelser inför Gy25. Undersökningen har en fenomenologisk och hermeneutisk orientering, där erfarenheter tolkas i relation till läroplansteori. De intervjuade beskriver att styrdokument har fått större betydelse, samtidigt som undervisningen också formas av förändringar i skolans organisation och ämnets ställning. Förberedelserna inför den kommande planen varierar mellan deltagarna. Studien synliggör hur lärare förstår kontinuitet och förändring i sitt arbete. Underlaget består av tillbakablickande berättelser och förväntningar före reformen, vilket begränsar slutsatser om dess genomförda konsekvenser.",
+    "topic_sv": "Läroplansreformer och bildlärares erfarenheter",
+    "primary_method": "Fenomenologisk/hermeneutisk studie",
+    "methods": [
+      {
+        "label": "Fenomenologisk intervjustudie",
+        "kind": "design",
+        "pdf_page": 19,
+        "evidence_sv": "Undersökningen försöker följsamt beskriva lärarnas egna erfarenheter av läroplansförändring."
+      },
+      {
+        "label": "Semistrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 18,
+        "evidence_sv": "Fyra lärare intervjuas med öppna huvudfrågor och möjlighet till följdfrågor."
+      },
+      {
+        "label": "Fenomenologisk hermeneutik",
+        "kind": "analys",
+        "pdf_page": 19,
+        "evidence_sv": "Intervjuerna tolkas och jämförs för att förstå erfarenheter och återkommande innebörder."
+      },
+      {
+        "label": "Läroplansteoretiskt perspektiv",
+        "kind": "perspektiv",
+        "pdf_page": 20,
+        "evidence_sv": "Lärarnas berättelser relateras till förändringar i utbildningens övergripande ramar."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen.",
+    "themes": [
+      "Undervisning och lärande",
+      "Identitet och profession"
+    ],
+    "research_settings": [
+      "Gymnasium"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Bildlärare"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      18,
+      19,
+      20
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "a2405de88bc9bdd09b0fb95be0edad6d8afd09dc10767e46c8607ed5804c8107",
+    "original_title": "”Snarare ett trassel än en spikrak väg”: En kvalitativ studie om bildlärares arbete med formativ återkoppling på elevers konstnärliga process",
+    "title_sv": "”Snarare ett trassel än en spikrak väg”: En kvalitativ studie om bildlärares arbete med formativ återkoppling på elevers konstnärliga process",
+    "authors": "Ingrid Stenback",
+    "author_count": 1,
+    "year": 2025,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2025.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Fyra gymnasielärare intervjuas om formativ återkoppling under elevers konstnärliga processer. Semistrukturerade intervjuer och tematisk analys används med en abduktiv rörelse mellan teori och empiri. Resultatet beskriver flera former av respons, ofta medan eleven fortfarande arbetar och kan ändra riktning. Elevernas delaktighet, tydliga mål och frågor som stimulerar reflektion framträder som centrala delar. Samtidigt krävs tid och flexibilitet för att göra processerna synliga. Studien ger konkreta lärarperspektiv på återkopplingens villkor. Den följer inga elevprocesser direkt och mäter inte effekter på elevernas konstnärliga utveckling.",
+    "topic_sv": "Formativ respons under konstnärliga processer",
+    "primary_method": "Intervjustudie",
+    "methods": [
+      {
+        "label": "Kvalitativ intervjustudie med abduktiv ansats",
+        "kind": "design",
+        "pdf_page": 22,
+        "evidence_sv": "Frågor om lärares arbetssätt undersöks i växelverkan mellan teori och intervjumaterial."
+      },
+      {
+        "label": "Semistrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 23,
+        "evidence_sv": "Fyra lärare beskriver återkopplingspraktiker med stöd av öppna intervjufrågor."
+      },
+      {
+        "label": "Tematisk analys",
+        "kind": "analys",
+        "pdf_page": 26,
+        "evidence_sv": "Materialet kodas och tematiseras med öppenhet för oväntade innehåll och teoretisk tolkning."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen.",
+    "themes": [
+      "Undervisning och lärande",
+      "Konstnärlig praktik",
+      "Samarbete och gemenskap"
+    ],
+    "research_settings": [
+      "Gymnasium"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Bildlärare"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      22,
+      23,
+      26
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "42b4aeed2c4d1551ab54811d9a7eb403e527d447bda30194aaea6b45792a301f",
+    "original_title": "ÄR DET HÄR ETT C? …eller att se? Hur bildlärare beskriver bedömning av färdiga arbeten: En diskursanalys",
+    "title_sv": "ÄR DET HÄR ETT C? …eller att se? Hur bildlärare beskriver bedömning av färdiga arbeten: En diskursanalys",
+    "authors": "Saga Eriksdotter",
+    "author_count": 1,
+    "year": 2025,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2025.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Fem gymnasielärare intervjuas om hur de bedömer färdiga elevarbeten i bild. Bildexempel ger ett konkret underlag för samtalen, som sedan bearbetas genom kritisk diskursanalys. Analysen identifierar bland annat praktikorienterade, läroplansbundna, subjektiva och professionella sätt att tala om bedömning. Studien diskuterar hur dessa språkliga ramar kan få betydelse för lärare och elever. Förutsättningarna varierar eftersom alla deltagare inte får samma bildexempel under intervjuerna. Resultaten visar hur bedömning beskrivs i en intervjusituation. Någon direkt jämförelse av lärarnas betygsbeslut eller elevernas erfarenheter genomförs inte.",
+    "topic_sv": "Bedömningsdiskurser och professionella normer",
+    "primary_method": "Diskursanalys",
+    "methods": [
+      {
+        "label": "Diskursanalytisk intervjustudie",
+        "kind": "design",
+        "pdf_page": 21,
+        "evidence_sv": "Lärarnas sätt att formulera bedömning undersöks som diskursivt material."
+      },
+      {
+        "label": "Semistrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 21,
+        "evidence_sv": "Fem lärare deltar i fyra intervjuer om bedömning av färdiga elevarbeten."
+      },
+      {
+        "label": "Visuell elicitering med elevarbeten",
+        "kind": "insamling",
+        "pdf_page": 24,
+        "evidence_sv": "Exempel på elevbilder används för att få fram konkreta beskrivningar av bedömning."
+      },
+      {
+        "label": "Kritisk diskursanalys",
+        "kind": "analys",
+        "pdf_page": 27,
+        "evidence_sv": "Ordval, betoningar och frånvarande formuleringar relateras till makt och sociala sammanhang."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen. De visuella exemplen stödjer lärarsamtalen. Resultatet är en analys av språk om bedömning.",
+    "themes": [
+      "Undervisning och lärande",
+      "Makt, delaktighet och rättvisa",
+      "Estetik och visuell kultur"
+    ],
+    "research_settings": [
+      "Gymnasium"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Bildlärare"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      21,
+      24,
+      27
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  },
+  {
+    "id": "185ac046421042b2e840f51948c9ecceffb2517ae9c42140faef4c34f34a4bad",
+    "original_title": "Bildlärares upplevelser av att bedöma elevers skapandeprocesser: En fenomenologisk intervjustudie",
+    "title_sv": "Bildlärares upplevelser av att bedöma elevers skapandeprocesser: En fenomenologisk intervjustudie",
+    "authors": "Amanda Löf",
+    "author_count": 1,
+    "year": 2025,
+    "year_basis": "title_page",
+    "year_note_sv": "Titelbladet anger vårterminen 2025.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Titelbladet anger avancerad nivå inom ämneslärarprogrammet. Arbetet förs till avancerad yrkesexamen utifrån den angivna lärarutbildningen.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Fyra gymnasielärares erfarenheter av att planera, stödja och bedöma skapandeprocesser undersöks genom intervjuer. Tolkande fenomenologisk analys används för att följa varje berättelse och därefter jämföra erfarenheterna. Lärarna beskriver processer i faser och framhåller värdet av formativ återkoppling under arbetet. Deras upplevelser av betygssättning är mer tveksamma, även om de accepterar uppdraget och använder styrdokument som stöd. Studien visar en nyanserad bild av bedömning som både pedagogiskt arbete och myndighetsutövning. Materialet gäller lärarnas utsagor och innehåller inga observerade bedömningssituationer eller jämförelser av elevernas resultat.",
+    "topic_sv": "Lärarerfarenheter av processbedömning",
+    "primary_method": "Fenomenologisk/hermeneutisk studie",
+    "methods": [
+      {
+        "label": "Fenomenologisk intervjustudie",
+        "kind": "design",
+        "pdf_page": 26,
+        "evidence_sv": "Studien utgår från levda erfarenheter av att planera och bedöma skapandeprocesser."
+      },
+      {
+        "label": "Semistrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 27,
+        "evidence_sv": "Fyra lärare intervjuas individuellt med öppna och fördjupande frågor."
+      },
+      {
+        "label": "Tolkande fenomenologisk analys (IPA)",
+        "kind": "analys",
+        "pdf_page": 31,
+        "evidence_sv": "Varje intervju läses iterativt innan individuella erfarenheter jämförs i en gemensam analys."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titelblad, sammanfattning och utvalda metodavsnitt i den levererade PDF-filen.",
+    "themes": [
+      "Undervisning och lärande",
+      "Konstnärlig praktik",
+      "Identitet och profession"
+    ],
+    "research_settings": [
+      "Gymnasium"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Bildlärare"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      26,
+      27,
+      31
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av titelblad, sammanfattning och utvalda metod- och resultatavsnitt."
+  }
+]

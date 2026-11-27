@@ -1,7 +1,7 @@
 {
-  "checked": "2026-11-13",
+  "checked": "2026-11-27",
   "language": "sv",
-  "scope": "Jämförelsekontekst för elva utbildningslinjer 2024–2026. Institutionsregler ersätter inte individuell dokumentverifikation.",
+  "scope": "Jämförelsekontekst för fjorton utbildningslinjer 2024–2026. Institutionsregler ersätter inte individuell dokumentverifikation.",
   "sources": [
     {
       "id": "konstfack-examensordning-2026",
@@ -58,6 +58,33 @@
       "claim_sv": "Programplanen anger ett examensarbete om minst 30 hp eller två arbeten om vardera minst 15 hp. Arbetena kan höra till ett eller två av utbildningens ämnen.",
       "url": "https://www.umu.se/utbildning/kurs-och-utbildningsplan/lyagr/",
       "limits": "Umeåmapparna omfattar flera utbildningsvägar. Kontrollera det enskilda arbetet, kursplanen eller arkivposten för nivå, poäng och publiceringsår.",
+      "verified": true,
+      "individual_credit_assignment_allowed": false
+    },
+    {
+      "id": "goteborg-bild-amnesguide",
+      "institution": "Göteborgs universitet / HDK-Valand",
+      "track": [
+        "goteborg-bild-grundskola",
+        "goteborg-bild-gymnasium"
+      ],
+      "period": "Ämnesguide kontrollerad 27 november 2026. Guiden beskriver flera kurssteg och ersätter inte kursversionen för 2024–2025.",
+      "claim_sv": "Bildutbildningens ämnesguide beskriver flera självständiga arbeten inom gymnasieinriktningen. Både LGBD1A och LGBD6A anges omfatta 15 hp. En student kan därför bidra med skilda arbeten från olika kurssteg.",
+      "url": "https://www.gu.se/hdk-valand/amnesguide-for-blivande-bildlarare",
+      "limits": "Individuella titelsidor och kursplaner ligger till grund för nivå och omfattning. Leveransen innehåller också ett bildarbete som självt anger 30 hp. Antal dokument ska läsas tillsammans med kurssteg och poäng.",
+      "verified": true,
+      "individual_credit_assignment_allowed": false
+    },
+    {
+      "id": "goteborg-slojd-amnesguide-2023",
+      "institution": "Göteborgs universitet",
+      "track": [
+        "goteborg-slojd-grundskola"
+      ],
+      "period": "Ämnesguide för slöjd inom ämneslärarprogrammet, publicerad i studentportalen 2023",
+      "claim_sv": "Slöjdguiden skiljer mellan examensarbete 1, L9SL2G, och examensarbete 2, L9SL2A. Det senare förutsätter bland annat att det första arbetet är godkänt. Kurssteget är en del av sammanhanget när dokumentantal jämförs.",
+      "url": "https://studentportal.gu.se/sites/default/files/2023-09/amnesguide-slojd-inom-amneslararprogrammet.pdf",
+      "limits": "Guiden beskriver utbildningsvägen. Den fastställer inte att varje student i urvalet har följt exakt samma kursversion eller att varje levererat dokument motsvarar en separat examen.",
       "verified": true,
       "individual_credit_assignment_allowed": false
     },
@@ -220,7 +247,7 @@
     {
       "id": "country_scope",
       "heading_sv": "Ett land är inte en skola",
-      "guideline_sv": "Sveriges del omfattar Konstfack och Umeå universitet. En skillnad mellan landsurvalen kan bero på lärosäte, utbildningsnivå, ämnesmix eller årstäckning. Skriv ”i detta material”, inte ”svenska studenter gör”.",
+      "guideline_sv": "Sveriges del omfattar Konstfack, Umeå universitet och Göteborgs universitet. En skillnad mellan landsurvalen kan bero på lärosäte, utbildningsnivå, ämnesmix eller årstäckning. Skriv ”i detta material”, inte ”svenska studenter gör”.",
       "basis": "Analytisk konsekvens av beställningens institutionsurval",
       "source_ids": []
     },
@@ -342,7 +369,7 @@
     },
     {
       "heading_sv": "Landsskillnaden kan vara en skolskillnad",
-      "summary_sv": "Konstfack och Umeå universitet beskriver två lärosäten i den svenska delen av urvalet. Jämför samma ämne och nivå och visa vilka linjer som faktiskt bär varje mönster.",
+      "summary_sv": "Konstfack, Umeå universitet och Göteborgs universitet beskriver tre lärosäten i den svenska delen av urvalet. Jämför samma ämne och nivå och visa vilka linjer som faktiskt bär varje mönster.",
       "source_ids": []
     },
     {

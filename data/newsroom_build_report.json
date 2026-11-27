@@ -1,35 +1,38 @@
 {
   "metadata": {
-    "checked": "2026-11-13",
-    "checked_sv": "13 november 2026",
+    "checked": "2026-11-27",
+    "checked_sv": "27 november 2026",
     "years": [
       2024,
       2025,
       2026
     ],
-    "file_count": 316,
-    "unique_pdf_count": 315,
-    "unique_work_candidates": 313,
-    "analysed_work_count": 313,
-    "in_scope_count": 309,
+    "file_count": 375,
+    "unique_pdf_count": 370,
+    "unique_work_candidates": 368,
+    "analysed_work_count": 368,
+    "in_scope_count": 364,
     "excluded_outside_period": 3,
     "complete": true,
     "missing_coding": 0,
     "selection_notes_sv": [
-      "Samlingen följer de elva levererade mapparna. Filantal, unika arbeten och analyserbara texter hålls isär. Inga original-PDF:er eller fulltexter publiceras här.",
+      "Samlingen följer de levererade mapparnas fjorton utbildningslinjer. Filantal, unika arbeten och analyserbara texter hålls isär. Inga original-PDF:er eller fulltexter publiceras här.",
+      "Göteborgs universitet tillför bild 7–9, bild gymnasium och slöjd 7–9 för 2024–2025. De 59 levererade PDF-filerna motsvarar 55 byte-unika dokument. Fyra slöjdarbeten från 2025 finns i två identiska kopior och räknas en gång. Separata självständiga arbeten från samma författare räknas som skilda arbeten. Inga Göteborgsfiler för 2026 ingår i leveransen.",
+      "Göteborgs slöjdleverans är ojämn mellan åren, med 19 unika arbeten för 2024 och fyra för 2025. Årsjämförelser beskriver denna samling. Examensarbetesnivå och poäng är individuella källuppgifter. I två bildarbeten är nivå eller examensform oklar och i två saknas en entydig poänguppgift.",
       "Umeå universitet bidrar med arbeten i bild och slöjd från mapparna för 2024 och 2025. Ett verifierat publiceringsår i arkivet har företräde för Umeå; annars används arbetets egen datering. Försättsbladets termin och mappår kan därför skilja sig från analysåret. Nivå och poäng bygger på uppgifter om det enskilda arbetet.",
       "Åbo universitets medföljande urvalsbeskrivning anger öppet publicerade magisteravhandlingar 2024–2026. Flera är skrivna i par. Ett gemensamt arbete räknas som ett arbete, inte två studenter.",
       "Åbo Akademis medföljande urvalsbeskrivning avser slöjdteman inom slöjdvetenskap eller pedagogik, med lärarbehörighet enligt beskrivningen. Dokumentet nämner 2024–2025; levererade 2026-filer ingår enligt den aktuella tidsavgränsningen men markeras separat i täckningen.",
       "Östra Finlands universitets medföljande bibliografi listar 31 arbeten (2024: 8, 2025: 10, 2026: 13). De 20 levererade PDF-arbetena matchar bibliografin (2024: 3, 2025: 8, 2026: 9). Elva bibliografiska poster saknar PDF i denna leverans, däribland en som dokumentet markerar ”hittas inte”. De får inga metod- eller temakoder. Detta är en leveranslucka, inte ett belägg för att arbetena saknar metod eller inte är öppet tillgängliga.",
       "Ett universitets sammanslagna resultat väger varje unikt arbete lika. Det är inte medelvärdet av dess linjer, och en institution med flera linjer kan ha en annan ämnessammansättning.",
-      "År 2026 är pågående och insamlingsdatum och filernas täckning begränsar jämförelsen. En tom mapp eller saknat år ger ingen grund att påstå att inga arbeten producerades."
+      "År 2026 är pågående och insamlingsdatum och filernas täckning begränsar jämförelsen. En tom mapp eller saknat år ger ingen grund att påstå att inga arbeten producerades.",
+      "Land avser lärosätets land. Ett arbete kan undersöka undervisning eller kulturverksamhet i ett annat land. Utbildningslinjens målgrupp och studiens faktiska forskningsmiljö redovisas var för sig."
     ],
     "unit_sv": "Ett unikt examensarbete. Separata PDF-delar och byte-identiska kopior räknas tillsammans. Ett pararbete räknas en gång; två separata ämnesarbeten från samma student räknas som två arbeten.",
     "methods_sv": "Den tidigare huvudkoden bevaras för spårbarhet. Den aktuella visningen skiljer fyra överlappande metodlager: ansats, upplägg, datainsamling och analys. Filosofiska perspektiv görs inte automatiskt till metoder. Teman är analytikerns överlappande kodning; en andel beskriver detta urval, inte kvalitet.",
     "source_sv": "Levererade PDF-mappar, kompletterade med tidigare granskade bibliografiska uppgifter för samma Aalto- och Lapplandstexter. Inga historiska år utanför 2024–2026 tillförs.",
     "privacy_sv": "Original-PDF:er, fulltexter, råa utdrag och lokala filvägar ingår inte i den publicerade analysen. Källbelägg återges som parafraser med sidnummer.",
     "method_layers": {
-      "version": "2026-11-09-layers-1",
+      "version": "2026-11-27-layers-2",
       "fields": [
         "Forskningsansats",
         "Forskningsupplägg",
@@ -184,6 +187,96 @@
     },
     {
       "track_id": "umea-slojd",
+      "year": 2026,
+      "files": 0,
+      "works": 0,
+      "delivered": false,
+      "known_degree": 0,
+      "known_credits": 0,
+      "limited_coding": 0
+    },
+    {
+      "track_id": "goteborg-bild-grundskola",
+      "year": 2024,
+      "files": 6,
+      "works": 6,
+      "delivered": true,
+      "known_degree": 6,
+      "known_credits": 6,
+      "limited_coding": 0
+    },
+    {
+      "track_id": "goteborg-bild-grundskola",
+      "year": 2025,
+      "files": 6,
+      "works": 6,
+      "delivered": true,
+      "known_degree": 5,
+      "known_credits": 5,
+      "limited_coding": 0
+    },
+    {
+      "track_id": "goteborg-bild-grundskola",
+      "year": 2026,
+      "files": 0,
+      "works": 0,
+      "delivered": false,
+      "known_degree": 0,
+      "known_credits": 0,
+      "limited_coding": 0
+    },
+    {
+      "track_id": "goteborg-bild-gymnasium",
+      "year": 2024,
+      "files": 8,
+      "works": 8,
+      "delivered": true,
+      "known_degree": 7,
+      "known_credits": 7,
+      "limited_coding": 0
+    },
+    {
+      "track_id": "goteborg-bild-gymnasium",
+      "year": 2025,
+      "files": 12,
+      "works": 12,
+      "delivered": true,
+      "known_degree": 12,
+      "known_credits": 12,
+      "limited_coding": 0
+    },
+    {
+      "track_id": "goteborg-bild-gymnasium",
+      "year": 2026,
+      "files": 0,
+      "works": 0,
+      "delivered": false,
+      "known_degree": 0,
+      "known_credits": 0,
+      "limited_coding": 0
+    },
+    {
+      "track_id": "goteborg-slojd-grundskola",
+      "year": 2024,
+      "files": 19,
+      "works": 19,
+      "delivered": true,
+      "known_degree": 19,
+      "known_credits": 19,
+      "limited_coding": 0
+    },
+    {
+      "track_id": "goteborg-slojd-grundskola",
+      "year": 2025,
+      "files": 8,
+      "works": 4,
+      "delivered": true,
+      "known_degree": 4,
+      "known_credits": 4,
+      "limited_coding": 0
+    },
+    {
+      "track_id": "goteborg-slojd-grundskola",
       "year": 2026,
       "files": 0,
       "works": 0,
@@ -510,12 +603,13 @@
       "note_sv": "Katalogen anger bild gymnasium, men titelsidan anger LRS402, självständigt arbete i slöjd, ämneslärarprogrammet 7–9."
     }
   ],
-  "duplicate_file_count": 1,
+  "duplicate_file_count": 5,
   "multi_pdf_work_count": 2,
   "year_conflict_count": 5,
   "by_university": {
     "konstfack": 73,
     "umea": 39,
+    "goteborg": 55,
     "uef": 20,
     "helsingfors": 42,
     "turku": 43,

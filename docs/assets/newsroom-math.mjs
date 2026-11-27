@@ -1,4 +1,4 @@
-import {methodLayers,METHOD_FIELDS} from './method-layers.mjs?v=20261109-v2d';
+import {methodLayers,METHOD_FIELDS} from './method-layers.mjs?v=20261127';
 const unique=values=>[...new Set(values)];
 const rank=counts=>Object.entries(counts).map(([label,count])=>({label,count})).sort((a,b)=>b.count-a.count||a.label.localeCompare(b.label,'sv'));
 const count=values=>{const result={};for(const v of values)result[v]=(result[v]||0)+1;return result;};

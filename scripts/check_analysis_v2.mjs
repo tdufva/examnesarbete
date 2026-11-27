@@ -6,7 +6,7 @@ import {articleMetrics,matchingEvidence,rareSpotlights} from '../docs/assets/edi
 import {csvText,correctionUrl} from '../docs/assets/analysis-export.mjs';
 const {records,tracks}=JSON.parse(fs.readFileSync(new URL('../docs/data/newsroom.json',import.meta.url)));
 const editorial=JSON.parse(fs.readFileSync(new URL('../docs/data/editorial.json',import.meta.url)));
-assert.equal(selectWorks(records,tracks,{balance:'common',period:'2024-2025'}).length,265);
+assert.equal(selectWorks(records,tracks,{balance:'common',period:'2024-2025'}).length,320);
 assert.equal(selectWorks(records,tracks,{balance:'common',period:'2025-2026'}).length,86);
 assert.equal(selectWorks(records,tracks,{balance:'common',period:'2024-2026'}).length,116);
 assert.equal(selectWorks(records,tracks,{balance:'common',period:'2025-2026',discipline:'bild'}).length,0);
@@ -48,8 +48,11 @@ for(const view of ['all','bild','slojd'])for(const year of ['all',2024,2025,2026
  }
  for(const rare of rareSpotlights(editorial,subset)){assert(subset.some(r=>r.id===rare.record_id));assert(rare.count>=1&&rare.count<=subset.length);}
 }
+const groundedRecord={methods:[{kind:'analys',label:'Grundad teori'},{kind:'perspektiv',label:'Sociokulturell teori'}]};
+assert.deepEqual(methodLayers(groundedRecord).analysis,['Grundad teori']);
+assert.deepEqual(methodLayers({methods:[{kind:'perspektiv',label:'Grundad teori'}]}).analysis,[MISSING]);
 const ids=new Map(records.map(r=>[r.id,r]));
-assert.equal(editorial.articles.length,3);
+assert.equal(editorial.articles.length,4);
 for(const a of editorial.articles){assert(a.evidence.some(e=>e.role==='counterexample'));for(const e of a.evidence)assert.equal(ids.get(e.record_id)?.original_title,e.original_title);}
 for(const r of records){const u=new URL(correctionUrl(r));assert(u.searchParams.get('source').includes(r.id));assert.equal(u.searchParams.get('template'),'korrigering.yml');assert(u.href.length<8000);}
 assert(csvText([['=SUM(1;2)','a"b','Östra Finland']]).includes("'=SUM"));
