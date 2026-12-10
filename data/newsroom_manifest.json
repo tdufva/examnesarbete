@@ -1,6 +1,6 @@
 {
-  "file_count": 375,
-  "unique_pdf_count": 370,
+  "file_count": 384,
+  "unique_pdf_count": 379,
   "multi_pdf_work_count": 2,
   "coverage_files": [
     {
@@ -121,7 +121,7 @@
     {
       "track_id": "goteborg-slojd-grundskola",
       "year": 2026,
-      "files": 0
+      "files": 9
     },
     {
       "track_id": "uef-slojd",
@@ -556,6 +556,16 @@
       ]
     },
     {
+      "id": "1c219c6ba621d717cc5a4f6c24030ab856d994333ba78e282141ba0fe15e0bb8",
+      "pdf_page_count": 31,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2026
+      ]
+    },
+    {
       "id": "1cc3a2cd2a60b842da8b268d0fddda0f41993e1f9b582e4bd8fada7096c0008f",
       "pdf_page_count": 28,
       "track_ids": [
@@ -623,6 +633,16 @@
       ],
       "folder_years": [
         2025
+      ]
+    },
+    {
+      "id": "22593f0c0d189fd8ce960d869759be05045f566c8c8720a9bf6148f0487da29d",
+      "pdf_page_count": 49,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2026
       ]
     },
     {
@@ -1326,6 +1346,16 @@
       ]
     },
     {
+      "id": "4ab31902a1c6cf0aee2060e3848da98e2bdcac20619691a96abf55ebfc913d2a",
+      "pdf_page_count": 46,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2026
+      ]
+    },
+    {
       "id": "4bb4b41441de67ce6243b5de586ac37b530dfd63fd83edaf835b93c6069fb3f9",
       "pdf_page_count": 89,
       "track_ids": [
@@ -1770,6 +1800,16 @@
       "pdf_page_count": 68,
       "track_ids": [
         "uef-slojd"
+      ],
+      "folder_years": [
+        2026
+      ]
+    },
+    {
+      "id": "69ffdde3c9d8cae4c0f6de4ee0f5b30b9063135a3d8af693d87546dea2393f7d",
+      "pdf_page_count": 39,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
       ],
       "folder_years": [
         2026
@@ -2566,6 +2606,16 @@
       ]
     },
     {
+      "id": "a525598381e401e1eb03a876b7bc031e290ac3aead2993012895dedfb56f5654",
+      "pdf_page_count": 40,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2026
+      ]
+    },
+    {
       "id": "a6109a27d5630e816937253dbc8f43cda277900fa874ce8b467a26ce785b2371",
       "pdf_page_count": 131,
       "track_ids": [
@@ -3026,6 +3076,16 @@
       ]
     },
     {
+      "id": "c18fa2558f899ebb8bf0bc561bf3b100ea0ae02b9e387964cf829589b9b98f9b",
+      "pdf_page_count": 32,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2026
+      ]
+    },
+    {
       "id": "c1eac13815744fe7086e48ecc889f1d68d3c03f2ccf201ec72ab8fb355958f92",
       "pdf_page_count": 47,
       "track_ids": [
@@ -3143,6 +3203,16 @@
       ],
       "folder_years": [
         2025
+      ]
+    },
+    {
+      "id": "c9190cafcb73d3e3ae3c7aef74fd5fe891f4fb000658cc49ecf0bf6e27a84651",
+      "pdf_page_count": 43,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2026
       ]
     },
     {
@@ -3667,6 +3737,16 @@
       ]
     },
     {
+      "id": "e96561ae3b03caefd52d9c2ef4020c531e2d3c5de59c486ee43872aff9dc7449",
+      "pdf_page_count": 29,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2026
+      ]
+    },
+    {
       "id": "eaa172d05dfb8bd334f740883589af43d6341386642d8ed13bc4e6e41a7753db",
       "pdf_page_count": 20,
       "track_ids": [
@@ -3834,6 +3914,16 @@
       ],
       "folder_years": [
         2025
+      ]
+    },
+    {
+      "id": "fa906c393534d75a1d27c8982bf89c9b2526324b2e7a1f7c2c75f5be1da54729",
+      "pdf_page_count": 37,
+      "track_ids": [
+        "goteborg-slojd-grundskola"
+      ],
+      "folder_years": [
+        2026
       ]
     },
     {

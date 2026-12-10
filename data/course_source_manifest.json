@@ -1,0 +1,135 @@
+[
+  {
+    "id": "4787d9498f6e92d743d17171177c569715f50ea500f2a3db629e58996b4e670c",
+    "source_path": "kursdokument/4787d9498f6e92d7.pdf",
+    "format": "pdf",
+    "pdf_page_count": 4,
+    "published_sha256": "4787d9498f6e92d743d17171177c569715f50ea500f2a3db629e58996b4e670c"
+  },
+  {
+    "id": "ef8ec677a01821d2f27da19af224b69e2162a30d487c25f496bf301b1d6403f8",
+    "source_path": "kursdokument/ef8ec677a01821d2.pdf",
+    "format": "pdf",
+    "pdf_page_count": 14,
+    "published_sha256": "ef8ec677a01821d2f27da19af224b69e2162a30d487c25f496bf301b1d6403f8"
+  },
+  {
+    "id": "0972438729158c4d66a40b269727a466a58d49850118519690b9a40d39ddf311",
+    "source_path": "kursdokument/0972438729158c4d.pdf",
+    "format": "pdf",
+    "pdf_page_count": 10,
+    "published_sha256": "0972438729158c4d66a40b269727a466a58d49850118519690b9a40d39ddf311"
+  },
+  {
+    "id": "acd428068251aded3e8b02f6694084315d4cbc2a980cba5ec66cb61649171b15",
+    "source_path": "kursdokument/acd428068251aded.pdf",
+    "format": "pdf",
+    "pdf_page_count": 4,
+    "published_sha256": "acd428068251aded3e8b02f6694084315d4cbc2a980cba5ec66cb61649171b15"
+  },
+  {
+    "id": "cbbc42a8ce8d152d6976da97fef6e4da1830212fe1dc25c95c7693d15cce0dd6",
+    "source_path": "kursdokument/cbbc42a8ce8d152d.pdf",
+    "format": "pdf",
+    "pdf_page_count": 10,
+    "published_sha256": "cbbc42a8ce8d152d6976da97fef6e4da1830212fe1dc25c95c7693d15cce0dd6"
+  },
+  {
+    "id": "61d716c6884339c0bf394d6d1ce6613dbe781dfed15e0c67530c74f5fd946f51",
+    "source_path": "kursdokument/61d716c6884339c0.html",
+    "format": "docx",
+    "pdf_page_count": null,
+    "published_sha256": "03fe7f4142db5edc47b54db1eb993c549c17da434a309145614b135e87f65257"
+  },
+  {
+    "id": "88cd573f58d5e0fdb777717d5e39e48e064e4e5a0b113672b2ca7135e1214178",
+    "source_path": "kursdokument/88cd573f58d5e0fd.html",
+    "format": "docx",
+    "pdf_page_count": null,
+    "published_sha256": "9f98da69a25ac60ef8196d1e3065d6184f51de8127b63a14feeda121de0cec7b"
+  },
+  {
+    "id": "d7c37f5a4ed69abb071cd48531fb2b8fba6f5a9916104a6af5fbdffb63600e92",
+    "source_path": "kursdokument/d7c37f5a4ed69abb.html",
+    "format": "docx",
+    "pdf_page_count": null,
+    "published_sha256": "f925fe970dd72b0947e30319bd51f4387fff2143df5735af124278b254272b97"
+  },
+  {
+    "id": "a8a88538b224e1b3a0958b1d884f25dd124fd6640f873c0d4163e81f9b2be0e6",
+    "source_path": "kursdokument/a8a88538b224e1b3.html",
+    "format": "docx",
+    "pdf_page_count": null,
+    "published_sha256": "649e30e1f43b3411e2b84898a2eedf1aa6aed41b1a21110441b0ba5e989589dc"
+  },
+  {
+    "id": "c310e66dfe2260429869a0bcf6f2a1d99f969c4732f5ed39fe2c276cec6eae69",
+    "source_path": "kursdokument/c310e66dfe226042.html",
+    "format": "docx",
+    "pdf_page_count": null,
+    "published_sha256": "10652152e82399e73fbb3c08e2c119919c6ba2045d3f70d3a0feba8e6151ba59"
+  },
+  {
+    "id": "e19bcac551d4c37e6e365e073497559b6e06660ba1e2842ee7227571dbdd9b81",
+    "source_path": "kursdokument/e19bcac551d4c37e.html",
+    "format": "docx",
+    "pdf_page_count": null,
+    "published_sha256": "f037c222623704ecc1a2a8dd3a415271bf4043637ea4c5a005e61f91dbb06e48"
+  },
+  {
+    "id": "d7bf5a341e1eaab31969cf3b7004429b5c4651d8e130a712957c360432ae0e64",
+    "source_path": "kursdokument/d7bf5a341e1eaab3.html",
+    "format": "docx",
+    "pdf_page_count": null,
+    "published_sha256": "171247cd1a2cb22fa1d5f12446357a17b0f4a6c18c154650c98a8ab7b3522f0f"
+  },
+  {
+    "id": "a59bcb1e5394c8a2d9d1846d4f6eb3d8f11907fc872507ae74df3a64b9e5f80a",
+    "source_path": "kursdokument/a59bcb1e5394c8a2.pdf",
+    "format": "pdf",
+    "pdf_page_count": 4,
+    "published_sha256": "a59bcb1e5394c8a2d9d1846d4f6eb3d8f11907fc872507ae74df3a64b9e5f80a"
+  },
+  {
+    "id": "068a8d005d64e781de0e6f6f7128af8055918394cea58144c39268df216b265e",
+    "source_path": "kursdokument/068a8d005d64e781.pdf",
+    "format": "pdf",
+    "pdf_page_count": 4,
+    "published_sha256": "068a8d005d64e781de0e6f6f7128af8055918394cea58144c39268df216b265e"
+  },
+  {
+    "id": "4ce88541a2129331fc880e4ec77a695267f9a9890f3ff87a2abbf1fd9f5610bb",
+    "source_path": "kursdokument/4ce88541a2129331.pdf",
+    "format": "pdf",
+    "pdf_page_count": 4,
+    "published_sha256": "4ce88541a2129331fc880e4ec77a695267f9a9890f3ff87a2abbf1fd9f5610bb"
+  },
+  {
+    "id": "30d6767fdcf6aa6f18f1a29bd8eeb473a669c517b2f36a01ad70022347904857",
+    "source_path": "kursdokument/30d6767fdcf6aa6f.pdf",
+    "format": "pdf",
+    "pdf_page_count": 4,
+    "published_sha256": "30d6767fdcf6aa6f18f1a29bd8eeb473a669c517b2f36a01ad70022347904857"
+  },
+  {
+    "id": "a692215a3a8da8f244d895fabac7c3e776bbd17010ea0847cc4c51c290acb124",
+    "source_path": "kursdokument/a692215a3a8da8f2.pdf",
+    "format": "pdf",
+    "pdf_page_count": 3,
+    "published_sha256": "a692215a3a8da8f244d895fabac7c3e776bbd17010ea0847cc4c51c290acb124"
+  },
+  {
+    "id": "6a2ebce842ae7b71d15c58bdb07d548ab4062c26720a1eff59a5a48f028149cb",
+    "source_path": "kursdokument/6a2ebce842ae7b71.pdf",
+    "format": "pdf",
+    "pdf_page_count": 2,
+    "published_sha256": "6a2ebce842ae7b71d15c58bdb07d548ab4062c26720a1eff59a5a48f028149cb"
+  },
+  {
+    "id": "536b250d44ddec3843a1afaedc4452f3ce7d30dc23eea7cd91a7dbe4354e7f2c",
+    "source_path": "kursdokument/536b250d44ddec38.pdf",
+    "format": "pdf",
+    "pdf_page_count": 3,
+    "published_sha256": "536b250d44ddec3843a1afaedc4452f3ce7d30dc23eea7cd91a7dbe4354e7f2c"
+  }
+]

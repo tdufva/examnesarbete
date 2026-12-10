@@ -1,10 +1,10 @@
-"""Check the three content pages, navigation and evidence-preserving crosslinks."""
+"""Check the four content pages, navigation and evidence-preserving crosslinks."""
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 
 ROOT=Path(__file__).resolve().parents[1]/'docs'
-EXPECTED=[('./','Analys 2024–2026'),('newsroom.html','Newsroom'),('historik.html','Extra Aalto/Lappland 2007–2026')]
+EXPECTED=[('./','Analys 2024–2026'),('newsroom.html','Newsroom'),('kursplaner.html','Kursplaner & bedömning'),('historik.html','Extra Aalto/Lappland 2007–2026')]
 class Page(HTMLParser):
     def __init__(self):
         super().__init__();self.nav=False;self.links=[];self.ids=[];self.assets=[];self.active=[];self.current=None
@@ -23,7 +23,7 @@ class Page(HTMLParser):
         if tag=='a' and self.current is not None:self.links.append(tuple(self.current));self.current=None
         if tag=='nav':self.nav=False
 
-for name,active in [('index.html','./'),('newsroom.html','newsroom.html'),('historik.html','historik.html')]:
+for name,active in [('index.html','./'),('newsroom.html','newsroom.html'),('historik.html','historik.html'),('kursplaner.html','kursplaner.html')]:
     text=(ROOT/name).read_text();p=Page();p.feed(text)
     assert p.links==EXPECTED,(name,p.links)
     assert p.active==[active],(name,p.active)
@@ -42,4 +42,4 @@ assert 'location.replace' in legacy and 'http-equiv="refresh"' in legacy
 assert 'assets/comparison.js' in (ROOT/'index.html').read_text()
 assert 'assets/insights.js' in (ROOT/'newsroom.html').read_text()
 assert 'assets/history.js' in (ROOT/'historik.html').read_text()
-print('Structure validated: three content pages, identical three-link menus, active pages, internal anchors and legacy redirect.')
+print('Structure validated: four content pages, identical four-link menus, active pages, internal anchors and legacy redirect.')

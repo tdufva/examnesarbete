@@ -1,0 +1,816 @@
+[
+  {
+    "id": "a59bcb1e5394c8a2d9d1846d4f6eb3d8f11907fc872507ae74df3a64b9e5f80a",
+    "university": "goteborg",
+    "institution_sv": "HDK-Valand, Göteborgs universitet",
+    "title_sv": "Självständigt arbete 2 för lärare åk 7–9",
+    "source_filename": "L9BD2A_Bild.pdf",
+    "format": "pdf",
+    "language": "sv",
+    "course_codes": [
+      "L9BD2A"
+    ],
+    "document_type": "kursplan",
+    "programme_sv": "Ämneslärarprogrammet med inriktning mot grundskolans årskurs 7–9, bild",
+    "level_sv": "Avancerad nivå, A1E: innehåller examensarbete för magisterexamen",
+    "credits_sv": "15 hp för kursen i självständigt arbete",
+    "credits_value": 15,
+    "credits_scope_sv": "Hela kursen för självständigt arbete, inklusive dess examinerande redovisningar. Poängen avser inte enbart skrivtid.",
+    "version_sv": "Fastställd 2017-09-18, reviderad 2020-05-19, gäller från 2020-08-31",
+    "valid_from": "2020-08-31",
+    "scale_sv": "Underkänd (U), Godkänd (G), Väl godkänd (VG)",
+    "examination_sv": "Individuell skriftlig uppsats, muntligt försvar och opposition samt populärvetenskaplig presentation för en målgrupp utanför högskolan. Uppsats U/G/VG, övriga moment U/G. Samtliga moment måste vara godkända; VG på kursen kräver VG på uppsatsen.",
+    "scope_note_sv": "Analysen gäller den levererade kursversionen. Dokumentet anger när versionen började gälla men fastställer inte att varje enskilt arbete 2024–2026 följde just denna version. Lärandemål och examinationsformer hålls isär från den individuella bedömningen av en uppsats.",
+    "summary_sv": "Kursplanen beskriver ett självständigt arbete inom bildpedagogik med relevans för läraryrket. Studenten ska formulera ett problemområde, tillämpa vetenskapliga metoder och diskutera sambandet mellan teori, metod och resultat. Forskningsetik, akademiskt skrivande och kritisk granskning av egna och andras arbeten ingår. Examinationen omfattar uppsats, försvar, opposition och en populärvetenskaplig presentation till personer utanför högskolan. Uppsatsen kan få U, G eller VG, medan övriga moment bedöms med U eller G. Planen hänvisar till separata bedömningskriterier. Den detaljerade matrisen ingår inte i detta dokument.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "explicit",
+        "summary_sv": "Ett väl avgränsat och vetenskapligt grundat problemområde ska vara relevant för bildämnet och lärarprofessionen.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 3",
+            "paraphrase_sv": "Ett väl avgränsat och vetenskapligt grundat problemområde ska vara relevant för bildämnet och lärarprofessionen."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "explicit",
+        "summary_sv": "Sambandet mellan teori, forskningsmetoder och egna resultat är ett uttryckligt lärandemål.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Sambandet mellan teori, forskningsmetoder och egna resultat är ett uttryckligt lärandemål."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "partial",
+        "summary_sv": "Självständig undersökning krävs. Kursplanen föreskriver ingen bestämd typ av empiriskt material eller datainsamling.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Självständig undersökning krävs. Kursplanen föreskriver ingen bestämd typ av empiriskt material eller datainsamling."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "partial",
+        "summary_sv": "Rapportens formkrav relateras till vetenskaplig eller konstnärlig praxis. En separat gestaltning eller konstnärlig undersökningsprocess föreskrivs inte här.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 3",
+            "paraphrase_sv": "Rapportens formkrav relateras till vetenskaplig eller konstnärlig praxis. En separat gestaltning eller konstnärlig undersökningsprocess föreskrivs inte här."
+          }
+        ]
+      },
+      "didactics": {
+        "status": "explicit",
+        "summary_sv": "Undersökningen ska bidra till ämnesdidaktik och den kommande yrkesverksamheten.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Undersökningen ska bidra till ämnesdidaktik och den kommande yrkesverksamheten."
+          }
+        ]
+      },
+      "ethics": {
+        "status": "explicit",
+        "summary_sv": "Arbetet ska genomföras i enlighet med forskningsetiska principer.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Arbetet ska genomföras i enlighet med forskningsetiska principer."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Vetenskaplig text, muntlig argumentation och en muntlig och visuell populärvetenskaplig presentation ingår.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Vetenskaplig text, muntlig argumentation och en muntlig och visuell populärvetenskaplig presentation ingår."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Arbetet planeras och genomförs självständigt med handledning och kritisk återkoppling mellan studenter.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 3",
+            "paraphrase_sv": "Arbetet planeras och genomförs självständigt med handledning och kritisk återkoppling mellan studenter."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "Uppsats, försvar, opposition och populärvetenskaplig presentation examineras. Detaljerade kriterier anges finnas separat.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 3",
+            "paraphrase_sv": "Uppsats, försvar, opposition och populärvetenskaplig presentation examineras. Detaljerade kriterier anges finnas separat."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "068a8d005d64e781de0e6f6f7128af8055918394cea58144c39268df216b265e",
+    "university": "goteborg",
+    "institution_sv": "HDK-Valand, Göteborgs universitet",
+    "title_sv": "Självständigt arbete 2 för gymnasielärare, bild ettämnes",
+    "source_filename": "LGBD1A.pdf",
+    "format": "pdf",
+    "language": "sv",
+    "course_codes": [
+      "LGBD1A"
+    ],
+    "document_type": "kursplan",
+    "programme_sv": "Ämneslärarprogrammet med inriktning mot gymnasieskolan, bild ettämnes",
+    "level_sv": "Avancerad nivå, A1E: innehåller examensarbete för magisterexamen",
+    "credits_sv": "15 hp för kursen i självständigt arbete",
+    "credits_value": 15,
+    "credits_scope_sv": "Hela kursen för självständigt arbete, inklusive dess examinerande redovisningar. Poängen avser inte enbart skrivtid.",
+    "version_sv": "Fastställd 2015-11-30, reviderad 2021-06-10, gäller från 2022-01-17",
+    "valid_from": "2022-01-17",
+    "scale_sv": "Underkänd (U), Godkänd (G), Väl godkänd (VG)",
+    "examination_sv": "Individuell skriftlig uppsats, muntligt försvar och opposition samt populärvetenskaplig presentation för en målgrupp utanför högskolan. Uppsats U/G/VG, övriga moment U/G. Samtliga moment måste vara godkända; VG på kursen kräver VG på uppsatsen.",
+    "scope_note_sv": "Analysen gäller den levererade kursversionen. Dokumentet anger när versionen började gälla men fastställer inte att varje enskilt arbete 2024–2026 följde just denna version. Lärandemål och examinationsformer hålls isär från den individuella bedömningen av en uppsats.",
+    "summary_sv": "Kursen inom bild ettämnes förenar självständig undersökning med vetenskaplig argumentation och kommunikation utanför högskolan. Lärandemålen betonar ett yrkesrelevant problemområde och sambandet mellan teoretiska utgångspunkter, forskningsmetoder och resultat. Studenten skriver en individuell uppsats, försvarar arbetet, opponerar och gör en populärvetenskaplig presentation. Kursen är klassificerad A1E och omfattar femton högskolepoäng. Den ingår samtidigt i ämneslärarprogrammet. Kursplanen anger hur examinationsmomentens betyg bildar kursbetyget och hänvisar till programgemensamma och institutionsspecifika bedömningskriterier. Dessa mer detaljerade kriterier behöver läsas separat för en fullständig jämförelse av bedömningen.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "explicit",
+        "summary_sv": "Ett väl avgränsat och vetenskapligt grundat problemområde ska vara relevant för bildämnet och lärarprofessionen.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 3",
+            "paraphrase_sv": "Ett väl avgränsat och vetenskapligt grundat problemområde ska vara relevant för bildämnet och lärarprofessionen."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "explicit",
+        "summary_sv": "Sambandet mellan teori, forskningsmetoder och egna resultat är ett uttryckligt lärandemål.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Sambandet mellan teori, forskningsmetoder och egna resultat är ett uttryckligt lärandemål."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "partial",
+        "summary_sv": "Självständig undersökning krävs. Kursplanen föreskriver ingen bestämd typ av empiriskt material eller datainsamling.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Självständig undersökning krävs. Kursplanen föreskriver ingen bestämd typ av empiriskt material eller datainsamling."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "partial",
+        "summary_sv": "Rapportens formkrav relateras till vetenskaplig eller konstnärlig praxis. En separat gestaltning eller konstnärlig undersökningsprocess föreskrivs inte här.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 3",
+            "paraphrase_sv": "Rapportens formkrav relateras till vetenskaplig eller konstnärlig praxis. En separat gestaltning eller konstnärlig undersökningsprocess föreskrivs inte här."
+          }
+        ]
+      },
+      "didactics": {
+        "status": "explicit",
+        "summary_sv": "Undersökningen ska bidra till ämnesdidaktik och den kommande yrkesverksamheten.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Undersökningen ska bidra till ämnesdidaktik och den kommande yrkesverksamheten."
+          }
+        ]
+      },
+      "ethics": {
+        "status": "explicit",
+        "summary_sv": "Arbetet ska genomföras i enlighet med forskningsetiska principer.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Arbetet ska genomföras i enlighet med forskningsetiska principer."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Vetenskaplig text, muntlig argumentation och en muntlig och visuell populärvetenskaplig presentation ingår.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Vetenskaplig text, muntlig argumentation och en muntlig och visuell populärvetenskaplig presentation ingår."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Arbetet planeras och genomförs självständigt med handledning och kritisk återkoppling mellan studenter.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 3",
+            "paraphrase_sv": "Arbetet planeras och genomförs självständigt med handledning och kritisk återkoppling mellan studenter."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "Uppsats, försvar, opposition och populärvetenskaplig presentation examineras. Detaljerade kriterier anges finnas separat.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 3",
+            "paraphrase_sv": "Uppsats, försvar, opposition och populärvetenskaplig presentation examineras. Detaljerade kriterier anges finnas separat."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "4ce88541a2129331fc880e4ec77a695267f9a9890f3ff87a2abbf1fd9f5610bb",
+    "university": "goteborg",
+    "institution_sv": "HDK-Valand, Göteborgs universitet",
+    "title_sv": "Självständigt arbete 2 för gymnasielärare, bild som förstaämne",
+    "source_filename": "LGBD2A.pdf",
+    "format": "pdf",
+    "language": "sv",
+    "course_codes": [
+      "LGBD2A"
+    ],
+    "document_type": "kursplan",
+    "programme_sv": "Ämneslärarprogrammet med inriktning mot gymnasieskolan, bild som förstaämne",
+    "level_sv": "Avancerad nivå, A1E: innehåller examensarbete för magisterexamen",
+    "credits_sv": "15 hp för kursen i självständigt arbete",
+    "credits_value": 15,
+    "credits_scope_sv": "Hela kursen för självständigt arbete, inklusive dess examinerande redovisningar. Poängen avser inte enbart skrivtid.",
+    "version_sv": "Fastställd 2016-03-23, reviderad 2022-03-08, gäller från 2023-01-16",
+    "valid_from": "2023-01-16",
+    "scale_sv": "Underkänd (U), Godkänd (G), Väl godkänd (VG)",
+    "examination_sv": "Individuell skriftlig uppsats, muntligt försvar och opposition samt populärvetenskaplig presentation för en målgrupp utanför högskolan. Uppsats U/G/VG, övriga moment U/G. Samtliga moment måste vara godkända; VG på kursen kräver VG på uppsatsen.",
+    "scope_note_sv": "Analysen gäller den levererade kursversionen. Dokumentet anger när versionen började gälla men fastställer inte att varje enskilt arbete 2024–2026 följde just denna version. Lärandemål och examinationsformer hålls isär från den individuella bedömningen av en uppsats.",
+    "summary_sv": "Planen avser examensarbete två för studenter med bild som förstaämne. Den ställer krav på en självständig vetenskaplig undersökning med koppling till ämnet och den kommande lärarprofessionen. Teori, metod, resultat och forskningsetik ska hänga samman. En individuell uppsats kombineras med muntligt försvar, opposition och en populärvetenskaplig presentation utanför högskolan. Uppsatsens betyg avgör om en i övrigt godkänd kurs får G eller VG. Separata bedömningskriterier nämns men återges inte. Kursen liknar LGBD1A i examinationskrav, medan studiegång och förkunskapskrav skiljer dokumenten åt.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "explicit",
+        "summary_sv": "Ett väl avgränsat och vetenskapligt grundat problemområde ska vara relevant för bildämnet och lärarprofessionen.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 3",
+            "paraphrase_sv": "Ett väl avgränsat och vetenskapligt grundat problemområde ska vara relevant för bildämnet och lärarprofessionen."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "explicit",
+        "summary_sv": "Sambandet mellan teori, forskningsmetoder och egna resultat är ett uttryckligt lärandemål.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Sambandet mellan teori, forskningsmetoder och egna resultat är ett uttryckligt lärandemål."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "partial",
+        "summary_sv": "Självständig undersökning krävs. Kursplanen föreskriver ingen bestämd typ av empiriskt material eller datainsamling.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Självständig undersökning krävs. Kursplanen föreskriver ingen bestämd typ av empiriskt material eller datainsamling."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "partial",
+        "summary_sv": "Rapportens formkrav relateras till vetenskaplig eller konstnärlig praxis. En separat gestaltning eller konstnärlig undersökningsprocess föreskrivs inte här.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 3",
+            "paraphrase_sv": "Rapportens formkrav relateras till vetenskaplig eller konstnärlig praxis. En separat gestaltning eller konstnärlig undersökningsprocess föreskrivs inte här."
+          }
+        ]
+      },
+      "didactics": {
+        "status": "explicit",
+        "summary_sv": "Undersökningen ska bidra till ämnesdidaktik och den kommande yrkesverksamheten.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Undersökningen ska bidra till ämnesdidaktik och den kommande yrkesverksamheten."
+          }
+        ]
+      },
+      "ethics": {
+        "status": "explicit",
+        "summary_sv": "Arbetet ska genomföras i enlighet med forskningsetiska principer.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Arbetet ska genomföras i enlighet med forskningsetiska principer."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Vetenskaplig text, muntlig argumentation och en muntlig och visuell populärvetenskaplig presentation ingår.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Vetenskaplig text, muntlig argumentation och en muntlig och visuell populärvetenskaplig presentation ingår."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Arbetet planeras och genomförs självständigt med handledning och kritisk återkoppling mellan studenter.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 3",
+            "paraphrase_sv": "Arbetet planeras och genomförs självständigt med handledning och kritisk återkoppling mellan studenter."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "Uppsats, försvar, opposition och populärvetenskaplig presentation examineras. Detaljerade kriterier anges finnas separat.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 3",
+            "paraphrase_sv": "Uppsats, försvar, opposition och populärvetenskaplig presentation examineras. Detaljerade kriterier anges finnas separat."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "30d6767fdcf6aa6f18f1a29bd8eeb473a669c517b2f36a01ad70022347904857",
+    "university": "goteborg",
+    "institution_sv": "HDK-Valand, Göteborgs universitet",
+    "title_sv": "Självständigt arbete 3 för gymnasielärare",
+    "source_filename": "LGBD6A.pdf",
+    "format": "pdf",
+    "language": "sv",
+    "course_codes": [
+      "LGBD6A"
+    ],
+    "document_type": "kursplan",
+    "programme_sv": "Ämneslärarprogrammet med inriktning mot gymnasieskolan, bild ettämnes",
+    "level_sv": "Avancerad nivå, A2E: innehåller examensarbete för masterexamen",
+    "credits_sv": "15 hp för kursen i självständigt arbete",
+    "credits_value": 15,
+    "credits_scope_sv": "Hela kursen för självständigt arbete, inklusive dess examinerande redovisningar. Poängen avser inte enbart skrivtid.",
+    "version_sv": "Fastställd 2021-02-02, gäller från 2021-03-25",
+    "valid_from": "2021-03-25",
+    "scale_sv": "Underkänd (U), Godkänd (G), Väl godkänd (VG)",
+    "examination_sv": "Individuellt skriftligt examensarbete, muntligt försvar och opposition. Betygen är U/G/VG. Planen beskriver generella kvaliteter för G och VG och hänvisar till institutionens fastställda kriterier.",
+    "scope_note_sv": "Analysen gäller den levererade kursversionen. Dokumentet anger när versionen började gälla men fastställer inte att varje enskilt arbete 2024–2026 följde just denna version. Lärandemål och examinationsformer hålls isär från den individuella bedömningen av en uppsats.",
+    "summary_sv": "Examensarbete tre ska utveckla och fördjupa det tidigare examensarbetet två. Kursen klassificeras A2E och omfattar femton högskolepoäng, vilket synliggör att samma poängtal kan höra till olika kurssteg. Studenten ska genomföra en fördjupad empirisk undersökning med kvantitativa, kvalitativa eller konstbaserade forskningsmetoder. Forskningsetik kombineras uttryckligen med professionsetik och samhällsetiska förhållningssätt. Examinationen består av individuell uppsats, försvar och opposition. Planen ger generella beskrivningar av G och VG och hänvisar också till institutionskriterier. En jämförelse behöver därför skilja kursens progression från antalet publicerade dokument.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "explicit",
+        "summary_sv": "Studenten ska formulera och kritiskt bearbeta ett avgränsat problem för en fördjupad vetenskaplig undersökning.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Studenten ska formulera och kritiskt bearbeta ett avgränsat problem för en fördjupad vetenskaplig undersökning."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "explicit",
+        "summary_sv": "Relationen mellan vetenskapsteori, beprövad erfarenhet och forskningsmetoder ska analyseras och metodvalen argumenteras för.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Relationen mellan vetenskapsteori, beprövad erfarenhet och forskningsmetoder ska analyseras och metodvalen argumenteras för."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "explicit",
+        "summary_sv": "En självständig fördjupad empirisk undersökning krävs. Kvantitativa och kvalitativa metoder anges.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "En självständig fördjupad empirisk undersökning krävs. Kvantitativa och kvalitativa metoder anges."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "explicit",
+        "summary_sv": "Konstbaserade forskningsmetoder nämns som ett möjligt metodval inom den empiriska undersökningen. Separat gestaltat arbete krävs inte uttryckligen.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Konstbaserade forskningsmetoder nämns som ett möjligt metodval inom den empiriska undersökningen. Separat gestaltat arbete krävs inte uttryckligen."
+          }
+        ]
+      },
+      "didactics": {
+        "status": "explicit",
+        "summary_sv": "Arbetet ska relateras till bilddidaktik, lärarprofession och bildpedagogisk forskning, även nationellt och internationellt.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Arbetet ska relateras till bilddidaktik, lärarprofession och bildpedagogisk forskning, även nationellt och internationellt."
+          }
+        ]
+      },
+      "ethics": {
+        "status": "explicit",
+        "summary_sv": "Forskningsetiska principer, professionsetik och samhällsetiska förhållningssätt anges tillsammans.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Forskningsetiska principer, professionsetik och samhällsetiska förhållningssätt anges tillsammans."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Vetenskapligt sammanhållen uppsats, försvar, opposition och muntlig respons ingår.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 3",
+            "paraphrase_sv": "Vetenskapligt sammanhållen uppsats, försvar, opposition och muntlig respons ingår."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Arbetet ska fördjupa examensarbete två och genomförs med handledning och seminarier.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Arbetet ska fördjupa examensarbete två och genomförs med handledning och seminarier."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "Uppsats, försvar och opposition är obligatoriska. VG omfattar bland annat självständighet, analys och perspektivtagande.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 4",
+            "paraphrase_sv": "Uppsats, försvar och opposition är obligatoriska. VG omfattar bland annat självständighet, analys och perspektivtagande."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "a692215a3a8da8f244d895fabac7c3e776bbd17010ea0847cc4c51c290acb124",
+    "university": "konstfack",
+    "institution_sv": "Konstfack",
+    "title_sv": "Självständigt arbete i slöjd",
+    "source_filename": "Kursplan LRS402 Självständigt arbete i slöjd.pdf",
+    "format": "pdf",
+    "language": "sv",
+    "course_codes": [
+      "LRS402"
+    ],
+    "document_type": "kursplan",
+    "programme_sv": "Ämneslärarprogrammet, grundskolans årskurs 7–9, slöjd",
+    "level_sv": "Avancerad nivå",
+    "credits_sv": "15 hp för kursen i självständigt arbete",
+    "credits_value": 15,
+    "credits_scope_sv": "Hela kursen för självständigt arbete, inklusive dess examinerande redovisningar. Poängen avser inte enbart skrivtid.",
+    "version_sv": "Fastställd 2019-04-25, gäller från VT 2020",
+    "valid_from": null,
+    "scale_sv": "Underkänd (U), Godkänd (G), Väl godkänd (VG)",
+    "examination_sv": "Opponent- och respondentsituation där undersökningens process och resultat redovisas och granskas. Skriftlig dokumentation i uppsats. Detaljerade betygskriterier anges finnas separat före kursstart.",
+    "scope_note_sv": "Analysen gäller den levererade kursversionen. Dokumentet anger när versionen började gälla men fastställer inte att varje enskilt arbete 2024–2026 följde just denna version. Lärandemål och examinationsformer hålls isär från den individuella bedömningen av en uppsats.",
+    "summary_sv": "Slöjdkursen utgår från praktiskt kunnande och kunskap i handling. Studenten ska systematiskt undersöka material, redskap och hantverkstekniker i undervisningskontext samt tillämpa relevanta teorier och metoder. Undersökningens process och resultat dokumenteras i en uppsats och redovisas i en opponent- och respondentsituation. Forskningsetik ingår och studenten ska kunna granska en medstudents arbete. Kursplanen anger tio timmars handledning under ordinarie kurstid. Den tregradiga betygsskalan anges, medan detaljerade betygskriterier ska finnas tillgängliga separat före kursstart. Materialundersökningen behöver förstås i relation till denna slöjdspecifika inramning.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "partial",
+        "summary_sv": "Planen anger ett systematiskt undersökande arbete i slöjdens material och tekniker. Ett separat krav på formulering av forskningsfråga preciseras inte.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 1",
+            "paraphrase_sv": "Planen anger ett systematiskt undersökande arbete i slöjdens material och tekniker. Ett separat krav på formulering av forskningsfråga preciseras inte."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "explicit",
+        "summary_sv": "Teorier om praktiskt kunnande och vetenskapliga och konstnärliga metoder ingår.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 1",
+            "paraphrase_sv": "Teorier om praktiskt kunnande och vetenskapliga och konstnärliga metoder ingår."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "explicit",
+        "summary_sv": "Undersökningen ska omfatta slöjdspecifika material och hantverksprocesser i undervisningskontext.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 1",
+            "paraphrase_sv": "Undersökningen ska omfatta slöjdspecifika material och hantverksprocesser i undervisningskontext."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "explicit",
+        "summary_sv": "Undersökande materialbearbetning och hantverksprocesser är centrala. En separat konstnärlig gestaltning föreskrivs inte.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 1",
+            "paraphrase_sv": "Undersökande materialbearbetning och hantverksprocesser är centrala. En separat konstnärlig gestaltning föreskrivs inte."
+          }
+        ]
+      },
+      "didactics": {
+        "status": "explicit",
+        "summary_sv": "Praktikutvecklande och slöjddidaktisk forskning knyter materialundersökningen till undervisning.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 1",
+            "paraphrase_sv": "Praktikutvecklande och slöjddidaktisk forskning knyter materialundersökningen till undervisning."
+          }
+        ]
+      },
+      "ethics": {
+        "status": "explicit",
+        "summary_sv": "Forskningsetiska principer ska beaktas.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Forskningsetiska principer ska beaktas."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Process och resultat ska kommuniceras med relevant presentationsform, dokumenteras i uppsats och diskuteras med opponent.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Process och resultat ska kommuniceras med relevant presentationsform, dokumenteras i uppsats och diskuteras med opponent."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Processen ingår i redovisningen och tio timmars handledning anges under ordinarie kurstid.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Processen ingår i redovisningen och tio timmars handledning anges under ordinarie kurstid."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "Uppsats och opponent- och respondentsituation examinerar undersökningens process och resultat. Betygsskala U/G/VG anges.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Uppsats och opponent- och respondentsituation examinerar undersökningens process och resultat. Betygsskala U/G/VG anges."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "6a2ebce842ae7b71d15c58bdb07d548ab4062c26720a1eff59a5a48f028149cb",
+    "university": "konstfack",
+    "institution_sv": "Konstfack",
+    "title_sv": "Självständigt arbete i bild, 7–9",
+    "source_filename": "Kursplan LRB502 Självständigt arbete i bild.pdf",
+    "format": "pdf",
+    "language": "sv",
+    "course_codes": [
+      "LRB502"
+    ],
+    "document_type": "kursplan",
+    "programme_sv": "Ämneslärarprogrammet, grundskolans årskurs 7–9, bild",
+    "level_sv": "Avancerad nivå",
+    "credits_sv": "15 hp för kursen i självständigt arbete",
+    "credits_value": 15,
+    "credits_scope_sv": "Hela kursen för självständigt arbete, inklusive dess examinerande redovisningar. Poängen avser inte enbart skrivtid.",
+    "version_sv": "Fastställd 2021-03-05, gäller från HT 2021",
+    "valid_from": null,
+    "scale_sv": "Underkänd (U), Godkänd (G), Väl godkänd (VG)",
+    "examination_sv": "Undersökningen redovisas och granskas i opponent- och respondentsituation samt dokumenteras i uppsats. Betygsskala U/G/VG. Detaljerade betygskriterier ska tillhandahållas separat före kursstart.",
+    "scope_note_sv": "Analysen gäller den levererade kursversionen. Dokumentet anger när versionen började gälla men fastställer inte att varje enskilt arbete 2024–2026 följde just denna version. Lärandemål och examinationsformer hålls isär från den individuella bedömningen av en uppsats.",
+    "summary_sv": "Kursen avslutar bildstudierna inom ämneslärarprogrammet för årskurs sju till nio. Studenten ska planera och genomföra en avgränsad undersökning med relevanta vetenskapliga teorier och metoder inom bildpedagogik. Process och resultat ska kunna kommuniceras, och studenten ska argumentera för det egna arbetet samt kritiskt granska en medstudents undersökning. Examinationen sker genom uppsats och opponent- och respondentsituation. Forskningsetik och tio timmars handledning anges. En särskild gestaltad del föreskrivs inte i denna version. Detaljerade betygskriterier ska enligt planen göras tillgängliga separat före kursstart.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "explicit",
+        "summary_sv": "Studenten ska självständigt planera och genomföra en avgränsad bildpedagogisk undersökning.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 1",
+            "paraphrase_sv": "Studenten ska självständigt planera och genomföra en avgränsad bildpedagogisk undersökning."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "explicit",
+        "summary_sv": "Vetenskapliga teorier och metoder samt forskningsstrategi och forskningsdesign anges.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 1",
+            "paraphrase_sv": "Vetenskapliga teorier och metoder samt forskningsstrategi och forskningsdesign anges."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "partial",
+        "summary_sv": "En avgränsad undersökning krävs men datainsamling eller en viss typ av empiri specificeras inte.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 1",
+            "paraphrase_sv": "En avgränsad undersökning krävs men datainsamling eller en viss typ av empiri specificeras inte."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "not_stated",
+        "summary_sv": "Kursversionen föreskriver ingen separat gestaltad del eller uttrycklig konstnärlig forskningsmetod.",
+        "evidence": []
+      },
+      "didactics": {
+        "status": "explicit",
+        "summary_sv": "Bildpedagogik och bildämnets didaktik anges som undersökningens forskningssammanhang.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 1",
+            "paraphrase_sv": "Bildpedagogik och bildämnets didaktik anges som undersökningens forskningssammanhang."
+          }
+        ]
+      },
+      "ethics": {
+        "status": "explicit",
+        "summary_sv": "Forskningsetiska principer ska beaktas.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Forskningsetiska principer ska beaktas."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Studenten ska kommunicera process och resultat med relevant presentationsform och argumentera för arbetet.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 1",
+            "paraphrase_sv": "Studenten ska kommunicera process och resultat med relevant presentationsform och argumentera för arbetet."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Planering, processredovisning och tio timmars handledning under ordinarie kurs anges.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Planering, processredovisning och tio timmars handledning under ordinarie kurs anges."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "Uppsats och opponent- och respondentsituation används. Betygsskala anges medan detaljerade kriterier tillhandahålls separat.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Uppsats och opponent- och respondentsituation används. Betygsskala anges medan detaljerade kriterier tillhandahålls separat."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "536b250d44ddec3843a1afaedc4452f3ce7d30dc23eea7cd91a7dbe4354e7f2c",
+    "university": "konstfack",
+    "institution_sv": "Konstfack",
+    "title_sv": "Självständigt arbete i bild, gymnasium",
+    "source_filename": "Kursplan LYB507 Självständigt arbete i bild.pdf",
+    "format": "pdf",
+    "language": "sv",
+    "course_codes": [
+      "LYB507"
+    ],
+    "document_type": "kursplan",
+    "programme_sv": "Ämneslärarprogrammet med inriktning mot gymnasieskolan, bild",
+    "level_sv": "Avancerad nivå",
+    "credits_sv": "30 hp för kursen i självständigt arbete",
+    "credits_value": 30,
+    "credits_scope_sv": "Hela kursen, 30 hp, indelad i DEL1 och DEL2 om 15 hp vardera. Kursdelarna omfattar ett självständigt arbete med vetenskaplig uppsats och gestaltning som en sammanhållen enhet.",
+    "version_sv": "Fastställd 2019-04-25, reviderad 2021-04-29, gäller från VT 2022",
+    "valid_from": null,
+    "scale_sv": "DEL1 U/G. DEL2 och hel kurs U/G/VG. Betyget på DEL2 sätts när hela kursen är avklarad och utgör kursbetyget.",
+    "examination_sv": "DEL1 granskar syfte, disposition, teori och metod. DEL2 omfattar opponent- och respondentsituation, dokumentation i uppsats och kommunikation i ett pedagogiskt rum. Uppsats och gestaltat arbete ska utgöra en enhet.",
+    "scope_note_sv": "Analysen gäller den levererade kursversionen. Dokumentet anger när versionen började gälla men fastställer inte att varje enskilt arbete 2024–2026 följde just denna version. Lärandemål och examinationsformer hålls isär från den individuella bedömningen av en uppsats.",
+    "summary_sv": "Gymnasiekursen i bild omfattar trettio högskolepoäng och förenar vetenskapliga och konstnärliga förhållningssätt. Studenten ska analysera forskning och självständigt genomföra en avgränsad bildpedagogisk undersökning. En vetenskaplig uppsats och ett gestaltat arbete ska tillsammans utgöra en enhet. Kursen har två delar om femton högskolepoäng, med en tidig diskussion av syfte, disposition, teori och metod före slutredovisningen. Den slutliga undersökningen granskas genom opposition och respondentarbete samt kommuniceras i ett pedagogiskt rum. Separata betygskriterier nämns. Två kursdelar beskriver progressionen inom kursen och fastställer inte två separata uppsatser.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "explicit",
+        "summary_sv": "En avgränsad undersökning ska planeras och genomföras. Syfte och disposition diskuteras i DEL1.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "En avgränsad undersökning ska planeras och genomföras. Syfte och disposition diskuteras i DEL1."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "explicit",
+        "summary_sv": "Relevanta vetenskapliga och konstnärliga teorier och metoder ska användas och diskuteras.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Relevanta vetenskapliga och konstnärliga teorier och metoder ska användas och diskuteras."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "partial",
+        "summary_sv": "Undersökning och gestaltat arbete krävs. En viss datainsamling eller form av empiriskt material specificeras inte.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Undersökning och gestaltat arbete krävs. En viss datainsamling eller form av empiriskt material specificeras inte."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "explicit",
+        "summary_sv": "Vetenskaplig uppsats och gestaltat arbete ska tillsammans utgöra en enhet. Vetenskapliga och konstnärliga förhållningssätt anges.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Vetenskaplig uppsats och gestaltat arbete ska tillsammans utgöra en enhet. Vetenskapliga och konstnärliga förhållningssätt anges."
+          }
+        ]
+      },
+      "didactics": {
+        "status": "explicit",
+        "summary_sv": "Aktuell bildpedagogisk forskning och bildämnets didaktik anges, och undersökningen kommuniceras i ett pedagogiskt rum.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Aktuell bildpedagogisk forskning och bildämnets didaktik anges, och undersökningen kommuniceras i ett pedagogiskt rum."
+          }
+        ]
+      },
+      "ethics": {
+        "status": "explicit",
+        "summary_sv": "Forskningsetiska principer ska beaktas.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Forskningsetiska principer ska beaktas."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Process och resultat kommuniceras genom uppsats och gestaltning samt redovisas och granskas muntligt.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Process och resultat kommuniceras genom uppsats och gestaltning samt redovisas och granskas muntligt."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Två kursdelar stödjer progression från syfte, teori och metod till slutlig undersökning. Femton timmars handledning anges.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Två kursdelar stödjer progression från syfte, teori och metod till slutlig undersökning. Femton timmars handledning anges."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "DEL1 och DEL2 har olika examinationsmoment och betygsskalor. Detaljerade betygskriterier ska tillhandahållas separat.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "DEL1 och DEL2 har olika examinationsmoment och betygsskalor. Detaljerade betygskriterier ska tillhandahållas separat."
+          }
+        ]
+      }
+    }
+  }
+]

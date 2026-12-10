@@ -1,0 +1,632 @@
+[
+  {
+    "id": "1c219c6ba621d717cc5a4f6c24030ab856d994333ba78e282141ba0fe15e0bb8",
+    "original_title": "Ändamålsenlig slöjdsal? En kvalitativ studie om lärares uppfattningar",
+    "title_sv": "Ändamålsenlig slöjdsal? En kvalitativ studie om lärares uppfattningar",
+    "authors": "Ester Sjöstrand",
+    "author_count": 1,
+    "year": 2026,
+    "year_basis": "abstract_page",
+    "year_note_sv": "Arbetets informationssida anger vårterminen 2026.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Informationssidan anger avancerad nivå och kurs L9SL2A inom ämneslärarprogrammet. Arbetet klassificeras inom avancerad yrkesutbildning.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Fyra slöjdlärare intervjuas om vad som gör en slöjdsal ändamålsenlig. Samtalen sker i salarna och kompletteras med fotografier. En fenomenografisk analys urskiljer skilda uppfattningar om rummets utformning, lärande och möjligheter till förändring. Lärarna beskriver hur förvaring, rörelseutrymme och placering av verktyg kan stödja säkerhet och självständigt arbete. De formar samtidigt miljön efter erfarenheter och praktiska begränsningar. Studien ger exempel på hur lokalens villkor samverkar med undervisningen. Underlaget omfattar fyra lärare och fem salar, och någon systematisk jämförelse av lokalernas ytor genomförs inte.",
+    "topic_sv": "Slöjdsalens utformning, rörelseutrymme och undervisningsvillkor",
+    "primary_method": "Fenomenografi",
+    "methods": [
+      {
+        "label": "Fenomenografisk ansats",
+        "kind": "design",
+        "pdf_page": 2,
+        "evidence_sv": "Variationer i lärares uppfattningar om vad en ändamålsenlig sal innebär står i fokus."
+      },
+      {
+        "label": "Semistrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 11,
+        "evidence_sv": "Fyra lärare intervjuas på plats i de slöjdsalar de använder."
+      },
+      {
+        "label": "Fotografier av slöjdsalar",
+        "kind": "insamling",
+        "pdf_page": 11,
+        "evidence_sv": "Rummens utformning fotograferas som komplement till intervjuerna."
+      },
+      {
+        "label": "Fenomenografisk analys",
+        "kind": "analys",
+        "pdf_page": 12,
+        "evidence_sv": "Intervjuutsagor jämförs och grupperas genom sju analyssteg till beskrivningskategorier."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titel- och informationssidor, abstrakt samt utvalda metod-, analys- och resultatavsnitt. Fotografierna fungerar som stöd till intervjumaterialet och utgör ingen självständigt redovisad bildanalys.",
+    "themes": [
+      "Undervisning och lärande",
+      "Kropp, sinnen och materialitet",
+      "Makt, delaktighet och rättvisa"
+    ],
+    "research_settings": [
+      "Grundskola"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Slöjdlärare"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      11,
+      12,
+      22,
+      26
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av bibliografiska sidor, abstrakt och utvalda metod-, analys- och resultatavsnitt. Ingen oberoende dubbelkodning."
+  },
+  {
+    "id": "22593f0c0d189fd8ce960d869759be05045f566c8c8720a9bf6148f0487da29d",
+    "original_title": "Den kommunikativa slöjden: En kvalitativ studie om elevers upplevelser av kommunikation kring bedömning och återkoppling i slöjdämnet",
+    "title_sv": "Den kommunikativa slöjden: En kvalitativ studie om elevers upplevelser av kommunikation kring bedömning och återkoppling i slöjdämnet",
+    "authors": "Ditte Snickert",
+    "author_count": 1,
+    "year": 2026,
+    "year_basis": "abstract_page",
+    "year_note_sv": "Arbetets informationssida anger vårterminen 2026.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Informationssidan anger avancerad nivå och kurs L9SL2A inom ämneslärarprogrammet. Arbetet klassificeras inom avancerad yrkesutbildning.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Femton elever i årskurs nio samtalar i tre fokusgrupper om återkoppling och bedömning i slöjdens olika materialinriktningar. Studien förenar en fenomenologisk ansats med hermeneutisk analys av elevernas erfarenheter. Eleverna beskriver skillnader mellan lärares återkoppling och upplever ofta textil samt trä och metall som separata delar. Skriftliga matriser ger information men följs enligt deltagarna inte alltid upp i samtal. Resultaten riktar uppmärksamheten mot gemensamma begrepp och hur bedömningspraktiker blir begripliga för elever. Underlaget återger elevperspektiv och kan inte fastställa hur lärare faktiskt samordnar sin bedömning.",
+    "topic_sv": "Elevers förståelse av sambedömning, återkoppling och slöjdämnets sammanhang",
+    "primary_method": "Fenomenologisk/hermeneutisk studie",
+    "methods": [
+      {
+        "label": "Fenomenologisk ansats",
+        "kind": "design",
+        "pdf_page": 19,
+        "evidence_sv": "Elevers levda erfarenheter av kommunikation kring bedömning undersöks."
+      },
+      {
+        "label": "Fokusgruppsintervjuer",
+        "kind": "insamling",
+        "pdf_page": 19,
+        "evidence_sv": "Tre grupper med elever i årskurs nio diskuterar erfarenheter från båda materialinriktningarna."
+      },
+      {
+        "label": "Hermeneutisk analys",
+        "kind": "analys",
+        "pdf_page": 20,
+        "evidence_sv": "Elevernas erfarenheter tolkas genom en växelverkan mellan utsagornas delar och deras sammanhang."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titel- och informationssidor, abstrakt samt utvalda metod-, analys- och resultatavsnitt. Analysen organiseras i frågestyrda teman men beskrivs uttryckligen som hermeneutisk.",
+    "themes": [
+      "Undervisning och lärande",
+      "Makt, delaktighet och rättvisa"
+    ],
+    "research_settings": [
+      "Grundskola"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Elever i grundskolans högstadium"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      19,
+      20,
+      21,
+      22,
+      37
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av bibliografiska sidor, abstrakt och utvalda metod-, analys- och resultatavsnitt. Ingen oberoende dubbelkodning."
+  },
+  {
+    "id": "c9190cafcb73d3e3ae3c7aef74fd5fe891f4fb000658cc49ecf0bf6e27a84651",
+    "original_title": "”Lappa, Laga, Lära”: En kvalitativ studie om hållbar utveckling i slöjdämnet och lärares önskemål inför kommande kursplan",
+    "title_sv": "”Lappa, Laga, Lära”: En kvalitativ studie om hållbar utveckling i slöjdämnet och lärares önskemål inför kommande kursplan",
+    "authors": "Sofia Andersdotter",
+    "author_count": 1,
+    "year": 2026,
+    "year_basis": "abstract_page",
+    "year_note_sv": "Arbetets informationssida anger vårterminen 2026.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Informationssidan anger avancerad nivå och kurs L9SL2A inom ämneslärarprogrammet. Arbetet klassificeras inom avancerad yrkesutbildning.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Sex slöjdlärare intervjuas om hur de undervisar för hållbar utveckling och vilka formuleringar de önskar i en kommande kursplan. Semistrukturerade intervjuer bearbetas tematiskt med en sociokulturell tolkningsram. Lärarna beskriver återbruk, reparation och materialval som centrala undervisningspraktiker. Samtidigt lyfter de tid, inköpsavtal och elevers inställning till använda material som begränsningar. Resultaten förbinder hållbarhetsambitioner med de villkor som formar undervisningens innehåll. Studien bygger på ett mindre, kontaktbaserat urval och återger lärarnas beskrivningar. Den prövar ingen undervisningsinsats och mäter ingen miljöeffekt av materialvalen.",
+    "topic_sv": "Hållbarhetsundervisning, återbruk, lagning och önskemål om kursplan",
+    "primary_method": "Intervjustudie",
+    "methods": [
+      {
+        "label": "Kvalitativ intervjustudie",
+        "kind": "design",
+        "pdf_page": 19,
+        "evidence_sv": "Lärares erfarenheter av hållbarhetsundervisning undersöks genom kvalitativa samtal."
+      },
+      {
+        "label": "Semistrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 19,
+        "evidence_sv": "Sex verksamma slöjdlärare rekryteras genom kontakter och rekommendationer."
+      },
+      {
+        "label": "Tematisk analys",
+        "kind": "analys",
+        "pdf_page": 20,
+        "evidence_sv": "Transkriptioner läses, färgkodas och ordnas i återkommande teman."
+      },
+      {
+        "label": "Sociokulturellt perspektiv",
+        "kind": "perspektiv",
+        "pdf_page": 2,
+        "evidence_sv": "Lärarnas beskrivningar tolkas med stöd av en sociokulturell förståelse av lärande."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titel- och informationssidor, abstrakt samt utvalda metod-, analys- och resultatavsnitt.",
+    "themes": [
+      "Hållbarhet och konsumtion",
+      "Undervisning och lärande",
+      "Material, teknik och tillverkning"
+    ],
+    "research_settings": [
+      "Grundskola"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Slöjdlärare"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      19,
+      20,
+      21,
+      32
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av bibliografiska sidor, abstrakt och utvalda metod-, analys- och resultatavsnitt. Ingen oberoende dubbelkodning."
+  },
+  {
+    "id": "c18fa2558f899ebb8bf0bc561bf3b100ea0ae02b9e387964cf829589b9b98f9b",
+    "original_title": "Lärare och elev-incidenter i slöjden: Kvalitativ studie i elev-våld med och utan uppsåt mot lärare",
+    "title_sv": "Lärare och elev-incidenter i slöjden: Kvalitativ studie i elev-våld med och utan uppsåt mot lärare",
+    "authors": "Andreas Skepetaris Piechal",
+    "author_count": 1,
+    "year": 2026,
+    "year_basis": "abstract_page",
+    "year_note_sv": "Arbetets informationssida anger vårterminen 2026.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Informationssidan anger avancerad nivå och kurs L9SL2A inom ämneslärarprogrammet. Arbetet klassificeras inom avancerad yrkesutbildning.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Slöjdlärare och rektorer intervjuas om potentiellt farliga situationer mellan elever och lärare. En tematisk analys av samtalen tolkas med stöd av relationell pedagogik. Berättelserna visar hur konflikter kan byggas upp över tid och få särskilda konsekvenser när verktyg och material finns nära till hands. Deltagarna beskriver osäkerhet kring handlingsutrymme och betydelsen av rutiner, kollegialt stöd och uppföljning. Studien belyser professionella och organisatoriska villkor för trygghet i undervisningen. Urvalet är valt utifrån tidigare erfarenheter av incidenter och ger ingen uppskattning av hur vanliga sådana händelser är.",
+    "topic_sv": "Trygghet, konflikter och organisatoriskt stöd i slöjdundervisning",
+    "primary_method": "Intervjustudie",
+    "methods": [
+      {
+        "label": "Kvalitativ intervjustudie",
+        "kind": "design",
+        "pdf_page": 11,
+        "evidence_sv": "Yrkesverksammas erfarenheter av farliga situationer är undersökningens empiriska fokus."
+      },
+      {
+        "label": "Semistrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 12,
+        "evidence_sv": "Lärare och rektorer intervjuas med öppna frågor och fördjupande följdfrågor."
+      },
+      {
+        "label": "Tematisk analys",
+        "kind": "analys",
+        "pdf_page": 12,
+        "evidence_sv": "Transkriptionerna kodas och grupperas i teman om konflikter, handlingsutrymme och stöd."
+      },
+      {
+        "label": "Relationell pedagogik",
+        "kind": "perspektiv",
+        "pdf_page": 2,
+        "evidence_sv": "Intervjuberättelserna förstås genom relationerna mellan lärare och elever."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titel- och informationssidor, abstrakt samt utvalda metod-, analys- och resultatavsnitt. Metodavsnittet beskriver att sex lärare rekryterades och en lärare avbröt, vilket förklarar abstraktets fem lärare. Tre rektorsintervjuer anges i texten, men urvalsöversikten markerar en rektor som otillgänglig. Det exakta rektorsunderlaget är därför inte helt entydigt.",
+    "themes": [
+      "Välbefinnande och omsorg",
+      "Identitet och profession",
+      "Undervisning och lärande"
+    ],
+    "research_settings": [
+      "Grundskola"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Slöjdlärare",
+      "Rektorer"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      11,
+      12,
+      13,
+      14
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av bibliografiska sidor, abstrakt och utvalda metod-, analys- och resultatavsnitt. Ingen oberoende dubbelkodning."
+  },
+  {
+    "id": "e96561ae3b03caefd52d9c2ef4020c531e2d3c5de59c486ee43872aff9dc7449",
+    "original_title": "Materiella och rumsliga villkor i slöjdundervisningen: En studie om slöjdlärares uppfattningar om lärmiljöns betydelse för undervisningens genomförande",
+    "title_sv": "Materiella och rumsliga villkor i slöjdundervisningen: En studie om slöjdlärares uppfattningar om lärmiljöns betydelse för undervisningens genomförande",
+    "authors": "Navid Hadipour",
+    "author_count": 1,
+    "year": 2026,
+    "year_basis": "abstract_page",
+    "year_note_sv": "Arbetets informationssida anger vårterminen 2026.",
+    "language": "sv",
+    "degree_level": "unknown",
+    "degree_evidence_sv": "Informationssidan anger kurs L9SL2A men lämnar nivåtexten som Grundnivå/Avancerad nivå. Den individuella nivåuppgiften är därför oklar.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "En digital enkät med svar från 97 slöjdlärare undersöker hur material och lokaler påverkar undervisningens möjligheter. Slutna svar sammanställs som frekvenser, procent och gruppjämförelser, medan öppna svar bearbetas tematiskt. Med sociomaterialitet som tolkningsram framträder lärmiljön som en del av det pedagogiska arbetet. Lärarna beskriver både resurser som stödjer elevernas arbete och begränsningar kring yta, förvaring och materialanskaffning. Studien synliggör organisatoriska villkor bakom didaktiska val. Enkäten spreds i ett digitalt lärarforum, och svaren beskriver deltagarnas uppfattningar snarare än ett representativt tvärsnitt av alla slöjdlärare.",
+    "topic_sv": "Lärmiljö, materialresurser och rumsliga villkor för slöjd",
+    "primary_method": "Enkätstudie",
+    "methods": [
+      {
+        "label": "Kvantitativ enkätstudie",
+        "kind": "design",
+        "pdf_page": 11,
+        "evidence_sv": "Studien kartlägger mönster i en större grupp lärares uppfattningar."
+      },
+      {
+        "label": "Digital enkät med öppna och slutna frågor",
+        "kind": "insamling",
+        "pdf_page": 11,
+        "evidence_sv": "Påståenden med en femgradig skala kompletteras med öppna frågor."
+      },
+      {
+        "label": "Deskriptiv statistik och gruppjämförelser",
+        "kind": "analys",
+        "pdf_page": 12,
+        "evidence_sv": "Svar sammanställs med frekvenser, procent, vissa medelvärden och jämförelser mellan lärargrupper."
+      },
+      {
+        "label": "Tematisk analys av fritextsvar",
+        "kind": "analys",
+        "pdf_page": 12,
+        "evidence_sv": "De öppna svaren läses och kodas efter återkommande innehåll om lärmiljön."
+      },
+      {
+        "label": "Sociomateriellt perspektiv",
+        "kind": "perspektiv",
+        "pdf_page": 2,
+        "evidence_sv": "Människor, material och rumsliga arrangemang utgör studiens teoretiska sammanhang."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titel- och informationssidor, abstrakt samt utvalda metod-, analys- och resultatavsnitt. Författaren anger kvantitativ ansats. Den kompletterande fritextanalysen behålls som en egen analyskod.",
+    "themes": [
+      "Undervisning och lärande",
+      "Material, teknik och tillverkning",
+      "Makt, delaktighet och rättvisa"
+    ],
+    "research_settings": [
+      "Grundskola"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Slöjdlärare"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      11,
+      12,
+      24
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av bibliografiska sidor, abstrakt och utvalda metod-, analys- och resultatavsnitt. Ingen oberoende dubbelkodning."
+  },
+  {
+    "id": "a525598381e401e1eb03a876b7bc031e290ac3aead2993012895dedfb56f5654",
+    "original_title": "Mellan kreativ autonomi och nationell likvärdighet: En kvalitativ studie om faktorer bakom slöjdlärares uppgiftsdesign och progression",
+    "title_sv": "Mellan kreativ autonomi och nationell likvärdighet: En kvalitativ studie om faktorer bakom slöjdlärares uppgiftsdesign och progression",
+    "authors": "Angela Isho",
+    "author_count": 1,
+    "year": 2026,
+    "year_basis": "abstract_page",
+    "year_note_sv": "Arbetets informationssida anger vårterminen 2026.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Informationssidan anger avancerad nivå och kurs L9SL2A inom ämneslärarprogrammet. Arbetet klassificeras inom avancerad yrkesutbildning.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Fem slöjdlärare intervjuas om hur de utformar uppgifter och planerar progression. Semistrukturerade intervjuer analyseras tematiskt med ramfaktorteorins kategorier som stöd. Lärarna beskriver ett handlingsutrymme där läroplan, erfarenhet och egna intressen möter ekonomi, lokaler och gruppstorlek. De berättar också om upplevda skillnader i elevernas förkunskaper. Studien diskuterar hur olika villkor kan få betydelse för likvärdighet mellan undervisningsmiljöer. Resultaten bygger på lärarnas berättelser och forskarens teoristyrda tolkning. De fastställer varken utvecklingen av elevers motorik över tid eller undervisningens kvalitet på nationell nivå.",
+    "topic_sv": "Uppgiftsdesign, progression, lärarautonomi och likvärdighet",
+    "primary_method": "Intervjustudie",
+    "methods": [
+      {
+        "label": "Kvalitativ intervjustudie",
+        "kind": "design",
+        "pdf_page": 19,
+        "evidence_sv": "Lärares beslut om undervisningsuppgifter undersöks genom kvalitativa intervjuer."
+      },
+      {
+        "label": "Semistrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 19,
+        "evidence_sv": "Fem behöriga slöjdlärare beskriver erfarenheter av planering och undervisningsvillkor."
+      },
+      {
+        "label": "Teoristyrd tematisk analys",
+        "kind": "analys",
+        "pdf_page": 21,
+        "evidence_sv": "Öppen kodning följs av sortering i ramfaktorteorins kategorier och tematisering."
+      },
+      {
+        "label": "Ramfaktorteori",
+        "kind": "perspektiv",
+        "pdf_page": 21,
+        "evidence_sv": "Pedagogiska, administrativa, kulturella, organisatoriska och resursmässiga ramar vägleder tolkningen."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titel- och informationssidor, abstrakt samt utvalda metod-, analys- och resultatavsnitt.",
+    "themes": [
+      "Undervisning och lärande",
+      "Makt, delaktighet och rättvisa",
+      "Identitet och profession"
+    ],
+    "research_settings": [
+      "Grundskola"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Slöjdlärare"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      19,
+      21,
+      22
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av bibliografiska sidor, abstrakt och utvalda metod-, analys- och resultatavsnitt. Ingen oberoende dubbelkodning."
+  },
+  {
+    "id": "4ab31902a1c6cf0aee2060e3848da98e2bdcac20619691a96abf55ebfc913d2a",
+    "original_title": "Slöjd för vem? En kvantitativ enkätstudie om betydelsen av slöjdföremålets mottagare i relation till elevers motivation och upplevelse av meningsfullhet",
+    "title_sv": "Slöjd för vem? En kvantitativ enkätstudie om betydelsen av slöjdföremålets mottagare i relation till elevers motivation och upplevelse av meningsfullhet",
+    "authors": "Ylva Swahn",
+    "author_count": 1,
+    "year": 2026,
+    "year_basis": "abstract_page",
+    "year_note_sv": "Arbetets informationssida anger vårterminen 2026.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Informationssidan anger avancerad nivå och kurs L9SL2A inom ämneslärarprogrammet. Arbetet klassificeras inom avancerad yrkesutbildning.",
+    "degree_pdf_page": 3,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 3,
+    "summary_sv": "En elevundersökning jämför upplevd motivation och meningsfullhet i två skolors slöjdundervisning. Enkäten kombinerar skattningsfrågor med fritextsvar, vilka behandlas statistiskt respektive tematiskt. Elever på skolan där uppgifter oftare har uttalade mottagare beskriver generellt högre motivation. Självbestämmandeteori används för att diskutera autonomi, samhörighet och relevans. Resultaten ger elevperspektiv på uppgiftsdesign och värdeskapande arbete. Skolorna skiljer sig samtidigt i organisering och flera andra villkor, och deltagandet är ojämnt. Jämförelsen kan därför inte isolera mottagarens effekt eller fastställa att ett visst upplägg orsakar högre motivation.",
+    "topic_sv": "Slöjdföremålets mottagare, elevmotivation och meningsfullhet",
+    "primary_method": "Enkätstudie",
+    "methods": [
+      {
+        "label": "Kvantitativ jämförande enkätstudie",
+        "kind": "design",
+        "pdf_page": 18,
+        "evidence_sv": "Elevers skattningar jämförs mellan två olika undervisningskontexter."
+      },
+      {
+        "label": "Digital enkät med öppna och slutna frågor",
+        "kind": "insamling",
+        "pdf_page": 19,
+        "evidence_sv": "Skattningsfrågor och två fritextfrågor riktas till högstadieelever."
+      },
+      {
+        "label": "Deskriptiv statistik och gruppjämförelser",
+        "kind": "analys",
+        "pdf_page": 19,
+        "evidence_sv": "Frekvenser och jämförelser används för att urskilja mönster mellan skolor och årskurser."
+      },
+      {
+        "label": "Tematisk analys av fritextsvar",
+        "kind": "analys",
+        "pdf_page": 20,
+        "evidence_sv": "Öppna svar kodas och sammanförs i teman om kreativitet, frihet och meningsfullhet."
+      },
+      {
+        "label": "Självbestämmandeteori",
+        "kind": "perspektiv",
+        "pdf_page": 3,
+        "evidence_sv": "Autonomi, samhörighet och upplevelsen av relevans används för att förstå motivation."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titel- och informationssidor, abstrakt samt utvalda metod-, analys- och resultatavsnitt. Författaren beskriver huvudsakligen kvantitativ ansats med kvalitativa fritextinslag. Tidigare fälterfarenheter används som tolkningsstöd och kodas inte som empiriska observationer. Skolornas svarsfrekvenser och undervisningsorganisation skiljer sig.",
+    "themes": [
+      "Undervisning och lärande",
+      "Makt, delaktighet och rättvisa",
+      "Samarbete och gemenskap"
+    ],
+    "research_settings": [
+      "Grundskola"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Elever i grundskolans högstadium"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      3,
+      18,
+      19,
+      20,
+      34
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av bibliografiska sidor, abstrakt och utvalda metod-, analys- och resultatavsnitt. Ingen oberoende dubbelkodning."
+  },
+  {
+    "id": "fa906c393534d75a1d27c8982bf89c9b2526324b2e7a1f7c2c75f5be1da54729",
+    "original_title": "”Vi gör så gott vi kan!”: En kvalitativ studie om materialval, materialkunskap och hållbar utveckling i slöjdundervisning",
+    "title_sv": "”Vi gör så gott vi kan!”: En kvalitativ studie om materialval, materialkunskap och hållbar utveckling i slöjdundervisning",
+    "authors": "Fredrika Troëng",
+    "author_count": 1,
+    "year": 2026,
+    "year_basis": "abstract_page",
+    "year_note_sv": "Arbetets informationssida anger vårterminen 2026.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Informationssidan anger avancerad nivå och kurs L9SL2A inom ämneslärarprogrammet. Arbetet klassificeras inom avancerad yrkesutbildning.",
+    "degree_pdf_page": 2,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 2,
+    "summary_sv": "Fyra slöjdlärare intervjuas om materialkunskap, materialval och hållbar utveckling. Samtalen analyseras tematiskt med ett sociomateriellt perspektiv på samspelet mellan människor och material. Lärarna beskriver hur bearbetning av material gör deras egenskaper till undervisningsinnehåll. Återbruk, resurshushållning och föremålens livslängd framträder som hållbarhetspraktiker. Ekonomi, inköpsavtal, tillgång och personliga erfarenheter påverkar samtidigt valmöjligheterna. Studien visar hur ambitioner kan behöva förhandlas inom organisatoriska ramar. Underlaget är ett litet, delvis kontaktbaserat urval och återger lärarnas beskrivningar. Det mäter ingen miljöeffekt och följer inte elevernas lärande genom observationer.",
+    "topic_sv": "Materialkunskap, materialval och hållbarhetens praktiska villkor",
+    "primary_method": "Intervjustudie",
+    "methods": [
+      {
+        "label": "Kvalitativ intervjustudie",
+        "kind": "design",
+        "pdf_page": 16,
+        "evidence_sv": "Lärares resonemang om material och hållbarhet undersöks kvalitativt."
+      },
+      {
+        "label": "Semistrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 16,
+        "evidence_sv": "Fyra verksamma slöjdlärare rekryteras genom ett målstyrt urval med inslag av bekvämlighet."
+      },
+      {
+        "label": "Tematisk analys",
+        "kind": "analys",
+        "pdf_page": 18,
+        "evidence_sv": "Transkriptioner läses, kodas och sorteras efter återkommande mönster."
+      },
+      {
+        "label": "Sociomateriellt perspektiv",
+        "kind": "perspektiv",
+        "pdf_page": 2,
+        "evidence_sv": "Material förstås som en del av samspelet som formar undervisning och lärande."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titel- och informationssidor, abstrakt samt utvalda metod-, analys- och resultatavsnitt.",
+    "themes": [
+      "Hållbarhet och konsumtion",
+      "Material, teknik och tillverkning",
+      "Undervisning och lärande"
+    ],
+    "research_settings": [
+      "Grundskola"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Slöjdlärare"
+    ],
+    "source_pdf_pages": [
+      1,
+      2,
+      16,
+      18,
+      26
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av bibliografiska sidor, abstrakt och utvalda metod-, analys- och resultatavsnitt. Ingen oberoende dubbelkodning."
+  },
+  {
+    "id": "69ffdde3c9d8cae4c0f6de4ee0f5b30b9063135a3d8af693d87546dea2393f7d",
+    "original_title": "”Hur stavas helvete?” Slöjdlärares uppfattningar om att arbeta med språk- och kunskapsutvecklande arbetssätt",
+    "title_sv": "”Hur stavas helvete?” Slöjdlärares uppfattningar om att arbeta med språk- och kunskapsutvecklande arbetssätt",
+    "authors": "Zlati Gigovic",
+    "author_count": 1,
+    "year": 2026,
+    "year_basis": "abstract_page",
+    "year_note_sv": "Arbetets informationssida anger vårterminen 2026.",
+    "language": "sv",
+    "degree_level": "advanced_professional",
+    "degree_evidence_sv": "Informationssidan anger avancerad nivå och kurs L9SL2A inom ämneslärarprogrammet. Arbetet klassificeras inom avancerad yrkesutbildning.",
+    "degree_pdf_page": 3,
+    "credits": 15,
+    "credit_scope": "thesis",
+    "credits_pdf_page": 3,
+    "summary_sv": "Sex slöjdlärare intervjuas om språk- och kunskapsutvecklande arbetssätt, stöttning och skolans stöd. En fenomenografisk ansats används för att urskilja skilda uppfattningar i de semistrukturerade samtalen. Lärarna beskriver språkets roll på olika sätt, från en grund för fördjupad förståelse till något som kan konkurrera med hantverkets utrymme. Även innebörden av stöttning varierar, liksom känslan av delaktighet i skolans gemensamma arbete. Studien belyser hur språkliga och praktiska kunskaper förhandlas inom ämnet. Den återger ett begränsat lärarurval och prövar inte vilka språkstödjande metoder som ger bäst läranderesultat.",
+    "topic_sv": "Språkstöttning, ämnesspråk och lärares delaktighet i språkutveckling",
+    "primary_method": "Fenomenografi",
+    "methods": [
+      {
+        "label": "Fenomenografisk ansats",
+        "kind": "design",
+        "pdf_page": 18,
+        "evidence_sv": "Olika sätt att uppfatta språk- och kunskapsutvecklande arbetssätt står i centrum."
+      },
+      {
+        "label": "Semistrukturerade intervjuer",
+        "kind": "insamling",
+        "pdf_page": 19,
+        "evidence_sv": "Sex lärare med erfarenhet av skolövergripande språkutveckling intervjuas."
+      },
+      {
+        "label": "Fenomenografisk analys",
+        "kind": "analys",
+        "pdf_page": 21,
+        "evidence_sv": "Meningsenheter jämförs och omkategoriseras till beskrivningskategorier av skilda uppfattningar."
+      }
+    ],
+    "method_note_sv": "Kodningen bygger på titel- och informationssidor, abstrakt samt utvalda metod-, analys- och resultatavsnitt. Metodavsnittet beskriver att en annan student prövade ett urval av citat mot kategorierna. Detta avser författarens egen studie och innebär ingen oberoende validering av webbplatsens kodning.",
+    "themes": [
+      "Undervisning och lärande",
+      "Makt, delaktighet och rättvisa",
+      "Identitet och profession"
+    ],
+    "research_settings": [
+      "Grundskola"
+    ],
+    "artistic_component": false,
+    "participant_groups_sv": [
+      "Slöjdlärare"
+    ],
+    "source_pdf_pages": [
+      1,
+      3,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "source_url": null,
+    "coding_confidence": "source_supported",
+    "coding_basis": "AI-assisterad läsning av bibliografiska sidor, abstrakt och utvalda metod-, analys- och resultatavsnitt. Ingen oberoende dubbelkodning."
+  }
+]

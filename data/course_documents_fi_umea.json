@@ -1,0 +1,1329 @@
+[
+  {
+    "id": "4787d9498f6e92d743d17171177c569715f50ea500f2a3db629e58996b4e670c",
+    "university": "aalto",
+    "institution_sv": "Aalto-universitetet",
+    "title_sv": "Art & Media Thesis Seminar, AXM-E0004",
+    "source_filename": "AALTO_ KursensBeskrivning_ArtAndMediaThesisSeminar.pdf",
+    "format": "pdf",
+    "language": "en",
+    "course_codes": [
+      "AXM-E0004"
+    ],
+    "document_type": "kursbeskrivning",
+    "programme_sv": "Magisterprogrammet i konst och media",
+    "level_sv": "Magisternivå enligt seminariets beskrivning",
+    "credits_sv": "6 sp",
+    "credits_value": 6,
+    "credits_scope_sv": "Seminariekurs som stöder lärdomsprovet. Poängen avser inte själva lärdomsprovet.",
+    "version_sv": "Undervisning 2.9.2026–17.2.2027, utskrift 21.10.2026",
+    "valid_from": "2026-09-02",
+    "scale_sv": "Ingen skala återges i den levererade beskrivningen.",
+    "examination_sv": "Föreläsningar, uppgifter, reflektion och presentationer. Närmare bedömningskriterier hänvisas till MyCourses.",
+    "scope_note_sv": "Beskrivningen gäller en genomförandeperiod 2026–2027 och anger att undervisning och bedömning kan variera mellan genomföranden. Den är inte en fullständig bedömningsmatris för examensarbetet.",
+    "summary_sv": "Seminariet ska hjälpa studerande att utveckla och slutföra sitt magisterarbete genom föreläsningar, uppgifter och gemensam respons. Lärandemålen omfattar att känna till examensarbetets krav, använda tidigare kunskaper samt utveckla argumentation, presentation och återkoppling. Arbetet ska kunna sättas i ett professionellt sammanhang inom konst, medier och kultur eller över ämnesgränser. Dokumentet specificerar arbetsformer och arbetsmängd, men hänvisar vidare till MyCourses för bedömningskriterier. De sex studiepoängen hör till seminariet. Materialet beskriver genomförandet hösten 2026 till vintern 2027 och ger begränsat underlag för jämförelser av examensarbetenas slutbedömning.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "partial",
+        "summary_sv": "Lärdomsprovet ska sättas i ett professionellt sammanhang. Formulering av forskningsfrågor preciseras inte.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 1",
+            "paraphrase_sv": "Lärdomsprovet ska sättas i ett professionellt sammanhang. Formulering av forskningsfrågor preciseras inte."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "not_stated",
+        "summary_sv": "Beskrivningen anger inga särskilda krav på teori eller metodval.",
+        "evidence": []
+      },
+      "empirical_material": {
+        "status": "not_stated",
+        "summary_sv": "Egen datainsamling eller särskilda materialtyper specificeras inte.",
+        "evidence": []
+      },
+      "artistic_practice": {
+        "status": "not_stated",
+        "summary_sv": "Det professionella konstområdet nämns, men egen gestaltning anges inte som ett generellt prestationskrav.",
+        "evidence": []
+      },
+      "didactics": {
+        "status": "not_stated",
+        "summary_sv": "Beskrivningen anger inget särskilt krav på skol- eller ämnesdidaktisk inriktning.",
+        "evidence": []
+      },
+      "ethics": {
+        "status": "partial",
+        "summary_sv": "Universitetets regler om akademisk integritet länkas, medan konkreta forskningsetiska prestationskrav saknas här.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 3",
+            "paraphrase_sv": "Universitetets regler om akademisk integritet länkas, medan konkreta forskningsetiska prestationskrav saknas här."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Argumentation, presentation och återkoppling i kollegial miljö är uttryckliga lärandemål.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 1",
+            "paraphrase_sv": "Argumentation, presentation och återkoppling i kollegial miljö är uttryckliga lärandemål."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Seminariet stöder utveckling och färdigställande genom föreläsningar, uppgifter, självständigt arbete och reflektion.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 2–3",
+            "paraphrase_sv": "Seminariet stöder utveckling och färdigställande genom föreläsningar, uppgifter, självständigt arbete och reflektion."
+          }
+        ]
+      },
+      "examination": {
+        "status": "partial",
+        "summary_sv": "Avsnittet om bedömning hänvisar till mer information i MyCourses. En bedömningsmatris återges inte.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 3",
+            "paraphrase_sv": "Avsnittet om bedömning hänvisar till mer information i MyCourses. En bedömningsmatris återges inte."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ef8ec677a01821d2f27da19af224b69e2162a30d487c25f496bf301b1d6403f8",
+    "university": "aalto",
+    "institution_sv": "Aalto-universitetet",
+    "title_sv": "Anvisningar och bedömningsgrunder för lärdomsprov vid Aalto ARTS",
+    "source_filename": "Aalto-ARTS-Maisteriopinnayteohje-2022-SWE.pdf",
+    "format": "pdf",
+    "language": "sv",
+    "course_codes": [],
+    "document_type": "bedomningskriterier",
+    "programme_sv": "Högskolan för konst, design och arkitektur, högre högskoleexamina",
+    "level_sv": "Konstmagisterexamen och diplomarbete",
+    "credits_sv": "30 sp",
+    "credits_value": 30,
+    "credits_scope_sv": "Lärdomsprovet omfattar tre delprestationer om 10 sp. Ett separat seminarium ingår inte i denna uppgift.",
+    "version_sv": "Reviderad 21.6.2022, i kraft 1.8.2022, alla högre lärdomsprov från 1.1.2023",
+    "valid_from": "2022-08-01",
+    "scale_sv": "0–5 för helheten. Första och andra delprestationen godkänd/underkänd.",
+    "examination_sv": "Två första delprestationer, muntlig presentation och inlämning av hela arbetet. Två granskare föreslår vitsord med stöd av bilagans kriterier.",
+    "scope_note_sv": "En fakultetsgemensam anvisning med faktisk vitsordsmatris. Programmen kan precisera tillämpningen. Dokumentets 2022-version är underlag för jämförelsen, inte en kontroll av senare ändringar.",
+    "summary_sv": "Anvisningen tillåter teoretisk, konstnärlig och tillämpad forskning, konstnärligt arbete eller kombinationer. En skriftlig del krävs och en produktion kan ingå. Helheten bedöms med en matris för bland annat ämnesval, källor, metoder, slutsatser, processreflektion och framställning. Konstnärlig nivå bedöms när den är relevant för arbetet. Tre delprestationer strukturerar de trettio studiepoängen. Dokumentet beskriver också handledning, etik, muntlig presentation, granskning och mognadsprov. Vissa processaspekter kan beaktas i bedömningen. Jämförelsen behöver därför följa arbetets valda form och skilja den tillgängliga slutprodukten från uppgifter om arbetsprocessen.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "explicit",
+        "summary_sv": "Tema, avgränsning och konstnärliga eller vetenskapliga mål prövas i bedömningsmatrisen.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 8",
+            "paraphrase_sv": "Tema, avgränsning och konstnärliga eller vetenskapliga mål prövas i bedömningsmatrisen."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "explicit",
+        "summary_sv": "Källkritik, teoretiska ramverk, metoder, arbetssätt och slutsatser bedöms i relation till arbetets mål.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 8–9",
+            "paraphrase_sv": "Källkritik, teoretiska ramverk, metoder, arbetssätt och slutsatser bedöms i relation till arbetets mål."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "partial",
+        "summary_sv": "Vetenskaplig användning av material och källor krävs, medan teoretiskt och konstnärligt arbete också är möjliga former.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 1",
+            "paraphrase_sv": "Vetenskaplig användning av material och källor krävs, medan teoretiskt och konstnärligt arbete också är möjliga former."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "explicit",
+        "summary_sv": "Produktionsdel, konstnärligt tänkande och dokumentation har egna kriterier när dessa är tillämpliga. Teoretiska och tillämpade arbeten kan lämna konstnärlig nivå obedömd.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 6 och 9",
+            "paraphrase_sv": "Produktionsdel, konstnärligt tänkande och dokumentation har egna kriterier när dessa är tillämpliga. Teoretiska och tillämpade arbeten kan lämna konstnärlig nivå obedömd."
+          }
+        ]
+      },
+      "didactics": {
+        "status": "not_stated",
+        "summary_sv": "Fakultetsanvisningen har inget generellt krav på att ämnet eller resultaten ska vara skoldidaktiska.",
+        "evidence": []
+      },
+      "ethics": {
+        "status": "explicit",
+        "summary_sv": "God vetenskaplig och konstnärlig praxis, upphovsrätt och originalitetskontroll behandlas uttryckligen.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 4",
+            "paraphrase_sv": "God vetenskaplig och konstnärlig praxis, upphovsrätt och originalitetskontroll behandlas uttryckligen."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Språklig framställning och arbetets presentation bedöms. Muntlig presentation och sammandrag hör till prestationen.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 4–5 och 10",
+            "paraphrase_sv": "Språklig framställning och arbetets presentation bedöms. Muntlig presentation och sammandrag hör till prestationen."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Processreflektion bedöms. Relevanta processaspekter som punktlighet och individuell insats kan också påverka helhetsbedömningen.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 8 och 10",
+            "paraphrase_sv": "Processreflektion bedöms. Relevanta processaspekter som punktlighet och individuell insats kan också påverka helhetsbedömningen."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "Bilaga 1 innehåller kriterier för vitsorden 0–5. Hela arbetet bedöms med de kriterier som är relevanta för dess form.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 8–11",
+            "paraphrase_sv": "Bilaga 1 innehåller kriterier för vitsorden 0–5. Hela arbetet bedöms med de kriterier som är relevanta för dess form."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "0972438729158c4d66a40b269727a466a58d49850118519690b9a40d39ddf311",
+    "university": "abo-akademi",
+    "institution_sv": "Åbo Akademi",
+    "title_sv": "Rutin för examensarbete och mognadsprov",
+    "source_filename": "Åbo Akademi Rutin för examensarbete och mognadsprov.pdf",
+    "format": "pdf",
+    "language": "sv",
+    "course_codes": [],
+    "document_type": "rutin",
+    "programme_sv": "Alla utbildningar, lägre och högre högskoleexamen",
+    "level_sv": "Både lägre och högre högskoleexamen",
+    "credits_sv": "Ingen gemensam poängomfattning anges",
+    "credits_value": null,
+    "credits_scope_sv": "Rutinen omfattar flera examensnivåer och anger ingen enhetlig omfattning.",
+    "version_sv": "Godkänd 13.5.2025, reviderad 26.8.2025",
+    "valid_from": null,
+    "scale_sv": "F, 1–5 för examensarbete. Mognadsprov godkänt/underkänt.",
+    "examination_sv": "Slutkontroll, språkrespons, plagiatgranskning och sakgranskning. För högre examen granskar två personer och minst en ska stå utanför handledningen.",
+    "scope_note_sv": "Detta är en övergripande rutin. Den hänvisar till en fastställd bedömningsmatris utan att återge dess kriterier. Den reviderade 2025-versionen fastställer inte villkoren för äldre arbeten.",
+    "summary_sv": "Rutinen beskriver hur examensarbete och mognadsprov planeras, handleds, granskas och arkiveras. Arbeten på högre nivå kan utformas som monografi, artikel eller tillämpad helhet med teori och praktisk del. Pararbete är möjligt med dokumenterad individuell insats. Handledningen regleras genom en skriftlig överenskommelse. Bedömningen av högre examensarbeten utgår från en fastställd matris och avser arbetet som lämnas in. Arbetsprocessen ska inte beaktas i denna bedömning. Dokumentet skiljer också offentlighet från tillgänglighet på webben. Själva vitsordsmatrisen ingår inte, vilket begränsar jämförelsen av konkreta kvalitetsnivåer.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "not_stated",
+        "summary_sv": "Rutinen anger inte generella innehållskriterier för ämnesval eller forskningsfrågor.",
+        "evidence": []
+      },
+      "theory_method": {
+        "status": "partial",
+        "summary_sv": "Handledaren ger vägledning om innehåll, källor och metoder. Tillämpat arbete ska ha en vetenskapligt grundad teoridel.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 2 och 6",
+            "paraphrase_sv": "Handledaren ger vägledning om innehåll, källor och metoder. Tillämpat arbete ska ha en vetenskapligt grundad teoridel."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "partial",
+        "summary_sv": "Datainsamling och personuppgifter behandlas som möjliga delar. Tillämpade och textbaserade format tillåts.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 5–6",
+            "paraphrase_sv": "Datainsamling och personuppgifter behandlas som möjliga delar. Tillämpade och textbaserade format tillåts."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "partial",
+        "summary_sv": "Ett tillämpat arbete får ha en praktisk projektdel eller slutprodukt. Ett allmänt krav på konstnärlig gestaltning anges inte.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 6",
+            "paraphrase_sv": "Ett tillämpat arbete får ha en praktisk projektdel eller slutprodukt. Ett allmänt krav på konstnärlig gestaltning anges inte."
+          }
+        ]
+      },
+      "didactics": {
+        "status": "explicit",
+        "summary_sv": "Didaktiskt inriktade ämneslärararbeten ska ha handledarkompetens både från huvudämnet och pedagogiken. Skolverksamhet nämns som möjlig tillämpning.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 4 och 6",
+            "paraphrase_sv": "Didaktiskt inriktade ämneslärararbeten ska ha handledarkompetens både från huvudämnet och pedagogiken. Skolverksamhet nämns som möjlig tillämpning."
+          }
+        ]
+      },
+      "ethics": {
+        "status": "explicit",
+        "summary_sv": "TENK:s praxis, samtycke, dataskydd och vid behov etisk förhandsprövning ska ingå i handledningen.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 3 och 5",
+            "paraphrase_sv": "TENK:s praxis, samtycke, dataskydd och vid behov etisk förhandsprövning ska ingå i handledningen."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Abstrakt, tillgängligt dokumentformat, språkrespons och vid behov ett separat mognadsprov regleras.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 8–9",
+            "paraphrase_sv": "Abstrakt, tillgängligt dokumentformat, språkrespons och vid behov ett separat mognadsprov regleras."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "En skriftlig handledningsöverenskommelse reglerar arbetet. Vid slutbedömningen av högre examensarbete beaktas själva arbetet, medan arbetsprocessen lämnas utanför.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 4 och 8",
+            "paraphrase_sv": "En skriftlig handledningsöverenskommelse reglerar arbetet. Vid slutbedömningen av högre examensarbete beaktas själva arbetet, medan arbetsprocessen lämnas utanför."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "Bedömningen har dokumenterade granskarroller, vitsordsförslag och skalan F, 1–5. Den hänvisade matrisen ingår inte i denna fil.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 8–9",
+            "paraphrase_sv": "Bedömningen har dokumenterade granskarroller, vitsordsförslag och skalan F, 1–5. Den hänvisade matrisen ingår inte i denna fil."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "acd428068251aded3e8b02f6694084315d4cbc2a980cba5ec66cb61649171b15",
+    "university": "abo-akademi",
+    "institution_sv": "Åbo Akademi",
+    "title_sv": "Magisteravhandling i slöjdvetenskap, del I–III",
+    "source_filename": "Åbo Akademi kursbeskrivning för magisteravhandling i slöjdvetenskap 2024-2027.pdf",
+    "format": "pdf",
+    "language": "sv",
+    "course_codes": [
+      "SV00CU91",
+      "SV00CU92",
+      "SV00CU93"
+    ],
+    "document_type": "kursbeskrivning",
+    "programme_sv": "Slöjdvetenskap, magisterstudier",
+    "level_sv": "Fördjupade studier på magisternivå",
+    "credits_sv": "30 sp i tre delar om 10 sp",
+    "credits_value": 30,
+    "credits_scope_sv": "Tre kursdelar som omfattar forskningsplan, framväxande manus och slutfört avhandlingsarbete.",
+    "version_sv": "Studiehandboken 2024–2027. Visade kursversioner 31.8.2026–30.5.2027",
+    "valid_from": "2026-08-31",
+    "scale_sv": "Godkänd/underkänd för del I–II. U–5 för del III.",
+    "examination_sv": "Inlämnad forskningsplan, manusutveckling, presentation och opposition. Slutdelen hänvisar till fakultetens gemensamma kriterier i Moodle.",
+    "scope_note_sv": "Sidorna 2–4 är bildbaserade skärmbilder som har lästs visuellt. Filnamnets 2024–2027 är studiehandboksperiod; de visade kursversionerna gäller 2026–2027. Den slutliga vitsordsmatrisen återges inte.",
+    "summary_sv": "Avhandlingen delas i tre delar om tio studiepoäng med en progression från forskningsplan till teori och genomförande samt färdig avhandling. Lärandemålen omfattar självständig planering, insamling och analys av kvalitativt eller kvantitativt material, vetenskaplig rapportering och opposition. Slöjdämnets utveckling är en återkommande utgångspunkt. De första delarna bedöms som godkända eller underkända, medan slutdelen har skalan U–5. Den fullständiga slutbedömningen hänvisas till fakultetens kriterier i Moodle. Skärmbilderna visar versioner för 2026–2027, vilket behöver följa läsningen av äldre års arbeten.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "explicit",
+        "summary_sv": "Den första delen kräver en formulerad och presenterad forskningsplan för en egen avhandling.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Den första delen kräver en formulerad och presenterad forskningsplan för en egen avhandling."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "explicit",
+        "summary_sv": "Teoretisk fördjupning och kvalitativa eller kvantitativa arbetssätt ingår i progressionen.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 2–3",
+            "paraphrase_sv": "Teoretisk fördjupning och kvalitativa eller kvantitativa arbetssätt ingår i progressionen."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "explicit",
+        "summary_sv": "Lärandemålen anger självständig insamling, bearbetning och tolkning av data. Del II nämner en empirisk studie eller motsvarande fortsatt arbete.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 3",
+            "paraphrase_sv": "Lärandemålen anger självständig insamling, bearbetning och tolkning av data. Del II nämner en empirisk studie eller motsvarande fortsatt arbete."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "not_stated",
+        "summary_sv": "Skärmbilderna anger inget särskilt krav på egen konstnärlig gestaltning.",
+        "evidence": []
+      },
+      "didactics": {
+        "status": "partial",
+        "summary_sv": "Slöjdpedagogik och slöjdvetenskap är ämnesramar. En skoldidaktisk undersökning är inget generellt formkrav i den visade texten.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 2–4",
+            "paraphrase_sv": "Slöjdpedagogik och slöjdvetenskap är ämnesramar. En skoldidaktisk undersökning är inget generellt formkrav i den visade texten."
+          }
+        ]
+      },
+      "ethics": {
+        "status": "partial",
+        "summary_sv": "Kritiskt och etiskt tänkande nämns som allmänfärdighet. Specifika forskningsetiska procedurer anges inte här.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 2",
+            "paraphrase_sv": "Kritiskt och etiskt tänkande nämns som allmänfärdighet. Specifika forskningsetiska procedurer anges inte här."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Vetenskaplig framställning, presentation, diskussion och opposition återkommer i alla delar.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 2–4",
+            "paraphrase_sv": "Vetenskaplig framställning, presentation, diskussion och opposition återkommer i alla delar."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Bedömningsgrunderna följer forskningsplan, huvudsakligen färdig teoridel och till sist färdig avhandling.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 2–4",
+            "paraphrase_sv": "Bedömningsgrunderna följer forskningsplan, huvudsakligen färdig teoridel och till sist färdig avhandling."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "Tre delar har olika prestationskrav och skalor. Slutdelens detaljerade kriterier finns enligt texten i Moodle.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 4",
+            "paraphrase_sv": "Tre delar har olika prestationskrav och skalor. Slutdelens detaljerade kriterier finns enligt texten i Moodle."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cbbc42a8ce8d152d6976da97fef6e4da1830212fe1dc25c95c7693d15cce0dd6",
+    "university": "helsingfors",
+    "institution_sv": "Helsingfors universitet",
+    "title_sv": "EDUM007 Maisterintutkielma",
+    "source_filename": "Helsingfors universitet Opintojakso EDUM007 Maisterintutkielma 2026–2030 _ Kurssit _ Opiskelu-palvelu _ Helsingin yliopisto.pdf",
+    "format": "pdf",
+    "language": "fi",
+    "course_codes": [
+      "EDUM007"
+    ],
+    "document_type": "kursbeskrivning",
+    "programme_sv": "Magisterprogrammet i pedagogik, inklusive slöjdvetenskap",
+    "level_sv": "Magisternivå, EQF 7",
+    "credits_sv": "30 sp",
+    "credits_value": 30,
+    "credits_scope_sv": "Magisteravhandlingskurs. Seminarium och blogg eller video hör till den beskrivna processen.",
+    "version_sv": "Läroplan 2026–2030 med visade genomföranden 2026–2027",
+    "valid_from": null,
+    "scale_sv": "0–5",
+    "examination_sv": "Individuell avhandling eller pararbete, seminarieuppgifter och publicering av ett avhandlingsblogginlägg eller en video.",
+    "scope_note_sv": "Denna allmänna kursbeskrivning omfattar flera studieinriktningar. Den gäller läroplanen 2026–2030 och ersätter inte tidigare versioner. Detaljerade kriterier från 2019 och kompletterande matris från 2021 anges men återges inte.",
+    "summary_sv": "Kursen omfattar planering, genomförande och rapportering av ett vetenskapligt arbete inom den studerandes inriktning. Avhandlingen kan vara empirisk forskning eller en litteraturöversikt och får använda nyinsamlat eller befintligt material. Individuellt arbete och pararbete tillåts. Både en längre rapport och en kompakt rapport är möjliga, och samma bedömningskriterier gäller för dem. Seminariedeltagande, kollegial respons och en offentlig bloggtext eller video ingår i prestationen. Etisk praxis och metodmotivering är uttryckliga mål. Den levererade beskrivningen hänvisar till tidigare fastställda kriterier utan att återge den fullständiga bedömningsmatrisen.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "explicit",
+        "summary_sv": "Den studerande ska kunna definiera forskningsobjektet, avgränsa uppgiften och planera forskningen.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 4",
+            "paraphrase_sv": "Den studerande ska kunna definiera forskningsobjektet, avgränsa uppgiften och planera forskningen."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "explicit",
+        "summary_sv": "Kritisk granskning av forskning, teoretisk ram och motivering av metodval är uttryckliga mål.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 4–5",
+            "paraphrase_sv": "Kritisk granskning av forskning, teoretisk ram och motivering av metodval är uttryckliga mål."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "explicit",
+        "summary_sv": "Empirisk studie och litteraturöversikt är alternativa former. Material får samlas in själv eller användas färdigt.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 6–7",
+            "paraphrase_sv": "Empirisk studie och litteraturöversikt är alternativa former. Material får samlas in själv eller användas färdigt."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "not_stated",
+        "summary_sv": "Beskrivningen specificerar ingen konstnärlig produktionsdel som form eller kriterium.",
+        "evidence": []
+      },
+      "didactics": {
+        "status": "partial",
+        "summary_sv": "Kursen omfattar pedagogiska och slöjdvetenskapliga inriktningar men kräver inte att alla studier genomförs i skolan.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 5 och 9",
+            "paraphrase_sv": "Kursen omfattar pedagogiska och slöjdvetenskapliga inriktningar men kräver inte att alla studier genomförs i skolan."
+          }
+        ]
+      },
+      "ethics": {
+        "status": "explicit",
+        "summary_sv": "God vetenskaplig praxis och etiska principer är mål. TENK:s anvisningar från 2023 och 2019 anges som material.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 4 och 6",
+            "paraphrase_sv": "God vetenskaplig praxis och etiska principer är mål. TENK:s anvisningar från 2023 och 2019 anges som material."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Vetenskaplig argumentation, flerspråkiga sammandrag och publicerad bloggtext eller video krävs.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sidor 4 och 6–7",
+            "paraphrase_sv": "Vetenskaplig argumentation, flerspråkiga sammandrag och publicerad bloggtext eller video krävs."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Seminarium med uppgifter, handledarrespons och kollegial respons beskrivs som stöd för lärandet.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 8",
+            "paraphrase_sv": "Seminarium med uppgifter, handledarrespons och kollegial respons beskrivs som stöd för lärandet."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "Avhandlingens skala är 0–5. Lång och kompakt rapport bedöms enligt samma kriterier, vars fullständiga innehåll inte ingår i filen.",
+        "evidence": [
+          {
+            "locator_sv": "PDF-sida 7",
+            "paraphrase_sv": "Avhandlingens skala är 0–5. Lång och kompakt rapport bedöms enligt samma kriterier, vars fullständiga innehåll inte ingår i filen."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "61d716c6884339c0bf394d6d1ce6613dbe781dfed15e0c67530c74f5fd946f51",
+    "university": "umea",
+    "institution_sv": "Umeå universitet",
+    "title_sv": "Examensarbete med ämnesdidaktisk inriktning för ämneslärarexamen, grundnivå",
+    "source_filename": "Kursplan KPU Umu_grundnivå_15hp(äldre).docx",
+    "format": "docx",
+    "language": "sv",
+    "course_codes": [
+      "6KP016"
+    ],
+    "document_type": "kursplan",
+    "programme_sv": "Ämneslärarutbildning / ämnesdidaktiskt examensarbete",
+    "level_sv": "Grundnivå",
+    "credits_sv": "15 hp",
+    "credits_value": 15,
+    "credits_scope_sv": "Examensarbetskurs med uppsats och examinerade muntliga och skriftliga moment.",
+    "version_sv": "Äldre levererad KPU-plan, beslutad 28.4.2021, gäller 2021-07-26 och tills vidare",
+    "valid_from": "2021-07-26",
+    "scale_sv": "U, G, VG. U/G för vissa seminarie- och planeringsmoment.",
+    "examination_sv": "Vetenskaplig uppsats, muntlig opposition och skriftligt oppositionsprotokoll. Samtliga delar ska vara godkända; för VG krävs även VG på uppsatsen.",
+    "scope_note_sv": "Levererad Wordkopia av kursplan. Giltighetsdatum och kurskod avser denna text. En individuell uppsats måste matchas till rätt kod och version; examensnivå kan inte tilldelas enbart från lärosätet.",
+    "summary_sv": "De förväntade studieresultaten omfattar tydligt syfte, relevans för läraryrket, forskning, dataanalys och vetenskaplig rapportering. Individuellt arbete och pararbete tillåts. Handledningsseminarier leder fram till försvar av den egna uppsatsen samt muntlig och skriftlig opposition. Uppsatsen bedöms på tregradig skala, medan oppositionen är godkänd eller underkänd. Planen anger grundnivå trots att arbetet kan ingå i en lärarutbildning som leder vidare till en högre yrkesexamen. Den levererade kopian beskriver kursen från 2021 och behöver matchas till det enskilda arbetets kurskod och studietid före jämförelse.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "explicit",
+        "summary_sv": "Syfte och undersökningsbara frågor ska formuleras med relevans för undervisning, lärande och läraryrket.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Syfte och undersökningsbara frågor ska formuleras med relevans för undervisning, lärande och läraryrket."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "explicit",
+        "summary_sv": "Tidigare forskning och val av vetenskapliga metoder ska granskas och motiveras i relation till syfte och frågeställningar.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Tidigare forskning och val av vetenskapliga metoder ska granskas och motiveras i relation till syfte och frågeställningar."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "explicit",
+        "summary_sv": "Insamling och analys av data ingår i den vetenskapliga studien.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Innehåll och Förväntade studieresultat",
+            "paraphrase_sv": "Insamling och analys av data ingår i den vetenskapliga studien."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "not_stated",
+        "summary_sv": "Planen anger ingen obligatorisk konstnärlig produktionsdel eller egen gestaltning. Ämnesnamnet är inte i sig ett sådant krav.",
+        "evidence": []
+      },
+      "didactics": {
+        "status": "explicit",
+        "summary_sv": "Undersökningen ska knytas till undervisning, lärande och pedagogisk yrkesverksamhet.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Innehåll och Förväntade studieresultat",
+            "paraphrase_sv": "Undersökningen ska knytas till undervisning, lärande och pedagogisk yrkesverksamhet."
+          }
+        ]
+      },
+      "ethics": {
+        "status": "explicit",
+        "summary_sv": "Metod- och materialval ska förhålla sig till vetenskapliga och etiska perspektiv.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Metod- och materialval ska förhålla sig till vetenskapliga och etiska perspektiv."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Vetenskaplig skriftlig framställning, muntligt försvar samt granskning av medstudenters arbeten krävs.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat och Examination",
+            "paraphrase_sv": "Vetenskaplig skriftlig framställning, muntligt försvar samt granskning av medstudenters arbeten krävs."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Handledning och seminarier följer det självständiga arbetet. Studenten ska diskutera arbetets fortskridande med handledaren.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Undervisningens upplägg",
+            "paraphrase_sv": "Handledning och seminarier följer det självständiga arbetet. Studenten ska diskutera arbetets fortskridande med handledaren."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "Vetenskaplig uppsats, muntlig opposition och skriftligt oppositionsprotokoll. Samtliga delar ska vara godkända; för VG krävs även VG på uppsatsen.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Examination",
+            "paraphrase_sv": "Vetenskaplig uppsats, muntlig opposition och skriftligt oppositionsprotokoll. Samtliga delar ska vara godkända; för VG krävs även VG på uppsatsen."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "88cd573f58d5e0fdb777717d5e39e48e064e4e5a0b113672b2ca7135e1214178",
+    "university": "umea",
+    "institution_sv": "Umeå universitet",
+    "title_sv": "Examensarbete med ämnesdidaktisk inriktning för ämneslärarexamen, avancerad nivå",
+    "source_filename": "Kursplan KPU Umu_avanc nivå_15hp(äldre).docx",
+    "format": "docx",
+    "language": "sv",
+    "course_codes": [
+      "6KP015"
+    ],
+    "document_type": "kursplan",
+    "programme_sv": "Ämneslärarutbildning / ämnesdidaktiskt examensarbete",
+    "level_sv": "Avancerad nivå",
+    "credits_sv": "15 hp",
+    "credits_value": 15,
+    "credits_scope_sv": "Examensarbetskurs med uppsats och examinerade muntliga och skriftliga moment.",
+    "version_sv": "Äldre levererad KPU-plan, beslutad 28.4.2021, gäller 2021-07-26 och tills vidare",
+    "valid_from": "2021-07-26",
+    "scale_sv": "U, G, VG. U/G för vissa seminarie- och planeringsmoment.",
+    "examination_sv": "Vetenskaplig uppsats, muntlig opposition och skriftligt oppositionsprotokoll. Samtliga delar ska vara godkända; för VG krävs även VG på uppsatsen.",
+    "scope_note_sv": "Levererad Wordkopia av kursplan. Giltighetsdatum och kurskod avser denna text. En individuell uppsats måste matchas till rätt kod och version; examensnivå kan inte tilldelas enbart från lärosätet.",
+    "summary_sv": "Planen för ett femtonpoängsarbete på avancerad nivå kombinerar en vetenskaplig uppsats med handledning, försvar och opposition. Lärandemålen kräver metodmotivering, kritisk litteraturläsning, tolkning av data samt slutsatser i relation till forskning och lärarverksamhet. Trovärdighet, generaliserbarhet och vetenskapliga, samhälleliga och etiska perspektiv ingår. Kursen kan genomföras enskilt eller i par. För ett väl godkänt kursresultat ska uppsatsen vara väl godkänd och övriga delar godkända. Den äldre levererade kursversionen är en källa till villkoren för denna kurskod och ska hållas isär från nyare planer med andra koder.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "explicit",
+        "summary_sv": "Syfte och undersökningsbara frågor ska formuleras med relevans för undervisning, lärande och läraryrket.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Syfte och undersökningsbara frågor ska formuleras med relevans för undervisning, lärande och läraryrket."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "explicit",
+        "summary_sv": "Tidigare forskning och val av vetenskapliga metoder ska granskas och motiveras i relation till syfte och frågeställningar.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Tidigare forskning och val av vetenskapliga metoder ska granskas och motiveras i relation till syfte och frågeställningar."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "explicit",
+        "summary_sv": "Insamling och analys av data ingår i den vetenskapliga studien.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Innehåll och Förväntade studieresultat",
+            "paraphrase_sv": "Insamling och analys av data ingår i den vetenskapliga studien."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "not_stated",
+        "summary_sv": "Planen anger ingen obligatorisk konstnärlig produktionsdel eller egen gestaltning. Ämnesnamnet är inte i sig ett sådant krav.",
+        "evidence": []
+      },
+      "didactics": {
+        "status": "explicit",
+        "summary_sv": "Undersökningen ska knytas till undervisning, lärande och pedagogisk yrkesverksamhet.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Innehåll och Förväntade studieresultat",
+            "paraphrase_sv": "Undersökningen ska knytas till undervisning, lärande och pedagogisk yrkesverksamhet."
+          }
+        ]
+      },
+      "ethics": {
+        "status": "explicit",
+        "summary_sv": "Metod- och materialval ska förhålla sig till vetenskapliga och etiska perspektiv.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Metod- och materialval ska förhålla sig till vetenskapliga och etiska perspektiv."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Vetenskaplig skriftlig framställning, muntligt försvar samt granskning av medstudenters arbeten krävs.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat och Examination",
+            "paraphrase_sv": "Vetenskaplig skriftlig framställning, muntligt försvar samt granskning av medstudenters arbeten krävs."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Handledning och seminarier följer det självständiga arbetet. Studenten ska diskutera arbetets fortskridande med handledaren.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Undervisningens upplägg",
+            "paraphrase_sv": "Handledning och seminarier följer det självständiga arbetet. Studenten ska diskutera arbetets fortskridande med handledaren."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "Vetenskaplig uppsats, muntlig opposition och skriftligt oppositionsprotokoll. Samtliga delar ska vara godkända; för VG krävs även VG på uppsatsen.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Examination",
+            "paraphrase_sv": "Vetenskaplig uppsats, muntlig opposition och skriftligt oppositionsprotokoll. Samtliga delar ska vara godkända; för VG krävs även VG på uppsatsen."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "d7c37f5a4ed69abb071cd48531fb2b8fba6f5a9916104a6af5fbdffb63600e92",
+    "university": "umea",
+    "institution_sv": "Umeå universitet",
+    "title_sv": "Ämnesdidaktiskt examensarbete i estetiska ämnen, grundnivå",
+    "source_filename": "Kursplan KPU Umu_grundnivå_15 hp.docx",
+    "format": "docx",
+    "language": "sv",
+    "course_codes": [
+      "6KP00D"
+    ],
+    "document_type": "kursplan",
+    "programme_sv": "Ämneslärarutbildning / ämnesdidaktiskt examensarbete",
+    "level_sv": "Grundnivå",
+    "credits_sv": "15 hp",
+    "credits_value": 15,
+    "credits_scope_sv": "Examensarbetskurs med uppsats och examinerade muntliga och skriftliga moment.",
+    "version_sv": "Levererad KPU-plan, beslutad 16.3.2026, gäller 2026-08-31 och tills vidare",
+    "valid_from": "2026-08-31",
+    "scale_sv": "U, G, VG. U/G för vissa seminarie- och planeringsmoment.",
+    "examination_sv": "Vetenskaplig uppsats, muntlig opposition och skriftligt oppositionsprotokoll. Samtliga delar ska vara godkända; för VG krävs även VG på uppsatsen.",
+    "scope_note_sv": "Levererad Wordkopia av kursplan. Giltighetsdatum och kurskod avser denna text. En individuell uppsats måste matchas till rätt kod och version; examensnivå kan inte tilldelas enbart från lärosätet.",
+    "summary_sv": "Kursen behandlar undervisning och lärande i ett skolämne genom planering, datainsamling, analys och en vetenskaplig uppsats. Lärandemålen lyfter ett tydligt syfte, tidigare forskning, metodmotivering och etiska riktlinjer. Studenten ska också kunna diskutera studiens relevans för läraryrket och granska medstudenters arbeten. Handledning och seminarier stöder processen. Slutbedömningen omfattar uppsats, muntlig opposition och skriftligt oppositionsprotokoll. Planen gäller från höstterminen 2026 och anger grundnivå. Den ger därför sammanhang för rätt kurskod och tidsperiod, samtidigt som äldre studentarbeten behöver kopplas till sina egna kursversioner.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "explicit",
+        "summary_sv": "Syfte och undersökningsbara frågor ska formuleras med relevans för undervisning, lärande och läraryrket.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Syfte och undersökningsbara frågor ska formuleras med relevans för undervisning, lärande och läraryrket."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "explicit",
+        "summary_sv": "Tidigare forskning och val av vetenskapliga metoder ska granskas och motiveras i relation till syfte och frågeställningar.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Tidigare forskning och val av vetenskapliga metoder ska granskas och motiveras i relation till syfte och frågeställningar."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "explicit",
+        "summary_sv": "Insamling och analys av data ingår i den vetenskapliga studien.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Innehåll och Förväntade studieresultat",
+            "paraphrase_sv": "Insamling och analys av data ingår i den vetenskapliga studien."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "not_stated",
+        "summary_sv": "Planen anger ingen obligatorisk konstnärlig produktionsdel eller egen gestaltning. Ämnesnamnet är inte i sig ett sådant krav.",
+        "evidence": []
+      },
+      "didactics": {
+        "status": "explicit",
+        "summary_sv": "Undersökningen ska knytas till undervisning, lärande och pedagogisk yrkesverksamhet.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Innehåll och Förväntade studieresultat",
+            "paraphrase_sv": "Undersökningen ska knytas till undervisning, lärande och pedagogisk yrkesverksamhet."
+          }
+        ]
+      },
+      "ethics": {
+        "status": "explicit",
+        "summary_sv": "Metod- och materialval ska förhålla sig till vetenskapliga och etiska perspektiv.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Metod- och materialval ska förhålla sig till vetenskapliga och etiska perspektiv."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Vetenskaplig skriftlig framställning, muntligt försvar samt granskning av medstudenters arbeten krävs.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat och Examination",
+            "paraphrase_sv": "Vetenskaplig skriftlig framställning, muntligt försvar samt granskning av medstudenters arbeten krävs."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Handledning och seminarier följer det självständiga arbetet. Studenten ska diskutera arbetets fortskridande med handledaren.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Undervisningens upplägg",
+            "paraphrase_sv": "Handledning och seminarier följer det självständiga arbetet. Studenten ska diskutera arbetets fortskridande med handledaren."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "Vetenskaplig uppsats, muntlig opposition och skriftligt oppositionsprotokoll. Samtliga delar ska vara godkända; för VG krävs även VG på uppsatsen.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Examination",
+            "paraphrase_sv": "Vetenskaplig uppsats, muntlig opposition och skriftligt oppositionsprotokoll. Samtliga delar ska vara godkända; för VG krävs även VG på uppsatsen."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "a8a88538b224e1b3a0958b1d884f25dd124fd6640f873c0d4163e81f9b2be0e6",
+    "university": "umea",
+    "institution_sv": "Umeå universitet",
+    "title_sv": "Ämnesdidaktiskt examensarbete i estetiska ämnen, avancerad nivå",
+    "source_filename": "Kursplan KPU Umu_avanc nivå_15hp.docx",
+    "format": "docx",
+    "language": "sv",
+    "course_codes": [
+      "6KP00E"
+    ],
+    "document_type": "kursplan",
+    "programme_sv": "Ämneslärarutbildning / ämnesdidaktiskt examensarbete",
+    "level_sv": "Avancerad nivå",
+    "credits_sv": "15 hp",
+    "credits_value": 15,
+    "credits_scope_sv": "Examensarbetskurs med uppsats och examinerade muntliga och skriftliga moment.",
+    "version_sv": "Levererad KPU-plan, beslutad 16.3.2026, gäller 2026-08-31 och tills vidare",
+    "valid_from": "2026-08-31",
+    "scale_sv": "U, G, VG. U/G för vissa seminarie- och planeringsmoment.",
+    "examination_sv": "Vetenskaplig uppsats, muntlig opposition och skriftligt oppositionsprotokoll. Samtliga delar ska vara godkända; för VG krävs även VG på uppsatsen.",
+    "scope_note_sv": "Levererad Wordkopia av kursplan. Giltighetsdatum och kurskod avser denna text. En individuell uppsats måste matchas till rätt kod och version; examensnivå kan inte tilldelas enbart från lärosätet. Den engelska titeln säger first cycle trots att svensk nivåuppgift och svensk titel anger avancerad nivå. Den uttryckliga svenska nivåuppgiften används här.",
+    "summary_sv": "Planen beskriver ett självständigt vetenskapligt arbete om undervisning och lärande med stöd av teori, tidigare forskning och metodkunskap. Studenten ska kunna motivera och värdera metod- och materialval, analysera data samt diskutera trovärdighet, generaliserbarhet och relevans för läraryrket. Seminarier och handledning följer arbetet fram till uppsats, försvar och opposition. Den svenska nivåuppgiften anger avancerad nivå från höstterminen 2026. Den engelska titeln använder samtidigt beteckningen first cycle. Denna interna avvikelse behöver visas, så att en översättning inte ensam styr nivåindelningen eller jämförelsen mellan utbildningsvägar.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "explicit",
+        "summary_sv": "Syfte och undersökningsbara frågor ska formuleras med relevans för undervisning, lärande och läraryrket.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Syfte och undersökningsbara frågor ska formuleras med relevans för undervisning, lärande och läraryrket."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "explicit",
+        "summary_sv": "Tidigare forskning och val av vetenskapliga metoder ska granskas och motiveras i relation till syfte och frågeställningar.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Tidigare forskning och val av vetenskapliga metoder ska granskas och motiveras i relation till syfte och frågeställningar."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "explicit",
+        "summary_sv": "Insamling och analys av data ingår i den vetenskapliga studien.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Innehåll och Förväntade studieresultat",
+            "paraphrase_sv": "Insamling och analys av data ingår i den vetenskapliga studien."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "not_stated",
+        "summary_sv": "Planen anger ingen obligatorisk konstnärlig produktionsdel eller egen gestaltning. Ämnesnamnet är inte i sig ett sådant krav.",
+        "evidence": []
+      },
+      "didactics": {
+        "status": "explicit",
+        "summary_sv": "Undersökningen ska knytas till undervisning, lärande och pedagogisk yrkesverksamhet.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Innehåll och Förväntade studieresultat",
+            "paraphrase_sv": "Undersökningen ska knytas till undervisning, lärande och pedagogisk yrkesverksamhet."
+          }
+        ]
+      },
+      "ethics": {
+        "status": "explicit",
+        "summary_sv": "Metod- och materialval ska förhålla sig till vetenskapliga och etiska perspektiv.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Metod- och materialval ska förhålla sig till vetenskapliga och etiska perspektiv."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Vetenskaplig skriftlig framställning, muntligt försvar samt granskning av medstudenters arbeten krävs.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat och Examination",
+            "paraphrase_sv": "Vetenskaplig skriftlig framställning, muntligt försvar samt granskning av medstudenters arbeten krävs."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Handledning och seminarier följer det självständiga arbetet. Studenten ska diskutera arbetets fortskridande med handledaren.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Undervisningens upplägg",
+            "paraphrase_sv": "Handledning och seminarier följer det självständiga arbetet. Studenten ska diskutera arbetets fortskridande med handledaren."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "Vetenskaplig uppsats, muntlig opposition och skriftligt oppositionsprotokoll. Samtliga delar ska vara godkända; för VG krävs även VG på uppsatsen.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Examination",
+            "paraphrase_sv": "Vetenskaplig uppsats, muntlig opposition och skriftligt oppositionsprotokoll. Samtliga delar ska vara godkända; för VG krävs även VG på uppsatsen."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "c310e66dfe2260429869a0bcf6f2a1d99f969c4732f5ed39fe2c276cec6eae69",
+    "university": "umea",
+    "institution_sv": "Umeå universitet",
+    "title_sv": "Examensarbete med ämnesdidaktisk inriktning",
+    "source_filename": "Kursplan VAL-ULV Umu_grundnivå 15hp.docx",
+    "format": "docx",
+    "language": "sv",
+    "course_codes": [
+      "6PE299"
+    ],
+    "document_type": "kursplan",
+    "programme_sv": "Ämneslärarutbildning / ämnesdidaktiskt examensarbete",
+    "level_sv": "Grundnivå",
+    "credits_sv": "15 hp",
+    "credits_value": 15,
+    "credits_scope_sv": "Examensarbetskurs med uppsats och examinerade muntliga och skriftliga moment.",
+    "version_sv": "Levererad VAL/ULV-plan, beslutad 14.4.2021, gäller 2021-08-23 och tills vidare",
+    "valid_from": "2021-08-23",
+    "scale_sv": "U, G, VG. U/G för vissa seminarie- och planeringsmoment.",
+    "examination_sv": "Två obligatoriska muntliga seminarier, skriftligt oppositionsprotokoll och uppsats. VG på uppsatsen krävs för VG på kursen.",
+    "scope_note_sv": "Levererad Wordkopia av kursplan. Giltighetsdatum och kurskod avser denna text. En individuell uppsats måste matchas till rätt kod och version; examensnivå kan inte tilldelas enbart från lärosätet.",
+    "summary_sv": "Kursen riktas mot ett ämnesdidaktiskt problem och kräver en empirisk studie med vetenskaplig uppsats. Tidigare forskning, syfte, metodval, material, slutsatser och yrkesrelevans ska hänga samman. Forskningsetiska riktlinjer och kritisk värdering av det egna arbetets trovärdighet är uttryckliga delar. Individuellt arbete och pararbete tillåts. Studenten driver processen med handledning, fältarbete och litteraturstudier. Två seminarier, ett oppositionsprotokoll och den färdiga uppsatsen examineras. Grundnivå och kurskod behöver följa jämförelsen. Behörighetsreglerna nämner VAL och ULV, men den faktiska studieplanen avgör när en enskild student läser kursen.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "explicit",
+        "summary_sv": "Syfte och undersökningsbara frågor ska formuleras med relevans för undervisning, lärande och läraryrket.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Syfte och undersökningsbara frågor ska formuleras med relevans för undervisning, lärande och läraryrket."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "explicit",
+        "summary_sv": "Tidigare forskning och val av vetenskapliga metoder ska granskas och motiveras i relation till syfte och frågeställningar.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Tidigare forskning och val av vetenskapliga metoder ska granskas och motiveras i relation till syfte och frågeställningar."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "explicit",
+        "summary_sv": "Insamling och analys av data ingår i den vetenskapliga studien.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Innehåll och Förväntade studieresultat",
+            "paraphrase_sv": "Insamling och analys av data ingår i den vetenskapliga studien."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "not_stated",
+        "summary_sv": "Planen anger ingen obligatorisk konstnärlig produktionsdel eller egen gestaltning. Ämnesnamnet är inte i sig ett sådant krav.",
+        "evidence": []
+      },
+      "didactics": {
+        "status": "explicit",
+        "summary_sv": "Undersökningen ska knytas till undervisning, lärande och pedagogisk yrkesverksamhet.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Innehåll och Förväntade studieresultat",
+            "paraphrase_sv": "Undersökningen ska knytas till undervisning, lärande och pedagogisk yrkesverksamhet."
+          }
+        ]
+      },
+      "ethics": {
+        "status": "explicit",
+        "summary_sv": "Metod- och materialval ska förhålla sig till vetenskapliga och etiska perspektiv.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Metod- och materialval ska förhålla sig till vetenskapliga och etiska perspektiv."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Vetenskaplig skriftlig framställning, muntligt försvar samt granskning av medstudenters arbeten krävs.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat och Examination",
+            "paraphrase_sv": "Vetenskaplig skriftlig framställning, muntligt försvar samt granskning av medstudenters arbeten krävs."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Handledning och seminarier följer det självständiga arbetet. Studenten ska diskutera arbetets fortskridande med handledaren.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Undervisningens upplägg",
+            "paraphrase_sv": "Handledning och seminarier följer det självständiga arbetet. Studenten ska diskutera arbetets fortskridande med handledaren."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "Två obligatoriska muntliga seminarier, skriftligt oppositionsprotokoll och uppsats. VG på uppsatsen krävs för VG på kursen.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Examination",
+            "paraphrase_sv": "Två obligatoriska muntliga seminarier, skriftligt oppositionsprotokoll och uppsats. VG på uppsatsen krävs för VG på kursen."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "e19bcac551d4c37e6e365e073497559b6e06660ba1e2842ee7227571dbdd9b81",
+    "university": "umea",
+    "institution_sv": "Umeå universitet",
+    "title_sv": "Examensarbete för ämneslärarexamen, Bild",
+    "source_filename": "Kursplan ämneslärpr Umu avanc nivå_30hp.docx",
+    "format": "docx",
+    "language": "sv",
+    "course_codes": [
+      "6ES125"
+    ],
+    "document_type": "kursplan",
+    "programme_sv": "Ämneslärarutbildning / bild",
+    "level_sv": "Avancerad nivå",
+    "credits_sv": "30 hp",
+    "credits_value": 30,
+    "credits_scope_sv": "Kurshelhet: forskningsplanering 7,5 hp och insamling, analys samt forskningsrapportering 22,5 hp.",
+    "version_sv": "Levererad plan, beslutad 28.6.2022, gäller 2022-11-07 och tills vidare",
+    "valid_from": "2022-11-07",
+    "scale_sv": "U, G, VG. U/G för vissa seminarie- och planeringsmoment.",
+    "examination_sv": "Forskningsplan, uppsatsutkast, slutuppsats samt muntlig och skriftlig opposition. VG på helheten kräver VG på delkurs 2.",
+    "scope_note_sv": "Levererad Wordkopia av kursplan. Giltighetsdatum och kurskod avser denna text. En individuell uppsats måste matchas till rätt kod och version; examensnivå kan inte tilldelas enbart från lärosätet.",
+    "summary_sv": "Bildarbetet omfattar en planeringsdel om sju och en halv poäng och en del för insamling, analys och rapportering om tjugotvå och en halv poäng. En forskningsplan följs av en vetenskaplig undersökning med ämnesdidaktisk relevans. Val av teori, metod och källor ska motiveras, och resultat ska sättas i relation till forskning och yrkesverksamhet. Generaliserbarhet, begränsningar och etiska perspektiv ingår. Examinationen omfattar plan, utkast, uppsats, försvar och opposition. De trettio poängen avser hela kursens olika delar. Kopian anger en version från 2022 och särskild kurskod som behöver följa användningen.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "explicit",
+        "summary_sv": "Syfte och undersökningsbara frågor ska formuleras med relevans för undervisning, lärande och läraryrket.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Syfte och undersökningsbara frågor ska formuleras med relevans för undervisning, lärande och läraryrket."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "explicit",
+        "summary_sv": "Tidigare forskning och val av vetenskapliga metoder ska granskas och motiveras i relation till syfte och frågeställningar.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Tidigare forskning och val av vetenskapliga metoder ska granskas och motiveras i relation till syfte och frågeställningar."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "explicit",
+        "summary_sv": "Insamling och analys av data ingår i den vetenskapliga studien.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Innehåll och Förväntade studieresultat",
+            "paraphrase_sv": "Insamling och analys av data ingår i den vetenskapliga studien."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "not_stated",
+        "summary_sv": "Planen anger ingen obligatorisk konstnärlig produktionsdel eller egen gestaltning. Ämnesnamnet är inte i sig ett sådant krav.",
+        "evidence": []
+      },
+      "didactics": {
+        "status": "explicit",
+        "summary_sv": "Undersökningen ska knytas till undervisning, lärande och pedagogisk yrkesverksamhet.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Innehåll och Förväntade studieresultat",
+            "paraphrase_sv": "Undersökningen ska knytas till undervisning, lärande och pedagogisk yrkesverksamhet."
+          }
+        ]
+      },
+      "ethics": {
+        "status": "explicit",
+        "summary_sv": "Metod- och materialval ska förhålla sig till vetenskapliga och etiska perspektiv.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Metod- och materialval ska förhålla sig till vetenskapliga och etiska perspektiv."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Vetenskaplig skriftlig framställning, muntligt försvar samt granskning av medstudenters arbeten krävs.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat och Examination",
+            "paraphrase_sv": "Vetenskaplig skriftlig framställning, muntligt försvar samt granskning av medstudenters arbeten krävs."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Handledning och seminarier följer det självständiga arbetet. Studenten ska diskutera arbetets fortskridande med handledaren.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Undervisningens upplägg",
+            "paraphrase_sv": "Handledning och seminarier följer det självständiga arbetet. Studenten ska diskutera arbetets fortskridande med handledaren."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "Forskningsplan, uppsatsutkast, slutuppsats samt muntlig och skriftlig opposition. VG på helheten kräver VG på delkurs 2.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Examination",
+            "paraphrase_sv": "Forskningsplan, uppsatsutkast, slutuppsats samt muntlig och skriftlig opposition. VG på helheten kräver VG på delkurs 2."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "d7bf5a341e1eaab31969cf3b7004429b5c4651d8e130a712957c360432ae0e64",
+    "university": "umea",
+    "institution_sv": "Umeå universitet",
+    "title_sv": "Ämneslärare, examensarbete i bild",
+    "source_filename": "Kursplan ämneslärpr Umu avanc nivå_30 hp.docx",
+    "format": "docx",
+    "language": "sv",
+    "course_codes": [
+      "6ES148"
+    ],
+    "document_type": "kursplan",
+    "programme_sv": "Ämneslärarutbildning / bild",
+    "level_sv": "Avancerad nivå",
+    "credits_sv": "30 hp",
+    "credits_value": 30,
+    "credits_scope_sv": "Kurshelhet: etik 3 hp, forskningsöversikt/idé 12 hp, plan 1,5 hp och empirisk studie/rapportering 13,5 hp. Slutrapporten examineras som 13 hp.",
+    "version_sv": "Levererad plan, beslutad 24.4.2025, gäller 2025-07-28 och tills vidare",
+    "valid_from": "2025-07-28",
+    "scale_sv": "U, G, VG. U/G för vissa seminarie- och planeringsmoment.",
+    "examination_sv": "Seminarier, forskningsöversikt, forskningsplan, opposition/försvar och empirisk forskningsrapport. VG på slutrapporten krävs för VG på kursen.",
+    "scope_note_sv": "Levererad Wordkopia av kursplan. Giltighetsdatum och kurskod avser denna text. En individuell uppsats måste matchas till rätt kod och version; examensnivå kan inte tilldelas enbart från lärosätet. De 30 hp får inte likställas med enbart den färdiga rapportens omfattning.",
+    "summary_sv": "Kursen delar examensarbetet i fyra delar med skilda prestationer. Etik och yrkesrelevans följs av en forskningsöversikt och idé, en konkret forskningsplan samt en genomförd empirisk studie. Två längre texter får vardera omfatta högst tiotusen ord. Lärandemålen kräver metodmotivering, teoretisk förankring, dataanalys och diskussion av didaktiska implikationer. Opposition och försvar ingår. De trettio poängen är en kurshelhet, medan slutversionen av forskningsrapporten examineras som tretton poäng. Planens struktur visar att samma totala poängtal kan rymma andra delprestationer än ett sammanhållet avhandlingsdokument och därför behöver beskrivas noggrant.",
+    "official_url": null,
+    "dimensions": {
+      "question": {
+        "status": "explicit",
+        "summary_sv": "Syfte och undersökningsbara frågor ska formuleras med relevans för undervisning, lärande och läraryrket.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Syfte och undersökningsbara frågor ska formuleras med relevans för undervisning, lärande och läraryrket."
+          }
+        ]
+      },
+      "theory_method": {
+        "status": "explicit",
+        "summary_sv": "Tidigare forskning och val av vetenskapliga metoder ska granskas och motiveras i relation till syfte och frågeställningar.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat",
+            "paraphrase_sv": "Tidigare forskning och val av vetenskapliga metoder ska granskas och motiveras i relation till syfte och frågeställningar."
+          }
+        ]
+      },
+      "empirical_material": {
+        "status": "explicit",
+        "summary_sv": "Den avslutande delkursen kräver genomförande och rapportering av en empirisk studie med insamling och analys av material.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Innehåll, Delkurs 4",
+            "paraphrase_sv": "Den avslutande delkursen kräver genomförande och rapportering av en empirisk studie med insamling och analys av material."
+          }
+        ]
+      },
+      "artistic_practice": {
+        "status": "not_stated",
+        "summary_sv": "Planen anger ingen obligatorisk konstnärlig produktionsdel eller egen gestaltning. Ämnesnamnet är inte i sig ett sådant krav.",
+        "evidence": []
+      },
+      "didactics": {
+        "status": "explicit",
+        "summary_sv": "Undersökningen ska knytas till undervisning, lärande och pedagogisk yrkesverksamhet.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Innehåll och Förväntade studieresultat",
+            "paraphrase_sv": "Undersökningen ska knytas till undervisning, lärande och pedagogisk yrkesverksamhet."
+          }
+        ]
+      },
+      "ethics": {
+        "status": "explicit",
+        "summary_sv": "En särskild delkurs om etik och relevans omfattar 3 hp. Personuppgifter, information och samtycke ska behandlas.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Innehåll, Delkurs 1",
+            "paraphrase_sv": "En särskild delkurs om etik och relevans omfattar 3 hp. Personuppgifter, information och samtycke ska behandlas."
+          }
+        ]
+      },
+      "communication": {
+        "status": "explicit",
+        "summary_sv": "Vetenskaplig skriftlig framställning, muntligt försvar samt granskning av medstudenters arbeten krävs.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Förväntade studieresultat och Examination",
+            "paraphrase_sv": "Vetenskaplig skriftlig framställning, muntligt försvar samt granskning av medstudenters arbeten krävs."
+          }
+        ]
+      },
+      "process": {
+        "status": "explicit",
+        "summary_sv": "Fyra delkurser och krav på godkända tidigare delprestationer ordnar progressionen från etik och översikt till plan och slutrapport.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Innehåll och Examination",
+            "paraphrase_sv": "Fyra delkurser och krav på godkända tidigare delprestationer ordnar progressionen från etik och översikt till plan och slutrapport."
+          }
+        ]
+      },
+      "examination": {
+        "status": "explicit",
+        "summary_sv": "Seminarier, forskningsöversikt, forskningsplan, opposition/försvar och empirisk forskningsrapport. VG på slutrapporten krävs för VG på kursen.",
+        "evidence": [
+          {
+            "locator_sv": "Avsnitt Examination",
+            "paraphrase_sv": "Seminarier, forskningsöversikt, forskningsplan, opposition/försvar och empirisk forskningsrapport. VG på slutrapporten krävs för VG på kursen."
+          }
+        ]
+      }
+    }
+  }
+]

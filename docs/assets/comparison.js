@@ -1,5 +1,5 @@
-import {matchingTracks,groupsFor,selectWorks,aggregateWorks,compareGroups,annualSeries,valuesFor,commonTracks,periodYears,themeMethodMatrix} from './newsroom-math.mjs?v=20261127';
-import {METHOD_FIELDS,MISSING,methodLayers,layerNote} from './method-layers.mjs?v=20261127';
+import {matchingTracks,groupsFor,selectWorks,aggregateWorks,compareGroups,annualSeries,valuesFor,commonTracks,periodYears,themeMethodMatrix} from './newsroom-math.mjs?v=20261210';
+import {METHOD_FIELDS,MISSING,methodLayers,layerNote} from './method-layers.mjs?v=20261210';
 import {chartPng,matrixPng,downloadCsv,correctionUrl} from './analysis-export.mjs?v=20261109-v2d';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -13,7 +13,7 @@ let data,records,tracks,shown=12,selected=[];
 let state={discipline:'all',groupBy:'university',year:'all',country:'all',university:'all',track:'all',degree:'all',credits:'all',groups:null,field:'themes',category:'',metric:'percent',balance:'all',period:'2024-2025',matrixField:'collection',matrixNormalization:'theme',matrixLimit:'8',matrixTheme:'',matrixCategory:'',work:'',search:'',evidence:'all'};
 const controls={groupBy:'nr-grouping',year:'nr-year',country:'nr-country',university:'nr-university',track:'nr-track',degree:'nr-degree',credits:'nr-credits',balance:'nr-balance',period:'nr-period'};
 const tone=g=>trackColors[g.id]||colors[g.id]||colors[tracks.find(t=>g.track_ids?.includes(t.id))?.university]||'#2448c6';
-try{const response=await fetch('data/newsroom.json?v=20261127');if(!response.ok)throw Error(`HTTP ${response.status}`);data=await response.json();records=data.records;tracks=data.tracks;init();}
+try{const response=await fetch('data/newsroom.json?v=20261210');if(!response.ok)throw Error(`HTTP ${response.status}`);data=await response.json();records=data.records;tracks=data.tracks;init();}
 catch(error){$('#nr-hero-stats').innerHTML='<p class="error-state">Analysen kunde inte laddas. Försök ladda om sidan.</p>';console.error(error);}
 
 function init(){

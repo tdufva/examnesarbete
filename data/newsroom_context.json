@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-27",
+  "checked": "2026-12-10",
   "language": "sv",
   "scope": "Jämförelsekontekst för fjorton utbildningslinjer 2024–2026. Institutionsregler ersätter inte individuell dokumentverifikation.",
   "sources": [
@@ -62,8 +62,22 @@
       "individual_credit_assignment_allowed": false
     },
     {
+      "id": "hdk-valand-institution",
+      "institution": "HDK-Valand, Göteborgs universitet",
+      "track": [
+        "goteborg-bild-grundskola",
+        "goteborg-bild-gymnasium",
+        "goteborg-slojd-grundskola"
+      ],
+      "period": "Institutionens officiella presentation, kontrollerad 10 december 2026",
+      "claim_sv": "HDK-Valand är Högskolan för konst och design vid Göteborgs universitet. Institutionen omfattar bland annat lärarutbildning i bild och slöjd. I jämförelsen visas institution och universitet tillsammans.",
+      "url": "https://www.gu.se/en/hdk-valand",
+      "limits": "Namnförtydligandet tillför inget lärosäte. De tre levererade utbildningslinjerna finns kvar i samma grupp.",
+      "verified": true
+    },
+    {
       "id": "goteborg-bild-amnesguide",
-      "institution": "Göteborgs universitet / HDK-Valand",
+      "institution": "HDK-Valand, Göteborgs universitet",
       "track": [
         "goteborg-bild-grundskola",
         "goteborg-bild-gymnasium"
@@ -77,7 +91,7 @@
     },
     {
       "id": "goteborg-slojd-amnesguide-2023",
-      "institution": "Göteborgs universitet",
+      "institution": "HDK-Valand, Göteborgs universitet",
       "track": [
         "goteborg-slojd-grundskola"
       ],
@@ -247,7 +261,7 @@
     {
       "id": "country_scope",
       "heading_sv": "Ett land är inte en skola",
-      "guideline_sv": "Sveriges del omfattar Konstfack, Umeå universitet och Göteborgs universitet. En skillnad mellan landsurvalen kan bero på lärosäte, utbildningsnivå, ämnesmix eller årstäckning. Skriv ”i detta material”, inte ”svenska studenter gör”.",
+      "guideline_sv": "Sveriges del omfattar Konstfack, Umeå universitet och HDK-Valand vid Göteborgs universitet. En skillnad mellan landsurvalen kan bero på lärosäte, utbildningsnivå, ämnesmix eller årstäckning. Skriv ”i detta material”, inte ”svenska studenter gör”.",
       "basis": "Analytisk konsekvens av beställningens institutionsurval",
       "source_ids": []
     },
@@ -369,7 +383,7 @@
     },
     {
       "heading_sv": "Landsskillnaden kan vara en skolskillnad",
-      "summary_sv": "Konstfack, Umeå universitet och Göteborgs universitet beskriver tre lärosäten i den svenska delen av urvalet. Jämför samma ämne och nivå och visa vilka linjer som faktiskt bär varje mönster.",
+      "summary_sv": "Konstfack, Umeå universitet och HDK-Valand vid Göteborgs universitet beskriver tre lärosäten i den svenska delen av urvalet. Jämför samma ämne och nivå och visa vilka linjer som faktiskt bär varje mönster.",
       "source_ids": []
     },
     {

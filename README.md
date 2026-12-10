@@ -1,12 +1,13 @@
 # Examensarbeten: bild och slöjd
 
-Svensk analyswebbplats med tre delar:
+Svensk analyswebbplats med fyra delar:
 
-1. **[Analys 2024–2026](https://tdufva.github.io/examnesarbete/)** är startsidan: 364 arbeten, nio lärosäten och fjorton utbildningslinjer. Jämför metoder, teman, forskningsmiljöer och arbetsformer per universitet, linje, land, ämne och år.
+1. **[Analys 2024–2026](https://tdufva.github.io/examnesarbete/)** är startsidan: 373 arbeten, nio lärosäten och fjorton utbildningslinjer. Jämför metoder, teman, forskningsmiljöer och arbetsformer per universitet, linje, land, ämne och år.
 2. **[Newsroom](https://tdufva.github.io/examnesarbete/newsroom.html)** lyfter fram beskrivande insikter för hela perioden eller ett enskilt år. Bild och slöjd kan läsas tillsammans, var för sig eller sida vid sida. Nämnare, årgångarnas sammansättning, forskningsansatser, upplägg, insamling och analys hålls synliga.
-3. **[Extra Aalto/Lappland 2007–2026](https://tdufva.github.io/examnesarbete/historik.html)** är den separata historiska fördjupningen. Historiska data och textkodning är oförändrade.
+3. **[Kursplaner & bedömning](https://tdufva.github.io/examnesarbete/kursplaner.html)** jämför utbildningsuppdrag, examination och bedömningsprinciper i de levererade dokumenten.
+4. **[Extra Aalto/Lappland 2007–2026](https://tdufva.github.io/examnesarbete/historik.html)** är den separata historiska fördjupningen. Historiska data och textkodning är oförändrade.
 
-Den gamla katalogen har tagits bort från webbgränssnittet. `analys.html` leder till startsidan; äldre datafiler bevaras som dokumentation av tidigare urval. Inga PDF:er eller fulltexter återpubliceras. Webbplatsens materialbegränsningar och de olika samlingarnas kodningssätt beskrivs nedan.
+Den gamla katalogen har tagits bort från webbgränssnittet. `analys.html` leder till startsidan; äldre datafiler bevaras som dokumentation av tidigare urval. Examensarbetenas PDF:er och fulltexter återpubliceras inte. De separat levererade kursdokumenten visas på dokumentsidan. Webbplatsens materialbegränsningar och de olika samlingarnas kodningssätt beskrivs nedan.
 
 Validera nuvarande struktur och insikter:
 
@@ -144,16 +145,18 @@ node scripts/check_history.mjs
 Råa hämtningar och kontrollerade PDF-filer i `data/history_raw/` publiceras inte. Historikens arkivuppgifter kan innehålla saknade abstrakt, felaktiga språk- eller utbildningsfält och varierande publiceringspraxis. De synliga begränsningarna är en del av analysen.
 
 
-## Newsroom: bild och slöjd 2024–2026 (27 november 2026)
+## Newsroom: bild och slöjd 2024–2026 (10 december 2026)
 
-[Analys 2024–2026](https://tdufva.github.io/examnesarbete/) jämför **364 unika arbeten, fjorton utbildningslinjer och nio lärosäten** i den levererade samlingen. Konstfack och Göteborgs universitet omfattar tre linjer vardera och Umeå universitet två (bild och slöjd). Östra Finland, Helsingfors, Åbo universitet, Åbo Akademi, Lappland och Aalto omfattar en vardera. Den tidigare katalogens data bevaras för spårbarhet men är inte längre en separat sida. Den större historiska analysens innehåll, data och beräkningar ändras inte.
+[Analys 2024–2026](https://tdufva.github.io/examnesarbete/) jämför **373 unika arbeten, fjorton utbildningslinjer och nio lärosäten** i den levererade samlingen. Konstfack och HDK-Valand vid Göteborgs universitet omfattar tre linjer vardera och Umeå universitet två (bild och slöjd). Östra Finland, Helsingfors, Åbo universitet, Åbo Akademi, Lappland och Aalto omfattar en vardera. Den tidigare katalogens data bevaras för spårbarhet men är inte längre en separat sida. Den större historiska analysens innehåll, data och beräkningar ändras inte.
 
-375 levererade filer motsvarar 370 byte-unika PDF-filer. Två arbeten har separata PDF-delar och räknas en gång, vilket ger 368 arbetskandidater. Tre Konstfack-arbeten har källår 2018 eller 2023 och utesluts från perioden. Ett arbete hör uttryckligen till en annan masterutbildning och hålls utanför jämförelsens nämnare, med analysreferatet kvar i granskningen. Åtta källstödda korrigeringar av linjetillhörighet redovisas öppet. Källår används före mappår. Leveransen innehåller inga arbeten från Aalto, Lappland, Konstfack, Umeå eller Göteborg för 2026; detta betyder inte att inga sådana arbeten finns.
+384 levererade filer motsvarar 379 byte-unika PDF-filer. Två arbeten har separata PDF-delar och räknas en gång, vilket ger 377 arbetskandidater. Tre Konstfack-arbeten har källår 2018 eller 2023 och utesluts från perioden. Ett arbete hör uttryckligen till en annan masterutbildning och hålls utanför jämförelsens nämnare, med analysreferatet kvar i granskningen. Åtta källstödda korrigeringar av linjetillhörighet redovisas öppet. Källår används före mappår. Leveransen innehåller inga arbeten från Aalto, Lappland, Konstfack eller Umeå för 2026; detta betyder inte att inga sådana arbeten finns.
 
 Umeåtillägget omfattar 39 arbeten: 17 i bilddidaktik och 22 i slöjddidaktik. Verifierat arkivår har företräde, med terminen på titelbladet som underlag där arkivår saknas. Ett arbete om AI i båda ämnena räknas en gång i slöjd enligt leveransen och är preliminärt daterat till 2025. Materialet innehåller både grundnivå och avancerad nivå. Saknade nivåuppgifter visas separat.
 
 
-Göteborgstillägget omfattar 55 arbeten för 2024–2025, fördelade på bild 7–9 (12), bild gymnasium (20) och slöjd 7–9 (23). De sex levererade mapparna innehåller totalt 59 PDF-filer. Fyra slöjdarbeten från 2025 finns både i en undermapp till 2024-leveransen och i den separata 2025-mappen. Byte-identiska kopior räknas en gång. Göteborg kan jämföras sammanlagt eller per linje i analysen, och Newsrooms lärosätesprofil och linjetabell följer år- och ämnesval. Metodbelägg, temakoder, svenska analysreferat och dokumentens egna nivå- och poänguppgifter följer samma kodningsprinciper som övriga samlingen.
+Det första HDK-Valandtillägget omfattar 55 arbeten för 2024–2025, fördelade på bild 7–9 (12), bild gymnasium (20) och slöjd 7–9 (23). De sex levererade mapparna innehåller totalt 59 PDF-filer. Fyra slöjdarbeten från 2025 finns både i en undermapp till 2024-leveransen och i den separata 2025-mappen. Byte-identiska kopior räknas en gång. HDK-Valand kan jämföras sammanlagt eller per linje i analysen, och Newsrooms lärosätesprofil och linjetabell följer år- och ämnesval. Metodbelägg, temakoder, svenska analysreferat och dokumentens egna nivå- och poänguppgifter följer samma kodningsprinciper som övriga samlingen.
+
+HDK-Valand, Göteborgs universitet, tillfördes dessutom nio slöjdarbeten för 2026 den 10 december. Samtliga anger 15 hp, åtta anger avancerad nivå och ett behåller okänd nivå eftersom källans mall inte väljer mellan grundnivå och avancerad nivå. Namnet visas med institution och universitet; gruppnyckeln och tidigare länkar bevaras. Lärosätet omfattar totalt 64 unika arbeten i jämförelsen.
 
 Jämförelsen kan grupperas per lärosäte, linje eller landsurval och begränsas till bild, slöjd, år, land, nivå och individuellt verifierade poäng. Ett lärosätes sammanslagna andel räknar unika arbeten, inte ett ovägt medel av linjernas procent. Nämnarna visas tillsammans med andelar och antal, tomma nämnare är streck och överlappande teman kan summera till mer än 100 %. Diagram har exakta datatabeller, gemensam skala för små årsgrafer och stöd för mobil. Frågestyrda redaktionella texter, dynamiska nyckeltal, exempel och nyanserande motexempel följer urvalet. År 2026 visas som pågående utan långsiktiga trendanspråk.
 
@@ -161,7 +164,7 @@ Jämförbarhet behandlas som en del av analysen: Konstfacks avancerade yrkesexam
 
 Vid den första publiceringen kodades 193 nya arbeten från titelblad, abstrakt och utvalda metodavsnitt. För 81 Aalto-/Lappland-arbeten som också finns i leveransen återanvänds den tidigare källgranskningen; forskningskontexten har kontrollerats och 24 har fått nya längre analysreferat. Övriga behåller kortare referat. Tre uttryckligt postkvalitativa huvuddesigner har omprövats mot originalet. Teman använder samma 14 koder, med material/tillverkning och hållbar konsumtion åtskilda från kroppslig materialitet och ekologisk naturrelation. Kodning och översättningar är AI-assisterade, inte oberoende dubbelkodade eller auktoriserade av författarna. Referaten är egna analytiska sammanfattningar, inte återpublicerade originalabstrakt.
 
-**Inga original-PDF:er, Word-dokument, fulltexter, råa textutdrag, privata filvägar eller samtyckesbilagor publiceras.** Fulltextextraktion ligger endast i ignorerad lokal cache. De öppna filerna består av bibliografiska uppgifter, analyskoder, egna referat, metodparafraser och sidbelägg.
+**Examensarbetenas original-PDF:er, fulltexter, råa textutdrag, privata filvägar och samtyckesbilagor publiceras inte.** Kursdokumentsidan visar de separat levererade kurs-PDF:erna och textversioner av Wordkopiorna. Fulltextextraktion ligger endast i ignorerad lokal cache. Analysfilerna består av bibliografiska uppgifter, analyskoder, egna referat, metodparafraser och sidbelägg.
 
 Reproducera publicerad data och kontrollera beräkningarna utan PDF-filer eller nätverk:
 
@@ -178,7 +181,7 @@ Källor för bygget: `data/newsroom_annotations_*.json`, `data/newsroom_programm
 
 Källannoteringarna och eventuell granskningsstatus är oförändrade. Ingen ny oberoende verifiering har tillförts. Denna version förbättrar visning och analys av det befintliga materialet:
 
-- Täckningstabellen visar linjer × år, aktuella arbeten, total leverans och filer efter mappår. ”Samma linjer varje år” kräver minst ett arbete per år i vald period efter övriga ämnes-, grupp-, nivå- och poängfilter. Det ger 320 arbeten för 2024–2025, 86 för 2025–2026 och 116 för 2024–2026 i grundurvalet. Linjerna är gemensamma; personer och årgångsstorlekar behöver inte vara det.
+- Täckningstabellen visar linjer × år, aktuella arbeten, total leverans och filer efter mappår. ”Samma linjer varje år” kräver minst ett arbete per år i vald period efter övriga ämnes-, grupp-, nivå- och poängfilter. Det ger 320 arbeten för 2024–2025, 99 för 2025–2026 och 148 för 2024–2026 i grundurvalet. Linjerna är gemensamma; personer och årgångsstorlekar behöver inte vara det.
 - `docs/assets/method-layers.mjs` grupperar befintliga etiketter i fyra överlappande visningslager: ansats, upplägg, insamling och analys. Primärkoden är bevarad för spårbarhet, men intervjuer och enkäter tvingas inte till upplägg. Perspektiv blir inte automatiskt metoder. Saknat lager får en synlig kategori och ersätts inte med en gissning. Versionsnummer och kodregler är offentliga.
 - Matrisen korsar tematisk kodning med ett valt metodlager. Nämnaren är valbar: arbeten med radens tema eller hela urvalet. Varje cell innehåller antal, nämnare och andel; en cell med träffar öppnar motsvarande arbeten. ”Alla” visar även små metodkategorier. Källistan och dess urval kan delas via URL.
 - Jämförelse och matris kan laddas som PNG med urval, nämnare och metodnot samt som CSV. Bilderna skapas lokalt i webbläsaren och kan förhandsgranskas före separat sparande. En kompakt filterrad följer analysen vid rullning.
@@ -192,3 +195,19 @@ node scripts/check_analysis_v2.mjs
 ```
 
 Kontrollerna omfattar gemensamma linjer, korsade filter, metodpluralitet, saknade lager, matrisnämnare, filtrerade redaktionella exempel, motexempel, nischsökningar, CSV-format och arbetsbundna rättelseutkast. Den historiska datamängden och dess beräkningskod ändras inte.
+
+
+## Kursplaner och bedömning (10 december 2026)
+
+[Kursplaner och bedömning](https://tdufva.github.io/examnesarbete/kursplaner.html) jämför de 19 levererade dokumenten från sex lärosäten. Tolv PDF-filer visas i original och sju Wordkopior i läsbara textversioner. Institutioner och dokumenttyper kan avgränsas och varje källa behåller sin version. Matrisens nio dimensioner visar uttrycklig, partiell eller saknad formulering i dokumentet; de bildar ingen kvalitetsskala. Källställen öppnar rätt dokument och parafras. Sju iakttagelser och sex utvecklingsförslag skiljer kursnivå från examensväg, olika poängomfattningar, förväntade och tillgängliga prestationer, process och slutprodukt samt detaljerade kriterier från lärandemål.
+
+Dokumentsamlingen ger utbildningskontext. Förväntningar i en kursplan tilldelas inte automatiskt de analyserade examensarbetena. Bland källbegränsningarna finns olika tidsperioder, saknade detaljerade matriser och kursbeskrivningar där seminarium, planering eller andra prestationer ingår i poängen. Nya bredare omkodningar presenteras som förslag.
+
+Bygg och kontrollera den publicerade jämförelsen utan den privata leveransen:
+
+```sh
+python3 scripts/build_courses.py
+python3 scripts/validate_courses.py
+```
+
+Källparafraserna finns i `data/course_documents_*.json`, iakttagelserna i `data/course_synthesis.json` och källfilernas identitet i `data/course_source_manifest.json`. En uttrycklig `build_courses.py --refresh-sources` kräver privat originalleverans samt `pypdf` och bygger läsbara källkopior. Valideringen tillåter enbart de tolv identifierade kurs-PDF:erna i publiceringsmappen. Examensarbets-PDF:er hålls fortsatt utanför GitHub.

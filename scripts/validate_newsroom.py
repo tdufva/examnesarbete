@@ -20,10 +20,10 @@ settings = {'Grundskola','Gymnasium','Förskola','Lärarutbildning','Högskola',
 assert meta['complete'] and meta['missing_coding'] == 0
 universities = {t['university'] for t in tracks.values()}
 assert len(tracks) == 14 and len(universities) == 9
-assert len(records) == meta['in_scope_count'] == 364
-assert meta['file_count'] == manifest['file_count'] == 375
-assert meta['unique_pdf_count'] == manifest['unique_pdf_count'] == 370
-assert meta['unique_work_candidates'] == len(manifest['works']) == 368
+assert len(records) == meta['in_scope_count'] == 373
+assert meta['file_count'] == manifest['file_count'] == 384
+assert meta['unique_pdf_count'] == manifest['unique_pdf_count'] == 379
+assert meta['unique_work_candidates'] == len(manifest['works']) == 377
 assert len(audit['outside_period']) == 3 and len(audit['other_programmes']) == 1
 umea_tracks = {t['id'] for t in tracks.values() if t['university'] == 'umea'}
 assert umea_tracks == {'umea-bild', 'umea-slojd'}
@@ -32,9 +32,10 @@ assert sum(c['files'] for c in data['coverage'] if c['track_id'] in umea_tracks)
 assert all(not (c['files'] or c['works']) for c in data['coverage'] if c['track_id'] in umea_tracks and c['year'] == 2026)
 goteborg_tracks = {t['id'] for t in tracks.values() if t['university'] == 'goteborg'}
 assert goteborg_tracks == {'goteborg-bild-grundskola', 'goteborg-bild-gymnasium', 'goteborg-slojd-grundskola'}
-assert sum(c['files'] for c in data['coverage'] if c['track_id'] in goteborg_tracks) == 59
-assert sum(bool(goteborg_tracks.intersection(r['track_ids'])) for r in records) == 55
-assert all(not (c['files'] or c['works']) for c in data['coverage'] if c['track_id'] in goteborg_tracks and c['year'] == 2026)
+assert sum(c['files'] for c in data['coverage'] if c['track_id'] in goteborg_tracks) == 68
+assert sum(bool(goteborg_tracks.intersection(r['track_ids'])) for r in records) == 64
+assert sum(c['files'] for c in data['coverage'] if c['track_id'] in goteborg_tracks and c['year'] == 2026) == 9
+assert sum(c['works'] for c in data['coverage'] if c['track_id'] in goteborg_tracks and c['year'] == 2026) == 9
 assert meta['unique_work_candidates'] == len(records) + len(audit['outside_period']) + len(audit['other_programmes'])
 assert meta['file_count'] - meta['unique_pdf_count'] == audit['duplicate_file_count'] == 5
 assert meta['unique_pdf_count'] - len(manifest['works']) == audit['multi_pdf_work_count'] == 2
@@ -71,5 +72,7 @@ for path in ['docs/data/newsroom.json','data/newsroom_manifest.json']:
     text = (ROOT/path).read_text()
     assert not any(k in text for k in ['"first_pages"','"method_excerpts"','"relative_path"','"pdf_metadata"','"pages":','/Users/','/private/','mailto:']), path
     assert not re.search(r'[\w.+-]+@[\w.-]+\.[a-z]{2,}',text), path
-assert not any((ROOT/'docs').rglob('*.pdf')), 'A PDF entered the published directory'
+course_data = read('docs/data/courses.json')
+allowed_pdfs = {ROOT/'docs'/d['source_path'] for d in course_data['documents'] if d['format']=='pdf'}
+assert set((ROOT/'docs').rglob('*.pdf')) == allowed_pdfs, 'A PDF outside the course-document manifest entered the published directory'
 print(f'Newsroom validated: {len(records)} works, {len(tracks)} tracks, {len(universities)} universities; evidence and public-data boundaries checked.')

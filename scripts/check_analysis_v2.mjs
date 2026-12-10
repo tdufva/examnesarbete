@@ -7,10 +7,10 @@ import {csvText,correctionUrl} from '../docs/assets/analysis-export.mjs';
 const {records,tracks}=JSON.parse(fs.readFileSync(new URL('../docs/data/newsroom.json',import.meta.url)));
 const editorial=JSON.parse(fs.readFileSync(new URL('../docs/data/editorial.json',import.meta.url)));
 assert.equal(selectWorks(records,tracks,{balance:'common',period:'2024-2025'}).length,320);
-assert.equal(selectWorks(records,tracks,{balance:'common',period:'2025-2026'}).length,86);
-assert.equal(selectWorks(records,tracks,{balance:'common',period:'2024-2026'}).length,116);
+assert.equal(selectWorks(records,tracks,{balance:'common',period:'2025-2026'}).length,99);
+assert.equal(selectWorks(records,tracks,{balance:'common',period:'2024-2026'}).length,148);
 assert.equal(selectWorks(records,tracks,{balance:'common',period:'2025-2026',discipline:'bild'}).length,0);
-assert.equal(selectWorks(records,tracks,{balance:'common',period:'2025-2026',degree:'advanced_professional'}).length,0);
+assert.equal(selectWorks(records,tracks,{balance:'common',period:'2025-2026',degree:'advanced_professional'}).length,12);
 assert.equal(selectWorks(records,tracks,{balance:'common',period:'2025-2026',groups:[]}).length,0);
 for(const period of ['2024-2025','2025-2026','2024-2026']){
  for(const discipline of ['all','bild','slojd']){

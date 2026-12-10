@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "version": "2026-11-27-editorial-1",
+    "version": "2026-12-10-editorial-1",
     "source": "docs/data/newsroom.json",
     "scope_sv": "Frågestyrda redaktionella läsningar av det levererade urvalet 2024–2026. Exemplen bygger på AI-assisterade analysreferat och metodparafraser. Kodningen har inte dubbelgranskats oberoende.",
     "numbers_sv": "Inga fasta jämförelsetal anges i introduktionerna. Nämnare och exempel behöver avgränsas dynamiskt efter år och ämnesval.",
@@ -33,6 +33,15 @@
           "role": "example",
           "commentary_sv": "Lagning av en partners jacka behandlas som ett samspel mellan omsorg, förväntningar och material. Konsumtionens livslängdsfråga får här en relationell och självbiografisk form.",
           "limitation_sv": "Arbetet beskriver en specifik reparationsprocess och mäter inte plaggets faktiska miljöeffekt."
+        },
+        {
+          "record_id": "c9190cafcb73d3e3ae3c7aef74fd5fe891f4fb000658cc49ecf0bf6e27a84651",
+          "original_title": "”Lappa, Laga, Lära”: En kvalitativ studie om hållbar utveckling i slöjdämnet och lärares önskemål inför kommande kursplan",
+          "title_sv": "”Lappa, Laga, Lära”: En kvalitativ studie om hållbar utveckling i slöjdämnet och lärares önskemål inför kommande kursplan",
+          "year": 2026,
+          "role": "example",
+          "commentary_sv": "I HDK-Valands slöjdarbeten för 2026 kopplas lagning och återbruk till undervisningens villkor. Intervjuerna belyser material, tidsramar och lärares önskemål inför en kommande kursplan.",
+          "limitation_sv": "Lärarnas beskrivningar ger ett avgränsat perspektiv på undervisningen. Studien mäter ingen miljöeffekt av lagning eller återbruk."
         },
         {
           "record_id": "5d4a5b05e57eeaa926f726e68992f3b1256423a0b1a2941bb27ca2d6834f0c40",
@@ -296,7 +305,7 @@
       "id": "digitala-verktyg-och-elevperspektiv",
       "title_sv": "Vad innebär digitalisering när också elevernas perspektiv räknas?",
       "question_sv": "Vilka erfarenheter blir synliga genom lärarintervjuer, elevsvar och frågor om makt?",
-      "intro_sv": "Digital kultur kan handla om arbetsredskap, men också om bildideal, kritisk läsning och vem som får påverka undervisningen. I Göteborgs bildarbeten möts lärares erfarenheter av AI och digitala verktyg med elevers berättelser om sociala medier och självbild. Den som redan använder AI och den som svarar på en öppet spridd enkät kommer in i undersökningen på olika villkor. Elevperspektiv behöver också läsas tillsammans med rekryteringen. En motivationsstudie ger elever utrymme att beskriva valfrihet och meningsfullhet, medan elever som behövde lektionstiden för att nå godkänt hamnade utanför urvalet. Koderna nedan beskriver teman i texterna. Läs de konkreta exemplen för att se vilka som har fått komma till tals.",
+      "intro_sv": "Digital kultur kan handla om arbetsredskap, men också om bildideal, kritisk läsning och vem som får påverka undervisningen. I HDK-Valands bildarbeten möts lärares erfarenheter av AI och digitala verktyg med elevers berättelser om sociala medier och självbild. Den som redan använder AI och den som svarar på en öppet spridd enkät kommer in i undersökningen på olika villkor. Elevperspektiv behöver också läsas tillsammans med rekryteringen. En motivationsstudie ger elever utrymme att beskriva valfrihet och meningsfullhet, medan elever som behövde lektionstiden för att nå godkänt hamnade utanför urvalet. Koderna nedan beskriver teman i texterna. Läs de konkreta exemplen för att se vilka som har fått komma till tals.",
       "themes": [
         "Digital kultur och medier",
         "Makt, delaktighet och rättvisa"

@@ -3,11 +3,11 @@ import fs from 'node:fs';
 import {matchingTracks,groupsFor,selectWorks,aggregateWorks,compareGroups,annualSeries,valuesFor,technique} from '../docs/assets/newsroom-math.mjs';
 const {records,tracks}=JSON.parse(fs.readFileSync(new URL('../docs/data/newsroom.json',import.meta.url)));
 const all={discipline:'all',groupBy:'university',year:'all',country:'all',university:'all',track:'all',degree:'all',credits:'all',groups:null};
-assert.equal(selectWorks(records,tracks,all).length,364);
+assert.equal(selectWorks(records,tracks,all).length,373);
 assert.equal(groupsFor(tracks,all).length,9);
 assert.equal(groupsFor(tracks,{...all,groupBy:'track'}).length,14);
 assert.equal(selectWorks(records,tracks,{...all,groups:[]}).length,0);
-assert.equal(selectWorks(records,tracks,{...all,discipline:'bild'}).length+selectWorks(records,tracks,{...all,discipline:'slojd'}).length,364);
+assert.equal(selectWorks(records,tracks,{...all,discipline:'bild'}).length+selectWorks(records,tracks,{...all,discipline:'slojd'}).length,373);
 for(const groupBy of ['university','track','country']){
  for(const discipline of ['all','bild','slojd']){
   for(const year of ['all','2024','2025','2026']){
@@ -45,13 +45,13 @@ assert.deepEqual(groupsFor(tracks,{...umea,groupBy:'track'}).map(g=>g.id),['umea
 assert.equal(selectWorks(records,tracks,{...umea,year:'2026'}).length,0);
 const goteborg={...all,university:'goteborg',country:'Sverige'};
 const goteborgWorks=selectWorks(records,tracks,goteborg);
-assert.equal(goteborgWorks.length,55);
+assert.equal(goteborgWorks.length,64);
 assert.equal(selectWorks(records,tracks,{...goteborg,track:'goteborg-bild-grundskola'}).length,12);
 assert.equal(selectWorks(records,tracks,{...goteborg,track:'goteborg-bild-gymnasium'}).length,20);
-assert.equal(selectWorks(records,tracks,{...goteborg,track:'goteborg-slojd-grundskola'}).length,23);
+assert.equal(selectWorks(records,tracks,{...goteborg,track:'goteborg-slojd-grundskola'}).length,32);
 assert.equal(selectWorks(records,tracks,{...goteborg,discipline:'bild'}).length,32);
-assert.equal(selectWorks(records,tracks,{...goteborg,discipline:'slojd'}).length,23);
-assert.equal(selectWorks(records,tracks,{...goteborg,year:'2026'}).length,0);
+assert.equal(selectWorks(records,tracks,{...goteborg,discipline:'slojd'}).length,32);
+assert.equal(selectWorks(records,tracks,{...goteborg,year:'2026'}).length,9);
 assert.equal(selectWorks(records,tracks,{...goteborg,groupBy:'track',groups:['goteborg-bild-grundskola','goteborg-bild-gymnasium']}).length,32);
 const missingGoteborg=compareGroups([],tracks,goteborg,'themes','Undervisning och lärande').find(g=>g.id==='goteborg');
 assert.equal(missingGoteborg.percent,null);
@@ -68,5 +68,5 @@ assert.equal(valuesFor({methods:[{label:'Temaintervjuer',kind:'insamling'},{labe
 assert.equal(technique('Temaintervjuer'),'Intervjuer och fokusgrupper');
 const series=annualSeries(records,tracks,all,'themes','Undervisning och lärande');
 assert.deepEqual(series.map(s=>s.year),[2024,2025,2026]);
-assert.equal(series.flatMap(s=>s.groups).reduce((s,r)=>s+r.total,0),364);
+assert.equal(series.flatMap(s=>s.groups).reduce((s,r)=>s+r.total,0),373);
 console.log('Newsroom maths passed: filters, pooled institutions, tracks, country/subject/year intersections, empty denominators, overlapping codes, credits and trends.');

@@ -1,7 +1,7 @@
-import {insightScope,describeInsight,annualInsights} from './insights-math.mjs?v=20261127';
-import {aggregateWorks,periodYears,commonTracks,valuesFor} from './newsroom-math.mjs?v=20261127';
-import {articleMetrics,matchingEvidence,rareSpotlights} from './editorial-stats.mjs?v=20261127';
-import {METHOD_FIELDS,MISSING,layerNote} from './method-layers.mjs?v=20261127';
+import {insightScope,describeInsight,annualInsights} from './insights-math.mjs?v=20261210';
+import {aggregateWorks,periodYears,commonTracks,valuesFor} from './newsroom-math.mjs?v=20261210';
+import {articleMetrics,matchingEvidence,rareSpotlights} from './editorial-stats.mjs?v=20261210';
+import {METHOD_FIELDS,MISSING,layerNote} from './method-layers.mjs?v=20261210';
 import {correctionUrl} from './analysis-export.mjs?v=20261109-v2d';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -39,7 +39,7 @@ function institutionProfiles(works,discipline){
   const theme=aggregateWorks(subset,'themes').ranking[0];
   const collection=aggregateWorks(subset,'collection').ranking.find(r=>r.label!==MISSING);
   const lines=tracks.map(track=>({track,works:subset.filter(r=>r.track_ids.includes(track.id))})).filter(row=>row.works.length);
-  const linesTable=university==='goteborg'&&lines.length>1?`<div class="ed-metric-scroll"><table class="ed-metric-table ed-institution-table"><caption>Göteborgs linjer i det aktuella urvalet</caption><thead><tr><th scope="col">Linje</th><th scope="col">Antal</th><th scope="col">Vanligaste tema</th></tr></thead><tbody>${lines.map(({track,works:rows})=>{const top=aggregateWorks(rows,'themes').ranking[0];return `<tr><th scope="row">${esc(track.label)}</th><td>${rows.length}</td><td>${esc(top.label)}<small>${top.count}/${rows.length} · ${share(top.count,rows.length)}</small></td></tr>`;}).join('')}</tbody></table></div>`:'';
+  const linesTable=university==='goteborg'&&lines.length>1?`<div class="ed-metric-scroll"><table class="ed-metric-table ed-institution-table"><caption>HDK-Valands linjer i det aktuella urvalet</caption><thead><tr><th scope="col">Linje</th><th scope="col">Antal</th><th scope="col">Vanligaste tema</th></tr></thead><tbody>${lines.map(({track,works:rows})=>{const top=aggregateWorks(rows,'themes').ranking[0];return `<tr><th scope="row">${esc(track.label)}</th><td>${rows.length}</td><td>${esc(top.label)}<small>${top.count}/${rows.length} · ${share(top.count,rows.length)}</small></td></tr>`;}).join('')}</tbody></table></div>`:'';
   return `<aside class="ed-overview ed-institution-profile" aria-label="${esc(institution)} i urvalet"><p><strong>${esc(institution)}</strong> bidrar med ${subset.length}/${works.length} arbeten i urvalet.</p><p>Vanligaste temat är ${esc(theme.label)}, ${theme.count}/${subset.length} (${share(theme.count,subset.length)}). ${collection?`Vanligaste insamlingskoden är ${esc(collection.label)}, ${collection.count}/${subset.length} (${share(collection.count,subset.length)}).`:''}</p>${linesTable}<p class="nr-fine"><a href="${esc(analysisLink(discipline,'themes','',year,'',university))}">Granska ${esc(institution)} i analysen</a></p></aside>`;
  }).join('');
 }
@@ -61,11 +61,11 @@ function render(){
  const subjects=view==='separate'?['bild','slojd']:[view];$('#ed-cohorts').classList.toggle('ed-separate',view==='separate');$('#ed-cohorts').classList.toggle('ed-only-one',view==='separate'&&subjects.filter(d=>insightScope(data.records,data.tracks,d,year,options()).length>0).length<2);$('#ed-cohorts').innerHTML=subjects.map(renderCohort).join('');
  const discipline=view==='separate'?'all':view,c=describeInsight(data.records,data.tracks,discipline,year,options()),ids=commonTracks(data.records,data.tracks,{discipline,period});
  $('#ed-selection').textContent=`${year==='all'?(balance==='common'?period.replace('-','–'):'2024–2026'):year} · ${view==='separate'?'Bild och slöjd var för sig':labels[view]} · ${c.total} unika arbeten${balance==='common'?' · samma linjer':''}`;
- $('#ed-period-note').textContent=(balance==='common'?`${ids.length} linjer har underlag varje år i ${period.replace('-','–')}. `:'')+(year==='2026'||balance==='common'&&period.includes('2026')?'2026 är pågående. Leveransen för detta år innehåller endast slöjdarbeten från fyra finska lärosäten. Bildarbeten och leveranser från Konstfack, Umeå och Göteborg saknas för 2026.':'Texterna tolkar den levererade samlingen. Andelar har synliga nämnare, teman överlappar och skillnader visar inte kvalitet eller orsakssamband.');
+ $('#ed-period-note').textContent=(balance==='common'?`${ids.length} linjer har underlag varje år i ${period.replace('-','–')}. `:'')+(year==='2026'||balance==='common'&&period.includes('2026')?'2026 är pågående. Leveransen för 2026 omfattar slöjdarbeten från fyra finländska lärosäten och HDK-Valand. Bildarbeten samt leveranser från Konstfack och Umeå saknas för detta år.':'Texterna tolkar den levererade samlingen. Andelar har synliga nämnare, teman överlappar och skillnader visar inte kvalitet eller orsakssamband.');
  const url=new URL(location.href);url.search=new URLSearchParams({view,year,balance,period}).toString();history.replaceState(null,'',url);
 }
 if(params.has('groupBy')){const target=new URL('./',location.href);target.search=location.search;target.hash=location.hash;location.replace(target.href);}
 else try{
- const responses=await Promise.all([fetch('data/newsroom.json?v=20261127'),fetch('data/editorial.json?v=20261127')]);for(const r of responses)if(!r.ok)throw Error('HTTP '+r.status);[data,editorial]=await Promise.all(responses.map(r=>r.json()));
+ const responses=await Promise.all([fetch('data/newsroom.json?v=20261210'),fetch('data/editorial.json?v=20261210')]);for(const r of responses)if(!r.ok)throw Error('HTTP '+r.status);[data,editorial]=await Promise.all(responses.map(r=>r.json()));
  $('#ed-updated').textContent='Kontrollerat '+data.metadata.checked_sv;$$('[data-view]').forEach(b=>b.addEventListener('click',()=>{view=b.dataset.view;render();}));for(const [id,key] of [['ed-year','year'],['ed-balance','balance'],['ed-period','period']])$('#'+id).addEventListener('change',()=>{if(key==='year')year=$('#'+id).value;if(key==='balance'){balance=$('#'+id).value;year='all';}if(key==='period'){period=$('#'+id).value;year='all';}render();});render();
 }catch(error){$('#ed-cohorts').innerHTML='<p class="error-state">Insikterna kunde inte laddas. Försök ladda om sidan.</p>';console.error(error);}
