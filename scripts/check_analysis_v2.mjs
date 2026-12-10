@@ -1,3 +1,5 @@
+import {restoreSelection} from '../docs/assets/group-picker.mjs';
+import {relationshipSummary} from '../docs/assets/explore-math.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {methodLayers,MISSING,METHOD_FIELDS} from '../docs/assets/method-layers.mjs';
@@ -57,4 +59,30 @@ for(const a of editorial.articles){assert(a.evidence.some(e=>e.role==='counterex
 for(const r of records){const u=new URL(correctionUrl(r));assert(u.searchParams.get('source').includes(r.id));assert.equal(u.searchParams.get('template'),'korrigering.yml');assert(u.href.length<8000);}
 assert(csvText([['=SUM(1;2)','a"b','Östra Finland']]).includes("'=SUM"));
 assert(csvText([['a"b']]).includes('"a""b"'));
+
+// A track selection is a corpus choice shared by every display mode and grouping.
+const chosenTracks=['aalto-bild','goteborg-slojd-grundskola'];
+const expectedSelection=records.filter(record=>record.track_ids.some(id=>chosenTracks.includes(id)));
+for(const groupBy of ['university','track','country'])for(const view of ['relations','methods','themes','execution','works']){
+ const selection=selectWorks(records,tracks,{trackIds:chosenTracks,groupBy,view});
+ assert.deepEqual(selection.map(record=>record.id),expectedSelection.map(record=>record.id));
+ assert.equal(selectWorks(records,tracks,{trackIds:[],groupBy,view}).length,0);
+ for(const field of ['topics','work_forms','authorship','artistic_presence']){
+  const distribution=valuesFor(selection[0],field);
+  assert(distribution.length>0&&distribution.every(value=>typeof value==='string'));
+ }
+ for(const topicField of ['topics','themes']){
+  const matrix=themeMethodMatrix(selection,'collection','theme',0,topicField);
+  for(const row of matrix.rows){
+   const eligible=selection.filter(record=>valuesFor(record,topicField).includes(row.label));
+   assert.equal(row.count,eligible.length);
+   for(const cell of row.cells)assert.equal(cell.count,eligible.filter(record=>valuesFor(record,'collection').includes(cell.category)).length);
+  }
+ }
+}
+
+assert.deepEqual(restoreSelection(tracks,{university:'umea',track:'all'}),['umea-bild','umea-slojd']);
+assert.deepEqual(restoreSelection(tracks,{trackIds:[],university:'all',track:'all'}),[]);
+const selectedReading=relationshipSummary(expectedSelection,tracks,{trackIds:chosenTracks,groupBy:'university'});
+assert(selectedReading.examples.every(record=>expectedSelection.includes(record)));
 console.log('Analysis v2 passed: stable yearly lines, level/credit/group intersections, four method layers, matrix denominators, filtered evidence/counterexamples, rare title searches, CSV and work-specific correction drafts.');

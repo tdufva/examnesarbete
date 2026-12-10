@@ -1,0 +1,1444 @@
+[
+  {
+    "id": "a3d6de99ffc53b9204df73e8f6c5cc8e699b53357c18e9d3829859bb6648c622",
+    "topic_ids": [
+      "learning_skill",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer med finsnickare belyser hur yrkeskunnande utvecklas genom utbildning, praktiskt arbete och kollegialt samspel."
+  },
+  {
+    "id": "c18fa2558f899ebb8bf0bc561bf3b100ea0ae02b9e387964cf829589b9b98f9b",
+    "topic_ids": [
+      "wellbeing",
+      "teacher_identity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lärare och rektorer beskriver incidenter, trygghet och organisatoriskt stöd i slöjdundervisningens verktygsnära miljö."
+  },
+  {
+    "id": "1c219c6ba621d717cc5a4f6c24030ab856d994333ba78e282141ba0fe15e0bb8",
+    "topic_ids": [
+      "learning_spaces",
+      "inclusion"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lärarintervjuer i slöjdsalar och fotografier används för att undersöka rummets utformning, säkerhet och handlingsutrymme."
+  },
+  {
+    "id": "c9190cafcb73d3e3ae3c7aef74fd5fe891f4fb000658cc49ecf0bf6e27a84651",
+    "topic_ids": [
+      "sustainability",
+      "repair_reuse",
+      "curriculum"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lärarintervjuer kopplar hållbar slöjdundervisning och återbruk till resurser och önskemål inför kommande kursplan."
+  },
+  {
+    "id": "4e983155e883d0d1f0686ca59ea16a015c7fb8238f5d83e942b52df0f5f8fd22",
+    "topic_ids": [
+      "teacher_identity",
+      "embodiment",
+      "reflection"
+    ],
+    "work_forms": [
+      "artistic_practice"
+    ],
+    "evidence_sv": "Självbiografiska processportföljer från eget bild- och slöjdarbete används för att utforska lärarblivande och professionellt kunnande."
+  },
+  {
+    "id": "a0627d86f0f8ab9d9841cf2f66bed6dccec782885f46277bd672681e699a777c",
+    "topic_ids": [
+      "ai",
+      "sustainability",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Filmade elevprocesser i ett mediekonstprojekt analyseras för att undersöka samarbete med generativ AI och uttryck för hållbarhet."
+  },
+  {
+    "id": "beae2bf68a9ac58af09d39672d4e85ceeaf808fab56f0c0b18d47201d7b43e15",
+    "topic_ids": [
+      "digital_tools",
+      "learning_skill"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Dagböcker och inspelningar från XR-workshoppar belyser slöjdlärarstudenters erfarenheter av teknik, rumsligt tänkande och belastning."
+  },
+  {
+    "id": "f39f31c6e81c3130cee15f2ca2bd847dc1405a7021b357460747e0cac9da9350",
+    "topic_ids": [
+      "ai",
+      "creativity",
+      "visual_media"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Filmade elevprocesser och AI-instruktioner används för att undersöka gemensamt idéarbete och kritisk granskning av genererade förslag."
+  },
+  {
+    "id": "b4963f6aedb4824022747e1649952069567156373de9c8af323da7f7daa87227",
+    "topic_ids": [
+      "materials"
+    ],
+    "work_forms": [
+      "historical_material"
+    ],
+    "evidence_sv": "Växtfärgade ullprover genomgår materialtester för att kartlägga gula nyanser och deras ljus- och tvättbeständighet."
+  },
+  {
+    "id": "56cc8e80f8d60b33320858e338e3a824c772eef268a8848977c55b0e850fff1c",
+    "topic_ids": [
+      "inclusion",
+      "learning_skill",
+      "learning_spaces"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Studentintervjuer undersöker hur ekonomi, tid och verkstadstillgång begränsar eller stödjer utvecklingen av slöjdkunnande."
+  },
+  {
+    "id": "6c3c7bbae64a11523f8cb2bf790847cc9313efd9fc3e5bcd2b749c1b8454bc83",
+    "topic_ids": [
+      "sustainability",
+      "repair_reuse"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Studenters essäsvar analyseras för att urskilja uppfattningar om hållbarhetsundervisning, återbruk och ansvarsfull konsumtion."
+  },
+  {
+    "id": "5ab8259ca01d7e296a0c51a02c3f8161f821c5facbe036908b333f010bf8151f",
+    "topic_ids": [
+      "motivation",
+      "heritage"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Enkätsvar från pensionärer belyser skolslöjdsminnen och deras upplevda samband med fortsatt slöjdintresse."
+  },
+  {
+    "id": "a18688f1da240d6a79d6338531988087b18ae8f3f61e0b0ded4b19cb032245dc",
+    "topic_ids": [
+      "heritage",
+      "place_community",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lärare och slöjdare besvarar enkäter om samisk slöjdkultur, kulturöverföring och samarbete i grundskolans undervisning."
+  },
+  {
+    "id": "2f1bbb73dd115b350efd6129ab4fd008a6a4473d7a0ab887217deadc2bf7b9ad",
+    "topic_ids": [
+      "inclusion"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Undervisningsböcker och webbresurser analyseras för att granska vilket stöd de ger till differentierad slöjdundervisning."
+  },
+  {
+    "id": "7ee58a06c9efef221f2c63f6e18238b5dcadb209c0a86e0b0f4943d8c87f0dea",
+    "topic_ids": [
+      "wellbeing",
+      "teacher_identity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Öppna och slutna lärarenkäter används för att kartlägga erfarenheter av första hjälpen och fortbildningsbehov i slöjd."
+  },
+  {
+    "id": "f10b68a67ab2dbc343be580605302705a6409dc8875cb94e10dcb56f7d8863ee",
+    "topic_ids": [
+      "heritage",
+      "place_community",
+      "learning_skill"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer inom en båtbyggarkurs belyser kulturöverföring, lokala traditioner och gemensamt lärande."
+  },
+  {
+    "id": "6870534b73ef7f64a02af1e37bc9b3c6cf647523060df25b279ca2d0e2dec923",
+    "topic_ids": [
+      "learning_skill",
+      "materials"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lärarintervjuer behandlar elevers rumsliga tänkande och stöd genom modellering och handledning i teknisk slöjd."
+  },
+  {
+    "id": "9237d54850e2f3a21a6d79e5ac2cc4a6496e6093adcdcd12accd11d2f39bca11",
+    "topic_ids": [
+      "teacher_identity",
+      "materials",
+      "learning_skill"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Studentenkäter undersöker uppfattningar om multimateriell slöjd och utbildningens stöd för ämneskunnande och lärarberedskap."
+  },
+  {
+    "id": "e6a1dc49141aa8ad5becc1c32761c82dd8ab0893c3bc8e5b9073b715b6e256e8",
+    "topic_ids": [
+      "teacher_identity",
+      "research_knowledge",
+      "reflection"
+    ],
+    "work_forms": [
+      "artistic_practice"
+    ],
+    "evidence_sv": "Forskarens egna erfarenhetsspår bearbetas med en utvecklad konstbaserad metod för att utforska vuxenutveckling och konstpedagogiskt tänkande."
+  },
+  {
+    "id": "78ab7248ab837cfa175eb14db5e48ce78d8617185efaff4d04149dc14a08c703",
+    "topic_ids": [
+      "wellbeing",
+      "creativity"
+    ],
+    "work_forms": [
+      "artistic_practice"
+    ],
+    "evidence_sv": "Egna erfarenheter, akvareller och anteckningar bearbetas genom fiktiva dialoger för att undersöka tvångssyndromets relation till konstnärlig praktik."
+  },
+  {
+    "id": "f19213254b250fab4a770d9c8903ee2e707b0d802e77b3923b2a3897e1a5e524",
+    "topic_ids": [
+      "wellbeing",
+      "embodiment",
+      "teacher_identity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Autoetnografiska dagboksobservationer av eget pedagogiskt samspel används för att undersöka traumamedvetenhet och pedagogisk kärlek."
+  },
+  {
+    "id": "7e3f4f67f185852fb346e720aaddb827501bf096770b3069f9a25f0c08403fa1",
+    "topic_ids": [
+      "ai",
+      "materials",
+      "research_knowledge"
+    ],
+    "work_forms": [
+      "artistic_practice"
+    ],
+    "evidence_sv": "Egen skulpturpraktik och reflekterande dokumentation undersöker konstnärligt lärande i mötet mellan keramik och generativ AI."
+  },
+  {
+    "id": "01af22b462b311eeb97a4f06fdf73e19a2d6e22fdcccdaf18d4627aa75876dd4",
+    "topic_ids": [
+      "inclusion",
+      "visual_media",
+      "language"
+    ],
+    "work_forms": [
+      "empirical",
+      "development"
+    ],
+    "evidence_sv": "Konstbaserade uppgifter och gruppdiskussioner med medforskare undersöker hur fotografier kan stödja lättillgänglig kommunikation."
+  },
+  {
+    "id": "e946cfa92a202c173bd96ee18748a3fffe141d7d79400f2746a1229a88687abe",
+    "topic_ids": [
+      "inclusion",
+      "embodiment",
+      "museum"
+    ],
+    "work_forms": [
+      "artistic_practice"
+    ],
+    "evidence_sv": "Ett autoetnografiskt performance- och videoverk används för att utforska institutionell vithet, kroppslig tillhörighet och rumslig makt."
+  },
+  {
+    "id": "6b513cc096b9ab6f13d6e45259507a1b25ee588f272f1bbb5ada35ec09693c65",
+    "topic_ids": [
+      "place_community",
+      "nature",
+      "reflection"
+    ],
+    "work_forms": [
+      "artistic_practice"
+    ],
+    "evidence_sv": "Upprepade vandringar, fotografier och poetiska anteckningar används för att undersöka förändrade relationer till en vardaglig plats."
+  },
+  {
+    "id": "46ce285d4c1b35ed843252da97e4ac1260be53258770ea3eb9d3a7d7ff4ca8db",
+    "topic_ids": [
+      "wellbeing",
+      "curriculum"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Öppna elevsvar används för att undersöka gymnasiestuderandes förståelse av välbefinnandekompetens i bildämnets läroplan."
+  },
+  {
+    "id": "9c21e5503427036e7325875115447b7f9e2fc891bedfec5b7e55674ec36ac59f",
+    "topic_ids": [
+      "wellbeing",
+      "motivation",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer med vuxenstuderande belyser slöjdutbildningens betydelser för välmående, skapande och sociala relationer."
+  },
+  {
+    "id": "1716b7f29f21a0d11659450d9a956aa88abd173e898f62ee2ec75135a1ca4ff3",
+    "topic_ids": [
+      "digital_tools",
+      "creativity",
+      "motivation"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Bildlärare intervjuas om hur digitala och analoga verktyg förenas med kreativitet och motivation i undervisningen."
+  },
+  {
+    "id": "da60035ce0d3df9315a704c516ae865c4c446944931134904d02a33111dbb2de",
+    "topic_ids": [
+      "digital_tools",
+      "teacher_identity",
+      "curriculum"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lärarintervjuer belyser digitaliseringens möjligheter och hur kompetens, ämnesstatus och organisatoriska resurser påverkar genomförandet."
+  },
+  {
+    "id": "e942e8f0fd49a1a13281e76cb38644ed32fc0a4effb02d63be9a8484a4962f95",
+    "topic_ids": [
+      "curriculum",
+      "teacher_identity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer undersöker bildlärares erfarenheter av läroplansskiften och deras förberedelser inför Gy25."
+  },
+  {
+    "id": "9c388c107105429fd7da37725bda99522d6d702b145196bf4d8efdefa42fa35d",
+    "topic_ids": [
+      "materials",
+      "teacher_identity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer med bildlärare belyser materialtillgång, ekonomiska begränsningar och professionellt handlingsutrymme i undervisningen."
+  },
+  {
+    "id": "38947324ded17dd0c39f8ebc58add8132b5496221e8fb8e5c9a2cc97a318e1ef",
+    "topic_ids": [
+      "assessment_feedback",
+      "motivation",
+      "creativity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "En teckningsworkshop och elevsamtal används för att undersöka hur beröm och kritik upplevs under skapande."
+  },
+  {
+    "id": "5258f64f8c71c6eee89feb394985b96d7def67973e0ee964fb5eb0cdf7eb2b63",
+    "topic_ids": [
+      "creativity",
+      "reflection"
+    ],
+    "work_forms": [
+      "artistic_practice",
+      "empirical"
+    ],
+    "evidence_sv": "Egen måleriprocess och intervjuer med elever och lärare används för att utforska inspiration och steget till skapande."
+  },
+  {
+    "id": "b29e67238c46ee47e1ac088fdc30730565a44f12c6f33d107b0ee129258fad99",
+    "topic_ids": [
+      "curriculum",
+      "teacher_identity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lärarintervjuer undersöker synen på statlig läromedelsgranskning och spänningen mellan gemensamma resurser och professionell självständighet."
+  },
+  {
+    "id": "96f7700bfecfe64ba436b71d2db649b7caa907000f3692a9ca4ac13451196e0b",
+    "topic_ids": [
+      "motivation",
+      "learning_skill",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Elevgruppsintervjuer belyser hur praktiskt kunnande, meningsfulla uppgifter och samspel formar upplevelser av slöjd."
+  },
+  {
+    "id": "cafa1e85f12c6f794a41de73ec792798318ee2236ade907b5b319ec878abc8d0",
+    "topic_ids": [
+      "materials",
+      "nature",
+      "heritage"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer med naturfärgare undersöker färgkällor och betydelser kopplade till natur, tradition och framtidsföreställningar."
+  },
+  {
+    "id": "c930e11ea7ab04962f799f652b06128fc3fba7218a44c53e06abea94fd9ae83f",
+    "topic_ids": [
+      "heritage",
+      "materials"
+    ],
+    "work_forms": [
+      "empirical",
+      "historical_material"
+    ],
+    "evidence_sv": "Personalintervjuer och jämförelser av historiska och moderna smycken används för att undersöka kulturarvets omformning."
+  },
+  {
+    "id": "e759fbfa00efcc4fd9b90cc7b32cb49b6f953e84da5f79774350d5bed5d4ded8",
+    "topic_ids": [
+      "sustainability"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Kommentarer i en offentlig nätdiskussion analyseras för att undersöka förväntningar på inhemskt mode och spänningar kring ansvarsfull konsumtion."
+  },
+  {
+    "id": "cd155e9ba4a1c212f92a18e0594b4b8971967dbe30d7167b0215fec488c27dc4",
+    "topic_ids": [
+      "materials",
+      "repair_reuse"
+    ],
+    "work_forms": [
+      "historical_material"
+    ],
+    "evidence_sv": "Textilprover färgade med rödlöksskal testas för att undersöka processförhållandens betydelse för färgbeständighet."
+  },
+  {
+    "id": "0055c5766752809db389e0a0704a3faf296a361a9bbafd5c0132cb9fb1a6cb8d",
+    "topic_ids": [
+      "repair_reuse",
+      "sustainability",
+      "wellbeing"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Studenters texter och fotografier analyseras för att undersöka emotionell anknytning och omsorg vid klädlagning och vård."
+  },
+  {
+    "id": "4dcdc6ef33b3a49f30c3c63273eb776ce98ea493567f8e1aa5a73d243c1eaaf2",
+    "topic_ids": [
+      "collaboration",
+      "motivation"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "En lärarenkät belyser erfarenheter av bilduppgifter med mottagare och sammanhang utanför klassrummet."
+  },
+  {
+    "id": "f47b1c64be36ed8bdf98cc394fe554a9082ca9ec07afeb9e792b608317bb6957",
+    "topic_ids": [
+      "learning_skill",
+      "creativity",
+      "reflection"
+    ],
+    "work_forms": [
+      "empirical",
+      "artistic_practice"
+    ],
+    "evidence_sv": "Egna mönsterprocesser och observationer av barns arbete används för att undersöka kunnande och svårigheter i mönsterformgivning."
+  },
+  {
+    "id": "c1634b87772721a73d1327cbb65d3dfc0370048850493895ea96d30d5b24f0cb",
+    "topic_ids": [
+      "wellbeing",
+      "teacher_identity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer undersöker bildlärares erfarenheter av stress och hur de förstår hantering i relation till arbetsvillkor."
+  },
+  {
+    "id": "772e006b77e586336789201eb7fd17541353e6d0e25d193cc919b9d5ea6d8124",
+    "topic_ids": [
+      "creativity",
+      "assessment_feedback"
+    ],
+    "work_forms": [
+      "empirical",
+      "artistic_practice"
+    ],
+    "evidence_sv": "Pedagogintervjuer och gestaltande arbete utforskar barns tillit till bildskapande samt betydelser av normer och återkoppling."
+  },
+  {
+    "id": "927de83a076228f77afbc48bf43b6fcf3e18b9d84eb28265fed372a97d967505",
+    "topic_ids": [
+      "creativity",
+      "wellbeing",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Personalintervjuer undersöker skapande verksamheters innehåll och upplevda betydelser för relationer och självkännedom inom kriminalvården."
+  },
+  {
+    "id": "226fe9f1a92d411fc8a6b5fee87598d73ec79afc44bc16ad3c75052d8e719378",
+    "topic_ids": [
+      "language",
+      "inclusion",
+      "visual_media"
+    ],
+    "work_forms": [
+      "empirical",
+      "development"
+    ],
+    "evidence_sv": "Observationer, workshoppar och lärarintervjuer kombineras med utveckling av pictogram för att undersöka bildkommunikativt stöd."
+  },
+  {
+    "id": "8e9b1a74dcf7a58b211a00b9054a1846ff441bc328c85b9d0dbe5ee0e92e9544",
+    "topic_ids": [
+      "inclusion",
+      "materials",
+      "embodiment"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Fokusgrupper med verktygselicitering belyser vänsterhäntas erfarenheter av högeranpassade skolredskap över generationer."
+  },
+  {
+    "id": "4fe96021dcfdc5571e47943ab5bc08c355e3e8947ece10c18f56c8d71342777b",
+    "topic_ids": [
+      "curriculum",
+      "teacher_identity",
+      "language"
+    ],
+    "work_forms": [
+      "empirical",
+      "development"
+    ],
+    "evidence_sv": "Lärarintervjuer analyseras diskursivt och besvaras med en handledningsprototyp för att utforska läromedelsbegreppets gränser."
+  },
+  {
+    "id": "1e4246bcff3d37c2cddd7e7c1bed03673167e3228ff07d8f206f37f9ada76d46",
+    "topic_ids": [
+      "visual_media",
+      "inclusion",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Observationer och intervjuer kring deltagarnas filmarbete undersöker mediekompetens och möjligheter till demokratiskt deltagande i daglig verksamhet."
+  },
+  {
+    "id": "d9162f5bc3339eb2b3f6cbc947d79dff7be36e3027f169a6353f903661e6a912",
+    "topic_ids": [
+      "materials",
+      "heritage",
+      "learning_skill"
+    ],
+    "work_forms": [
+      "historical_material"
+    ],
+    "evidence_sv": "Historiska lappmönster återskapas och jämförs för att undersöka tillverkningsmoment och olika slags praktiskt kunnande."
+  },
+  {
+    "id": "9507135c962553c19c4afe247a1b786c54c371a965395dcb88dd41855e5bfeea",
+    "topic_ids": [
+      "repair_reuse",
+      "materials",
+      "sustainability"
+    ],
+    "work_forms": [
+      "historical_material",
+      "development"
+    ],
+    "evidence_sv": "Experiment med tygrester utvecklar textila material och undersöker bearbetningsförmåga, hållfasthet och återvinningsbarhet."
+  },
+  {
+    "id": "7b93a397acb5984f3327869b8fc305d95ee2c9083d7cea6aad9d5bf532b795bc",
+    "topic_ids": [
+      "repair_reuse",
+      "materials",
+      "creativity"
+    ],
+    "work_forms": [
+      "historical_material",
+      "development"
+    ],
+    "evidence_sv": "Tillverkning av askar med trä- och metallspill används för att pröva återbruk och kreativitet inom begränsade materialvillkor."
+  },
+  {
+    "id": "b4958284cca184c1666abfa28ba039a76067b5399f8a2487b70cabfad7eeaf6f",
+    "topic_ids": [
+      "heritage",
+      "materials",
+      "learning_skill"
+    ],
+    "work_forms": [
+      "historical_material"
+    ],
+    "evidence_sv": "Historiska verktyg rekonstrueras och används för borsttillverkning för att undersöka kunnande i handling."
+  },
+  {
+    "id": "0466081c9a91f486aec1540c9bef229f4c458578da5074d70a168617d88f7b3f",
+    "topic_ids": [
+      "place_community",
+      "heritage",
+      "nature"
+    ],
+    "work_forms": [
+      "empirical",
+      "development"
+    ],
+    "evidence_sv": "Intervjuer och multimodal dokumentation följer konstbaserade forskningscykler om nordliga ekokulturer och plats- och materialbaserat samarbete."
+  },
+  {
+    "id": "23d32365241f8e36ebd91a6236cb85715a664e4eff364b8f455fa70d60e3dcc5",
+    "topic_ids": [
+      "learning_skill",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Observationer och fotoeliciterade deltagarintervjuer undersöker lärande och dialog i en analog och experimentell kameraklubb."
+  },
+  {
+    "id": "2170e12417997556198a99e15caf888b0287e79992f3df197cae15313e13dd4f",
+    "topic_ids": [
+      "wellbeing",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical",
+      "development"
+    ],
+    "evidence_sv": "Tjänstedesignuppgifter, portfolior och enkäter används för att undersöka gymnasiestuderandes utformning av emotionell fostran genom bild."
+  },
+  {
+    "id": "a48ecfb76fda804cbdf9fe22511ca78cd5af2c0a31c8b73b02cc2f3015a4bbd1",
+    "topic_ids": [
+      "nature",
+      "learning_skill"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lektionsobservationer och intervjuer används för att undersöka integrationen mellan bildkonst och omgivningslära i en Steinerklass."
+  },
+  {
+    "id": "c22832645543a1c01c1f5e0d702295153995de4d2edfd9af3a329dbe4d1a73e9",
+    "topic_ids": [
+      "nature",
+      "wellbeing"
+    ],
+    "work_forms": [
+      "empirical",
+      "development"
+    ],
+    "evidence_sv": "Deltagardagböcker och workshopdokumentation används i konstbaserat utvecklingsarbete för att utforska naturkontakt och välbefinnande."
+  },
+  {
+    "id": "34cbbbd2f21dd4d268d19ad1daca517b4fcb504f906edb7ee239666632d37199",
+    "topic_ids": [
+      "collaboration",
+      "wellbeing"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Elevformulär används för att undersöka vänskap och socialt samspel på högstadiets bildlektioner."
+  },
+  {
+    "id": "ae7c6bd42d6dc11f0d32a8c5caa8555a26a5e67c7a633921770095ea27e62640",
+    "topic_ids": [
+      "gender_norms",
+      "visual_media"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Elevteckningar analyseras tematiskt för att undersöka åttondeklassares föreställningar om tatuerade människor."
+  },
+  {
+    "id": "8b08aa602a1347bae3b76c0356f1332a0c7fd76331ce0baa9928336962e2b700",
+    "topic_ids": [
+      "wellbeing",
+      "creativity"
+    ],
+    "work_forms": [
+      "empirical",
+      "development"
+    ],
+    "evidence_sv": "Elevarbeten, portfolior och enkäter från undervisningspraktik används för att utforska självkänsla genom bildskapande."
+  },
+  {
+    "id": "dd52c4b4fae42735562658d0f12e14943e8067d7c83768bcd21b6c0d01dacb5c",
+    "topic_ids": [
+      "embodiment",
+      "wellbeing",
+      "sustainability"
+    ],
+    "work_forms": [
+      "artistic_practice"
+    ],
+    "evidence_sv": "Forskarens eget handarbetsprojekt och dess erfarenheter utgör material i ett konstnärligt utforskande av sinneskänslighet och välbefinnande."
+  },
+  {
+    "id": "5f0846a28315bcab554f739e51f81d99a2fe7f10c67a4a636f536c41146c34d9",
+    "topic_ids": [
+      "digital_tools",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical",
+      "development"
+    ],
+    "evidence_sv": "Konstbaserade distansuppgifter utvecklas genom analys av instruktioner, deltagaralster och responsenkäter i en internationell högskolekurs."
+  },
+  {
+    "id": "aba98e9cc67a2c0b9685a55c70fa54255a481f603ad306020f4b027c4e0a2f7c",
+    "topic_ids": [
+      "curriculum",
+      "digital_tools",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Enkätmaterial belyser slöjdlärares framtidsföreställningar om teknik, multimaterialitet och gemensam undervisning."
+  },
+  {
+    "id": "0b92b7242418bb71738e67e2b46df3768ad83805041cceec51979c446b6c96c5",
+    "topic_ids": [
+      "motivation",
+      "inclusion"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Retrospektiva intervjuer undersöker hur personer med erfarenhet av ungdomsbrott tillskriver praktiska och konstnärliga skolämnen betydelse."
+  },
+  {
+    "id": "982796db9d0e02b3aefa50b1e9320aa77dbb392fc954df3af096d21d7bcf70ad",
+    "topic_ids": [
+      "heritage",
+      "materials",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer med slöjdaktivister belyser traditionella färdigheter och textilmaterial som resurser för samhälleligt uttryck."
+  },
+  {
+    "id": "f3facabd34ca9bc7ad2dafe29e44601f3b294512274d4b6b73e59efcfcfca8e1",
+    "topic_ids": [
+      "collaboration",
+      "motivation",
+      "learning_skill"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Observationer och elevsvar från en byggverkstad används för att undersöka gemensamt lärande och meningsfullhet i slöjd."
+  },
+  {
+    "id": "637bd15b3d0942662fbdf174fb1951a9220a4bd493455d3aca9c2cbcc07f8a85",
+    "topic_ids": [
+      "curriculum",
+      "teacher_identity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "En lärarenkät undersöker hur elevintressen, styrdokument och resursvillkor påverkar planering av slöjduppgifter."
+  },
+  {
+    "id": "ba2b943381a745d7b2303e10f5c9a29b06af3af9a320197093ab9687251a7a1e",
+    "topic_ids": [
+      "heritage",
+      "materials"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer med en skomakarmästare utforskar hur traditionella skor förenar kulturarv, materialkunnande och samtida yrkesvillkor."
+  },
+  {
+    "id": "be07a17486d0548eecd432c39649dbed223737e1df2fd6c868a89c5f0c6cd391",
+    "topic_ids": [
+      "wellbeing"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer med idrottare undersöker handarbetets upplevda betydelse för avkoppling och mental återhämtning i vardagen."
+  },
+  {
+    "id": "909ab267742195084d11933c14b53def211712f45d31ed23c93b591d42d6a8a1",
+    "topic_ids": [
+      "learning_spaces",
+      "curriculum",
+      "teacher_identity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer och observationer undersöker hur bildlärare omsätter riktlinjer om visuella störningar i bildsalens praktik."
+  },
+  {
+    "id": "57a64152805b1021226816b85462675b2df1c3988acb7200d7d87f8f4ea61928",
+    "topic_ids": [
+      "curriculum",
+      "visual_media",
+      "heritage"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lärarintervjuer belyser val av kulturella förebilder och överväganden kring en nationell kulturkanon i gymnasiets bildundervisning."
+  },
+  {
+    "id": "2c76d5506947872c19bd70ccaa223a405ede1aa3b250c1b66876b4d107883c6e",
+    "topic_ids": [
+      "teacher_identity",
+      "curriculum"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer med gymnasielärare utforskar professionell autonomi och handlingsutrymme inom läroplanens ramar."
+  },
+  {
+    "id": "9e0daf3067ee9c5fe6e45f2859e7e6ce1c6ea6bc4e155f21ec05ba835bf2858b",
+    "topic_ids": [
+      "heritage",
+      "curriculum"
+    ],
+    "work_forms": [
+      "empirical",
+      "historical_material"
+    ],
+    "evidence_sv": "Läroplansgenomgång och textilslöjdlärarenkäter undersöker hur kulturella uttryck definieras och omsätts i undervisning."
+  },
+  {
+    "id": "2a873f08d627e04e010a244c362e8c18d87ef7ec30a2e6fc69a8487f94d17474",
+    "topic_ids": [
+      "reflection",
+      "curriculum",
+      "assessment_feedback"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lärarintervjuer belyser hur planering och reflektion prioriteras och ges betydelse vid bedömning i slöjd."
+  },
+  {
+    "id": "195858ea6affbc030d5fd6665636175068acd7ddceb13ea74ae44fdd8723b435",
+    "topic_ids": [
+      "collaboration",
+      "place_community"
+    ],
+    "work_forms": [
+      "empirical",
+      "development"
+    ],
+    "evidence_sv": "Dokument och gruppdiskussioner inom ett konstnärskollektiv används för att utforska en genomförd demokratisk praktik."
+  },
+  {
+    "id": "bf72775bdaeea1918b3938ce6e4c5baf111f27b23e02187e21802ad8e90bbf56",
+    "topic_ids": [
+      "sustainability",
+      "nature",
+      "embodiment"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Bildlärarintervjuer undersöker hur ekosocial bildning omsätts genom ämnesövergripande skapande och kroppsliga naturmöten."
+  },
+  {
+    "id": "4bb4b41441de67ce6243b5de586ac37b530dfd63fd83edaf835b93c6069fb3f9",
+    "topic_ids": [
+      "motivation",
+      "collaboration",
+      "embodiment"
+    ],
+    "work_forms": [
+      "empirical",
+      "development"
+    ],
+    "evidence_sv": "Tre spelifierade ljusmålningsverkstäder dokumenteras för att undersöka motivation, rörelse och gemenskap i konstpedagogik."
+  },
+  {
+    "id": "9b8cf0aede971dab942c4eefaf8762842c34f75633cfdbb0f73ebd874d73238a",
+    "topic_ids": [
+      "inclusion",
+      "teacher_identity",
+      "wellbeing"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Biografiska intervjuer belyser neurodivergenta bildpedagogers yrkesidentitet, strategier och strukturella arbetsvillkor."
+  },
+  {
+    "id": "74be0b20bf1a1a9cdd052332156c1c9d0a5f72439a7cfde5fda9aed53998100e",
+    "topic_ids": [
+      "learning_skill",
+      "language"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lärarintervjuer undersöker matematiska svårigheter och möjligheter till ämnesintegrering i slöjdens praktiska arbete."
+  },
+  {
+    "id": "2540efef35bc235d7a41ad66e63269e07a89db4c9dbb3e37618e6df2982465b2",
+    "topic_ids": [
+      "motivation",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Elevfokusgrupper undersöker motivation, meningsfullhet och inflytande inom bildämnets uppgifter."
+  },
+  {
+    "id": "79209479894d28cc155af450000dcbd08154cd08cf282b23645faa612772aa8b",
+    "topic_ids": [
+      "ai",
+      "visual_media",
+      "teacher_identity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer med AI-användande bildlärare belyser planering, genererade bilder och möjligheter till kritiska bildsamtal."
+  },
+  {
+    "id": "013fd7d716a8c438afa432969e7799c37916612676c38fca1b404c417ff3518d",
+    "topic_ids": [
+      "creativity",
+      "assessment_feedback"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer med visuell elicitering undersöker gymnasieelevers upplevelser av kreativa processer och hur dessa bedöms."
+  },
+  {
+    "id": "46aaf7598fc3af1c41c9e7ee091d0176a9895db00f03d89e7671e7b8c90b4ae9",
+    "topic_ids": [
+      "wellbeing",
+      "creativity"
+    ],
+    "work_forms": [
+      "empirical",
+      "artistic_practice"
+    ],
+    "evidence_sv": "Föräldraintervjuer och eget bildskapande bearbetas i en a/r/tografisk process om skolans bemötande av barn i sorg."
+  },
+  {
+    "id": "11ff5d3abfd99963d43614b5cb79d5dd3912caeae219ba8ab82214dcc6be1518",
+    "topic_ids": [
+      "language",
+      "visual_media",
+      "reflection"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lärarintervjuer undersöker hur bildsamtal och gemensamma begrepp kan synliggöra erfarenheter och stödja reflektion i skapande."
+  },
+  {
+    "id": "6f741db9e83bb236b792190b6bdb1e854c6e020011339a671a5bf515690be669",
+    "topic_ids": [
+      "reflection",
+      "assessment_feedback",
+      "curriculum"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer med slöjdlärare undersöker tolkningar av reflektion och resonemang samt deras plats i undervisning och bedömning."
+  },
+  {
+    "id": "ac9006fe98cab927f311173670727990ff2f792903632e3d021e92fc4a9c8461",
+    "topic_ids": [
+      "inclusion",
+      "language",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Slöjdlärares intervjuberättelser analyseras diskursivt för att undersöka föreställningar om nyanländas kommunikation och deltagande."
+  },
+  {
+    "id": "d943098978b0d3023cad44a807007d36e1d490b5d4ff4ffc6c73268488ad843b",
+    "topic_ids": [
+      "inclusion",
+      "language"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lektionsobservationer och lärarintervjuer undersöker anpassning av instruktioner och bildstöd för andraspråkselever."
+  },
+  {
+    "id": "425896fa4dd5ef28f812e4fad13453f2fd6c8bfa6d1b4431d79dc5ec407918c9",
+    "topic_ids": [
+      "learning_spaces",
+      "nature"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lärarintervjuer belyser erfarenheter av utomhuspedagogik och de plats- och planeringsvillkor som formar slöjdundervisningen."
+  },
+  {
+    "id": "75e31e1a13890e7e69fc4e565cb3f3097a48cf3e5b72debca774b7e0d809d27c",
+    "topic_ids": [
+      "teacher_identity",
+      "learning_skill"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "En enkät med fritextsvar undersöker hur slöjdlärare förklarar undervisningshandlingar genom hantverksmässig och didaktisk kompetens."
+  },
+  {
+    "id": "bb0b0ce9f19edf5996a0beea88681330c67b3dcf63dd078205394a02b8b7e79f",
+    "topic_ids": [
+      "gender_norms",
+      "inclusion",
+      "creativity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "En fokusgrupp och enkät belyser queera personers retrospektiva erfarenheter av genusnormer och möjligheter i skolslöjd."
+  },
+  {
+    "id": "e9401a0cb5bb574793b4cca1c622c882cdf3c01abcc1187ee6bfbc04ee463006",
+    "topic_ids": [
+      "teacher_identity",
+      "reflection"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Studenters reflektionstexter analyseras för att undersöka läraridentitetens utveckling under en avslutande slöjdpraktik."
+  },
+  {
+    "id": "3c5e1ece97fb0e01f97a0a6566881ec271febb8eb0ff0c8e04ef9eb11cb02c28",
+    "topic_ids": [
+      "heritage",
+      "materials"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Fältanteckningar, intervjuer och filmer av hantverksarbete undersöker hur en färgningstradition omformas och värderas över tid."
+  },
+  {
+    "id": "dec5187849ab09991a058440507c9b512c304c7316a65fc6ef971621f4fd9226",
+    "topic_ids": [
+      "sustainability",
+      "motivation"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "En elevenkät analyseras statistiskt för att undersöka samband mellan hållbarhetsvärderingar, slöjdattityder och bakgrundsfaktorer."
+  },
+  {
+    "id": "ebb718974d0d8165de20dcfdc21b48602946ff0fa9b362e904a3a5310dda4ec6",
+    "topic_ids": [
+      "wellbeing",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Handledarintervjuer belyser slöjdens upplevda betydelser för äldreomsorgens skapande och sociala verksamhet."
+  },
+  {
+    "id": "3d0e94c1759d9929583f9283f9f1113b3b2a55a8d38ef723597cc4b7698b94a5",
+    "topic_ids": [
+      "heritage",
+      "gender_norms",
+      "materials"
+    ],
+    "work_forms": [
+      "historical_material"
+    ],
+    "evidence_sv": "Tre romaners slöjdbeskrivningar analyseras historiskt och diskursivt för att undersöka vardagspraktik, status och könade föreställningar."
+  },
+  {
+    "id": "e210703305174ebdd1d18738df9c502fd6467f9e38ed965dd44957780d9c8be4",
+    "topic_ids": [
+      "repair_reuse",
+      "materials",
+      "creativity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Skulpturworkshoppar och fotoeliciterade samtal används för att utforska estetiska lärprocesser med återbrukade material."
+  },
+  {
+    "id": "c1eac13815744fe7086e48ecc889f1d68d3c03f2ccf201ec72ab8fb355958f92",
+    "topic_ids": [
+      "visual_media",
+      "creativity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Graffitimålares intervjuer och visuella material används för att undersöka tags som uttryck för identitet och tillhörighet."
+  },
+  {
+    "id": "ce340b88b14329372cfbe20d6973dd5bd2826740b49c2700f06a619874a5c08a",
+    "topic_ids": [
+      "materials",
+      "creativity"
+    ],
+    "work_forms": [
+      "empirical",
+      "development"
+    ],
+    "evidence_sv": "En workshop med varierade bildunderlag följs genom observationer och intervjuer för att pröva materialvariationens pedagogiska möjligheter."
+  },
+  {
+    "id": "f2cda72f329056f01efa2265e0a42adddff1905b9d59f91080f8684f1e67a473",
+    "topic_ids": [
+      "visual_media",
+      "digital_tools"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Elevfokusgrupper undersöker förståelse av algoritmer och sätt att orientera sig i sociala mediers bildflöden."
+  },
+  {
+    "id": "3d22b3b1690a5fc723218a34d0a42fa760760b03629de02f3d913cf620764f29",
+    "topic_ids": [
+      "visual_media"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Ett urval av skolors Tiktokvideor analyseras semiotiskt och diskursivt för att undersöka skolmarknadsföringens visuella kommunikation."
+  },
+  {
+    "id": "6fa9936a349c01660171415aa33bee36987d7c8f4eef8d744fdb0415290228db",
+    "topic_ids": [
+      "visual_media",
+      "place_community",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Fotoeliciterade fokusgrupper belyser ungdomars tal om reklam och graffiti samt möjligheter att påverka offentliga miljöer."
+  },
+  {
+    "id": "8f0cc2127129222338fe19539896e7257bb848c58259f538850c895ba02764f1",
+    "topic_ids": [
+      "learning_skill",
+      "curriculum",
+      "digital_tools"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lärarintervjuer undersöker uppfattningar om elevers handlag och bildämnets historiska förändringar och framtid."
+  },
+  {
+    "id": "9fd9cc3558bcf9ac2ddac1f06a5e96981a1ca0f57d4a365e8e76d4eeaa6b34c3",
+    "topic_ids": [
+      "motivation",
+      "inclusion"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Ungdomsintervjuer analyseras för att undersöka hur trygghet, tillhörighet och sociala villkor formar val av estetisk utbildning."
+  },
+  {
+    "id": "9ea392bb0e198be7b7c3c3850c9396900550d4c835ad45b66eb3e3bfc089b058",
+    "topic_ids": [
+      "inclusion",
+      "visual_media",
+      "place_community"
+    ],
+    "work_forms": [
+      "empirical",
+      "artistic_practice"
+    ],
+    "evidence_sv": "Lärarintervjuer, konstnärspraktiker och en egen konstfilm undersöker interkulturella perspektiv och frågor om plats och identitet."
+  },
+  {
+    "id": "6d996db08cae036130ef5f843d21b571013716c9532fd9a6299384315ae45dbc",
+    "topic_ids": [
+      "ai",
+      "teacher_identity"
+    ],
+    "work_forms": [
+      "empirical",
+      "development"
+    ],
+    "evidence_sv": "AI-genererade slöjdplaneringar granskas av pedagoger och utvecklas vidare genom en avgränsad återkopplingsprocess."
+  },
+  {
+    "id": "4291983a0e018bc1113ca7322081a607c4b318879bc0b206da34c7da449d9589",
+    "topic_ids": [
+      "inclusion",
+      "embodiment",
+      "learning_skill"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Jämförda situationer med och utan virkning används för att undersöka upplevd koncentration och lyssnande."
+  },
+  {
+    "id": "bac9ac50d55d815dcbcd5f759b41ef765cfab13b47ad98d3b6e8ccddea094dfb",
+    "topic_ids": [
+      "inclusion",
+      "museum",
+      "language"
+    ],
+    "work_forms": [
+      "development"
+    ],
+    "evidence_sv": "Digitala och tryckta konstruttsmaterial utvecklas och utvärderas för att stärka tillgängligheten till offentlig konst."
+  },
+  {
+    "id": "f2d04326e6186e37e4be5ce00ebbbeddb35f5dbe17a19deb7ab4892ffa26419a",
+    "topic_ids": [
+      "wellbeing",
+      "creativity"
+    ],
+    "work_forms": [
+      "empirical",
+      "development"
+    ],
+    "evidence_sv": "Dagbok och elevarbeten används i en cyklisk konstpedagogisk process som undersöker emotionella färdigheter på bildlektioner."
+  },
+  {
+    "id": "d883d0a9d0eb6e95d6880c76a7dd8ab62ef8418e0b22a89cb114f440ac24fc7f",
+    "topic_ids": [
+      "nature",
+      "place_community",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical",
+      "development"
+    ],
+    "evidence_sv": "Tre konstbaserade projekt med unga dokumenteras för att undersöka klimatframtider och deltagande genom gemenskapskonst."
+  },
+  {
+    "id": "df80106a1eeba142f3cc65869983d81f652e062e9bab83340b2a05b7c5badfcf",
+    "topic_ids": [
+      "motivation",
+      "creativity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Bildövningar och observationsanteckningar från en vuxengrupp används för att undersöka motivation och tilltro i skapande."
+  },
+  {
+    "id": "2f619573a2dbe8c3bf5c38146a70d0b451697735a4cbed46f216d83f2651e045",
+    "topic_ids": [
+      "wellbeing",
+      "collaboration"
+    ],
+    "work_forms": [
+      "empirical",
+      "development"
+    ],
+    "evidence_sv": "En konstbaserad kurshelhet utvecklas och undersöks genom observationer, dokument, respons och lärandedagböcker."
+  },
+  {
+    "id": "3f611fd95b6f5c88ebf606d3029c777d263c9bfc7fe837c027373fb2ccc4f672",
+    "topic_ids": [
+      "inclusion",
+      "teacher_identity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Öppna lärarenkäter undersöker upplevd självförmåga, differentiering och stöd vid undervisning av elever med stödbehov."
+  },
+  {
+    "id": "2f198216935b453b3ef4099a6ca447e3334319d2d9e50956c486da420c6e193a",
+    "topic_ids": [
+      "wellbeing"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer med manliga slöjdhobbyister undersöker upplevda samband mellan hantverk, känslobearbetning och välbefinnande."
+  },
+  {
+    "id": "2baa6c55c0d785bd11ac3556e18a044cd0f9e5c6ca66d5f28c3ed01796deae0a",
+    "topic_ids": [
+      "digital_tools",
+      "curriculum",
+      "teacher_identity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lärarenkäter undersöker nutida teknik i teknisk slöjd och variation i utrustning, användning och attityder."
+  },
+  {
+    "id": "4222a50ace3b785cf178c47936da1742e473504a93c6a015ad22fa6854862498",
+    "topic_ids": [
+      "wellbeing",
+      "embodiment"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer med kvinnor med ADHD utforskar koncentration, kroppsliga behov och ambivalenta erfarenheter under slöjdarbete."
+  },
+  {
+    "id": "51b001b2401f50de6b7c62fe4ff27d85e6e8d3bb5b6d30fc9cfa91efba3bf935",
+    "topic_ids": [
+      "assessment_feedback",
+      "language"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Elev- och lärarintervjuer undersöker bedömningserfarenheter och kommunikation om kriterier och förväntningar i gymnasiets bildkurser."
+  },
+  {
+    "id": "2d6cac2d1606dc0c7a8c86113abb9b80c8bd73ed68348617cc306698956b3e43",
+    "topic_ids": [
+      "curriculum",
+      "teacher_identity",
+      "creativity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lärarintervjuer belyser ökade krav, elevrelationer och skapandeutrymme vid övergången till högstadiets bildämne."
+  },
+  {
+    "id": "7958f94364b8977985baab942dc835a9f8a8c3b2a82ea3727a5f1ff9c6314c87",
+    "topic_ids": [
+      "curriculum",
+      "teacher_identity"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer med flera deltagargrupper undersöker upplevelser av bildämnets status och prioriteringar i skola och lärarutbildning."
+  },
+  {
+    "id": "8817e84c492bc9b00ccd7544f74d86b387762babf69a5060fe9d2b187cadc177",
+    "topic_ids": [
+      "digital_tools",
+      "materials",
+      "visual_media"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lärare och elever intervjuas om samspelet mellan digitala verktyg, analoga tekniker och praktiskt kunnande i bildämnet."
+  },
+  {
+    "id": "c83fae8f2ec9cd94cff8bd8ac4b91583c8b8c424d66ba8f637151fa82bae16d2",
+    "topic_ids": [
+      "learning_skill",
+      "embodiment"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Slöjdlärarintervjuer undersöker hur demonstration, övning och återkoppling används för att överföra handgrepp och praktiskt omdöme."
+  },
+  {
+    "id": "d14fad19ae7935d50d32433a0d3f4a4b5f6b3473693e8a4a5255874288c218ec",
+    "topic_ids": [
+      "ai",
+      "creativity"
+    ],
+    "work_forms": [
+      "empirical",
+      "development"
+    ],
+    "evidence_sv": "Eget verktygsutforskande och två undervisningssituationer används för att pröva AI-stöd i elevers textila idéarbete."
+  },
+  {
+    "id": "b07c02b9693de6d8b2b821f62fadd00098e3bf6a16606156d87499b8d72854c8",
+    "topic_ids": [
+      "learning_skill",
+      "curriculum",
+      "materials"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Lärarenkäter belyser förväntade verktygsfärdigheter och informationsöverföring vid övergången mellan mellanstadiets och högstadiets slöjd."
+  },
+  {
+    "id": "e945eaab3e14716dbba25c0911f270e0cef515234ef660ab855885a7d52ae172",
+    "topic_ids": [
+      "language",
+      "learning_skill"
+    ],
+    "work_forms": [
+      "empirical"
+    ],
+    "evidence_sv": "Intervjuer med slöjdlärare undersöker hur demonstrationer, bilder och samtal används för att göra ämnesspråk tillgängligt."
+  }
+]

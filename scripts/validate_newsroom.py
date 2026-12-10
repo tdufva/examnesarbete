@@ -76,3 +76,16 @@ course_data = read('docs/data/courses.json')
 allowed_pdfs = {ROOT/'docs'/d['source_path'] for d in course_data['documents'] if d['format']=='pdf'}
 assert set((ROOT/'docs').rglob('*.pdf')) == allowed_pdfs, 'A PDF outside the course-document manifest entered the published directory'
 print(f'Newsroom validated: {len(records)} works, {len(tracks)} tracks, {len(universities)} universities; evidence and public-data boundaries checked.')
+
+vocabulary = read('data/topic_vocabulary.json')
+topic_rows = []
+for path in (ROOT / 'data').glob('topic_annotations_*.json'):
+    topic_rows += json.loads(path.read_text())
+assert {row['id'] for row in topic_rows} == {record['id'] for record in records}
+assert len(topic_rows) == len(records)
+for record in records:
+    assert len(record['topic_ids']) <= 3
+    assert set(record['topic_ids']) <= vocabulary['topics'].keys()
+    assert record['topics'] == [vocabulary['topics'][identifier] for identifier in record['topic_ids']]
+    assert len(record['work_forms']) <= 3 and set(record['work_forms']) <= set(vocabulary['work_forms'].values())
+    assert record['topic_note_sv']

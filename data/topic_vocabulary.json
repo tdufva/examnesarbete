@@ -1,0 +1,37 @@
+{
+  "topics": {
+    "assessment_feedback": "Bedömning och återkoppling",
+    "motivation": "Motivation och meningsfullhet",
+    "inclusion": "Tillgänglighet och stöd",
+    "gender_norms": "Genus, sexualitet och normer",
+    "teacher_identity": "Läraridentitet och handlingsutrymme",
+    "ai": "Artificiell intelligens",
+    "digital_tools": "Digitala verktyg och tekniker",
+    "visual_media": "Bildkultur, medier och bildkritik",
+    "sustainability": "Hållbarhet och konsumtion",
+    "repair_reuse": "Lagning och återbruk",
+    "nature": "Naturrelationer och miljö",
+    "materials": "Material, teknik och tillverkning",
+    "embodiment": "Kropp och sinnen",
+    "wellbeing": "Välbefinnande, omsorg och sorg",
+    "creativity": "Skapande och kreativa processer",
+    "reflection": "Dokumentation och reflektion",
+    "language": "Språk och kommunikation",
+    "curriculum": "Läroplaner och ämnets ställning",
+    "heritage": "Kulturarv och tradition",
+    "place_community": "Plats, lokalsamhälle och nordliga sammanhang",
+    "collaboration": "Samarbete och delaktighet",
+    "learning_skill": "Lärande och färdighetsutveckling",
+    "research_knowledge": "Kunskapssyn och forskningspraktik",
+    "learning_spaces": "Rum och fysiska lärmiljöer",
+    "museum": "Museer och kulturinstitutioner",
+    "cultural_identity": "Kulturell identitet och tillhörighet"
+  },
+  "work_forms": {
+    "empirical": "Empirisk undersökning",
+    "literature_theory": "Litteraturstudie eller teoretisk undersökning",
+    "artistic_practice": "Eget konstnärligt eller gestaltande undersökande",
+    "development": "Genomförd utveckling av praktik eller produkt",
+    "historical_material": "Historisk, föremåls- eller materialundersökning"
+  }
+}

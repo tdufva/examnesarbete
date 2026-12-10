@@ -29,4 +29,11 @@ assert.equal(describeInsight(records,tracks,'bild','2026').total,0);
 assert.equal(describeInsight(records,tracks,'slojd','2026').total,53);
 assert.equal(themeShift(records,tracks,'bild','2026'),null);
 assert.equal(describeInsight(records,tracks,'bild').total+describeInsight(records,tracks,'slojd').total,373);
+const newsroomTracks=['goteborg-bild-grundskola','umea-slojd'];
+for(const groupBy of ['university','track'])for(const discipline of ['all','bild','slojd']){
+ const subset=describeInsight(records,tracks,discipline,'all',{trackIds:newsroomTracks,groupBy});
+ assert(subset.works.every(record=>record.track_ids.some(id=>newsroomTracks.includes(id))));
+ assert.equal(describeInsight(records,tracks,discipline,'all',{trackIds:[],groupBy}).total,0);
+ assert.equal(subset.universities,new Set(subset.works.flatMap(record=>record.track_ids.map(id=>tracks.find(track=>track.id===id).university))).size);
+}
 console.log('Newsroom insights passed: subject/year scopes, separate subjects, annual totals, missing 2026 art data, change denominators and programme profiles.');

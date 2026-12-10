@@ -2,7 +2,7 @@
 
 Svensk analyswebbplats med fyra delar:
 
-1. **[Analys 2024–2026](https://tdufva.github.io/examnesarbete/)** är startsidan: 373 arbeten, nio lärosäten och fjorton utbildningslinjer. Jämför metoder, teman, forskningsmiljöer och arbetsformer per universitet, linje, land, ämne och år.
+1. **[Analys 2024–2026](https://tdufva.github.io/examnesarbete/)** är startsidan: 373 arbeten, nio lärosäten och fjorton utbildningslinjer. Hitta arbeten och jämför metoder, teman, forskningsmiljöer och genomförande per universitet, linje, land, ämne och år.
 2. **[Newsroom](https://tdufva.github.io/examnesarbete/newsroom.html)** lyfter fram beskrivande insikter för hela perioden eller ett enskilt år. Bild och slöjd kan läsas tillsammans, var för sig eller sida vid sida. Nämnare, årgångarnas sammansättning, forskningsansatser, upplägg, insamling och analys hålls synliga.
 3. **[Kursplaner & bedömning](https://tdufva.github.io/examnesarbete/kursplaner.html)** jämför utbildningsuppdrag, examination och bedömningsprinciper i de levererade dokumenten.
 4. **[Extra Aalto/Lappland 2007–2026](https://tdufva.github.io/examnesarbete/historik.html)** är den separata historiska fördjupningen. Historiska data och textkodning är oförändrade.
@@ -211,3 +211,12 @@ python3 scripts/validate_courses.py
 ```
 
 Källparafraserna finns i `data/course_documents_*.json`, iakttagelserna i `data/course_synthesis.json` och källfilernas identitet i `data/course_source_manifest.json`. En uttrycklig `build_courses.py --refresh-sources` kräver privat originalleverans samt `pypdf` och bygger läsbara källkopior. Valideringen tillåter enbart de tolv identifierade kurs-PDF:erna i publiceringsmappen. Examensarbets-PDF:er hålls fortsatt utanför GitHub.
+
+
+## Utforska ämnen, metoder och samband
+
+Startsidan har tre ingångar — hitta arbeten, jämför metoder och jämför teman — och fem sammanhängande vyer för samband, metoder, teman, genomförande och arbeten. Ett gemensamt urval följer vyerna. Välj alla, en eller flera lärosäten eller linjer med kryssrutor och direktval. Valda linjer bevaras när jämförelsen grupperas om per lärosäte och delvis valda lärosäten markeras. Års-, ämnes-, nivå- och poängbyten behåller gruppvalet. Newsroom använder samma flerval och förmedlar urvalet till och från analysen via URL.
+
+De 373 arbetena har 26 preciserade ämneskoder som kompletterar de 14 övergripande temana, samt överlappande genomförandeformer. `data/topic_annotations_*.json` innehåller arbetsspecifika koder och korta svenska parafraser. Underlaget är de tidigare titlarna, analysreferaten och metodparafraserna. Detta är analytikerkodning med AI-assistans. Författarnas egna nyckelord har inte samlats in systematiskt och ingen ny PDF-granskning eller oberoende dubbelkodning påstås. `data/topic_vocabulary.json` definierar kategorierna. Befintliga källuppgifter och övergripande temakoder bevaras.
+
+Relationsvyn visar gemensamma ämnen, skillnader i metodandelar och ämnes–metodkombinationer med egna nämnare. En diagramstapel eller matriscell öppnar motsvarande arbeten samtidigt som det gemensamma jämförelseurvalet bevaras. Exempelpar hämtas från aktuellt urval och kan visa samma ämne med olika insamlingssätt. Newsroom räknar sina ämnes- och relationsläsningar från samma data och behandlar valda grupper med samma profilstruktur. Utbildningsbakgrund, kurskällor och den separata historiska samlingen är fortsatt tillgängliga.

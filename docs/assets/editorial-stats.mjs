@@ -1,4 +1,4 @@
-import {valuesFor} from './newsroom-math.mjs?v=20261127';
+import {valuesFor} from './newsroom-math.mjs?v=20261210-explore2';
 export function articleMetrics(records,id){
  let definitions;
  if(id==='hallbarhetens-betydelser')definitions=[['Hållbarhet och konsumtion','themes','Hållbarhet och konsumtion'],['Natur och ekologisk hållbarhet','themes','Natur och ekologisk hållbarhet']];

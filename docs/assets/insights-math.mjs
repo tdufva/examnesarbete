@@ -1,11 +1,11 @@
-import {selectWorks,aggregateWorks,sharedAndDifferent,groupsFor} from './newsroom-math.mjs?v=20261127';
+import {selectWorks,aggregateWorks,sharedAndDifferent,groupsFor} from './newsroom-math.mjs?v=20261210-explore2';
 
 export function insightScope(records,tracks,discipline='all',year='all',options={}){
- return selectWorks(records,tracks,{...options,discipline,year,groupBy:'university',groups:null});
+ return selectWorks(records,tracks,{...options,discipline,year,groupBy:options.groupBy||'university',groups:null});
 }
 export function describeInsight(records,tracks,discipline='all',year='all',options={}){
- const works=insightScope(records,tracks,discipline,year,options),filters={...options,discipline,year,groupBy:'university',groups:null};
- return {works,total:works.length,designs:aggregateWorks(works,'primary_method'),themes:aggregateWorks(works,'themes'),techniques:aggregateWorks(works,'techniques'),settings:aggregateWorks(works,'research_settings'),reading:sharedAndDifferent(works,tracks,filters,'themes'),universities:groupsFor(tracks,filters).filter(g=>works.some(r=>r.track_ids.some(id=>g.track_ids.includes(id)))).length};
+ const works=insightScope(records,tracks,discipline,year,options),filters={...options,discipline,year,groupBy:options.groupBy||'university',groups:null};
+ return {works,total:works.length,designs:aggregateWorks(works,'primary_method'),themes:aggregateWorks(works,'themes'),techniques:aggregateWorks(works,'techniques'),settings:aggregateWorks(works,'research_settings'),reading:sharedAndDifferent(works,tracks,filters,'themes'),universities:new Set(works.flatMap(record=>record.track_ids.map(id=>tracks.find(track=>track.id===id).university))).size};
 }
 export function themeShift(records,tracks,discipline='all',year='all',options={}){
  const period=(options.period||'2024-2025').split('-').map(Number);

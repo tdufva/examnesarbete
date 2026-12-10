@@ -11,11 +11,15 @@ export function valuesFor(record,field){
  if(field in METHOD_FIELDS)return methodLayers(record)[field];
  if(field==='primary_method')return [record.primary_method||'Inte fastställbar'];
  if(field==='techniques')return unique((record.methods||[]).filter(m=>['insamling','analys'].includes(m.kind)).map(m=>technique(m.label)));
+ if(field==='topics')return unique(record.topics?.length?record.topics:['Ämnesprecisering saknas']);
+ if(field==='work_forms')return unique(record.work_forms?.length?record.work_forms:['Genomförandeform ej fastställd']);
+ if(field==='authorship')return [Number.isInteger(record.author_count)?record.author_count>1?'Flera författare':'En författare':'Författaruppgift saknas'];
+ if(field==='artistic_presence')return [record.artistic_component===true?'Gestaltande komponent dokumenterad':record.artistic_component===false?'Ingen separat gestaltande komponent belagd':'Uppgift om gestaltning saknas'];
  if(field==='research_settings')return unique(record.research_settings||['Inte fastställbart']);
  return unique(record[field]||[]);
 }
 export function matchingTracks(tracks,filters){
- return tracks.filter(t=>(!filters.discipline||filters.discipline==='all'||t.discipline===filters.discipline)&&(!filters.country||filters.country==='all'||t.country===filters.country)&&(!filters.university||filters.university==='all'||t.university===filters.university)&&(!filters.track||filters.track==='all'||t.id===filters.track));
+ return tracks.filter(t=>(filters.trackIds==null||filters.trackIds.includes(t.id))&&(!filters.discipline||filters.discipline==='all'||t.discipline===filters.discipline)&&(!filters.country||filters.country==='all'||t.country===filters.country)&&(!filters.university||filters.university==='all'||t.university===filters.university)&&(!filters.track||filters.track==='all'||t.id===filters.track));
 }
 export function groupsFor(tracks,filters){
  const field=filters.groupBy||'university',result=new Map();
@@ -53,10 +57,10 @@ export function commonTracks(records,tracks,filters={}){
  const chosen=groupsFor(tracks,filters).filter(g=>filters.groups==null||filters.groups.includes(g.id)),ids=new Set(chosen.flatMap(g=>g.track_ids));
  return matchingTracks(tracks,filters).filter(t=>ids.has(t.id)&&years.every(y=>base.some(r=>r.year===y&&r.track_ids.includes(t.id)))).map(t=>t.id);
 }
-export function themeMethodMatrix(records,field='collection',normalization='theme',limit=8){
+export function themeMethodMatrix(records,field='collection',normalization='theme',limit=8,themeField='themes'){
  const columns=aggregateWorks(records,field).ranking.slice(0,limit||undefined);
- const rows=aggregateWorks(records,'themes').ranking.map(theme=>{
-  const work=records.filter(r=>r.themes.includes(theme.label)),denominator=normalization==='all'?records.length:work.length;
+ const rows=aggregateWorks(records,themeField).ranking.map(theme=>{
+  const work=records.filter(r=>valuesFor(r,themeField).includes(theme.label)),denominator=normalization==='all'?records.length:work.length;
   return {...theme,denominator,cells:columns.map(column=>{const count=work.filter(r=>valuesFor(r,field).includes(column.label)).length;return {category:column.label,count,denominator,percent:denominator?100*count/denominator:null};})};
  });return {columns,rows,total:records.length,field,normalization};
 }

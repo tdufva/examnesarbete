@@ -46,6 +46,20 @@ def main():
   r['source_url']=r['source_url'] if isinstance(r['source_url'],str) and r['source_url'].startswith('https://') else None
   r['coding_confidence']=r['coding_confidence'] or 'limited';r['coding_basis']=r['coding_basis'] or 'AI-assisterad läsning av försättsblad, abstrakt och utvalda metodavsnitt.'
   records.append(r)
+ vocabulary=read(ROOT/'data/topic_vocabulary.json')
+ topic_rows=[]
+ for path in sorted((ROOT/'data').glob('topic_annotations_*.json')):topic_rows+=read(path)
+ assert len(topic_rows)==len({r['id'] for r in topic_rows}),'Repeated topic annotation ID'
+ topic_map={r['id']:r for r in topic_rows}
+ assert set(topic_map)=={r['id'] for r in records},'Every in-scope work needs topic/implementation coding'
+ for record in records:
+  topic=topic_map[record['id']]
+  assert set(topic['topic_ids'])<=vocabulary['topics'].keys()
+  assert set(topic['work_forms'])<=vocabulary['work_forms'].keys()
+  record['topic_ids']=topic['topic_ids']
+  record['topics']=[vocabulary['topics'][i] for i in topic['topic_ids']]
+  record['work_forms']=[vocabulary['work_forms'][i] for i in topic['work_forms']]
+  record['topic_note_sv']=topic['evidence_sv']
  records.sort(key=lambda r:(-r['year'],r['track_ids'][0],r['authors'] or '',r['original_title']))
  coverage=[]
  for t in programmes['tracks']:
@@ -55,6 +69,7 @@ def main():
    coverage.append({'track_id':t['id'],'year':year,'files':file_count,'works':len(works),'delivered':bool(file_count),'known_degree':sum(r['degree_level']!='unknown' for r in works),'known_credits':sum(r['credits'] is not None and r['credit_scope']=='thesis' for r in works),'limited_coding':sum(r['coding_confidence']=='limited' for r in works)})
  context=read(ROOT/'data/newsroom_context.json')
  metadata={'checked':programmes['checked'],'checked_sv':programmes['checked_sv'],'years':programmes['period'],'file_count':manifest['file_count'],'unique_pdf_count':manifest['unique_pdf_count'],'unique_work_candidates':len(expected),'analysed_work_count':len(coded),'in_scope_count':len(records),'excluded_outside_period':len(excluded),'complete':not missing,'missing_coding':len(missing),'selection_notes_sv':programmes['selection_notes_sv'],'unit_sv':'Ett unikt examensarbete. Separata PDF-delar och byte-identiska kopior räknas tillsammans. Ett pararbete räknas en gång; två separata ämnesarbeten från samma student räknas som två arbeten.','methods_sv':'Den tidigare huvudkoden bevaras för spårbarhet. Den aktuella visningen skiljer fyra överlappande metodlager: ansats, upplägg, datainsamling och analys. Filosofiska perspektiv görs inte automatiskt till metoder. Teman är analytikerns överlappande kodning; en andel beskriver detta urval, inte kvalitet.','source_sv':'Levererade PDF-mappar, kompletterade med tidigare granskade bibliografiska uppgifter för samma Aalto- och Lapplandstexter. Inga historiska år utanför 2024–2026 tillförs.','privacy_sv':'Examensarbetenas original-PDF:er, fulltexter, råa utdrag och lokala filvägar ingår inte i den publicerade analysen. Källbelägg återges som parafraser med sidnummer.'}
+ metadata['topic_coding']={'version':'2026-12-10-topics-1','topics':vocabulary['topics'],'work_forms':vocabulary['work_forms'],'note_sv':'AI-assisterad ämnes- och genomförandekodning utifrån befintliga titlar, analysreferat och metodparafraser. Analytikerns preciseringar, med överlappande koder och synliga luckor. Författarnas egna nyckelord har inte samlats in systematiskt. Ingen ny PDF-granskning eller oberoende dubbelkodning påstås.'}
  metadata['method_layers']={'version':'2026-11-27-layers-2','fields':['Forskningsansats','Forskningsupplägg','Datainsamling','Analysmetod'],'rules':'assets/method-layers.mjs','note_sv':'Överlappande visningskategorier från befintliga metodetiketter. Den ursprungliga huvudkoden bevaras för spårbarhet. Ingen ny eller oberoende granskning påstås.'}
  metadata['excluded_other_programmes']=len(other_programmes)
  report={'metadata':metadata,'coverage':coverage,'outside_period':excluded,'other_programmes':other_programmes,'track_corrections':corrections,'duplicate_file_count':manifest['file_count']-manifest['unique_pdf_count'],'multi_pdf_work_count':manifest['multi_pdf_work_count'],'year_conflict_count':sum(r['year_conflict'] for r in records),'by_university':{u:sum(any(tracks[i]['university']==u for i in r['track_ids']) for r in records) for u in dict.fromkeys(t['university'] for t in programmes['tracks'])}}
